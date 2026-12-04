@@ -1,185 +1,1238 @@
 {
- "updated": "2026-12-03T15:37:56.384493+00:00",
+ "updated": "2026-12-04T08:52:30.315383+00:00",
  "items": [
   {
-   "title": "Senators Demand Nvidia Boss Explain AI Giant’s China Ties",
-   "link": "https://variety.com/2026/digital/news/senators-demand-nvidia-jensen-huang-explain-china-ties-1236964336/",
-   "source": "Variety",
-   "category": "pop",
-   "published": "2026-12-03T15:37:05+00:00",
-   "summary": "Members of the Senate Banking Committee on Thursday grilled Nvidia CEO Jensen Huang on the company’s relationship with China following revelations of his affair with an alleged Chinese spy, capping a month of turbulence…",
-   "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg"
+   "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+   "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-04T08:50:43+00:00",
+   "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+   "image": null
   },
   {
-   "title": "Ciarán Hinds Boards Irish Oscar Entry ‘Aontas’ (EXCLUSIVE)",
-   "link": "https://variety.com/2026/film/global/ciaran-hinds-boards-irish-oscar-entry-aontas-1236964352/",
-   "source": "Variety",
-   "category": "pop",
-   "published": "2026-12-03T15:32:22+00:00",
-   "summary": "Oscar nominee Ciarán Hinds has boarded heist drama “Aontas,” Ireland’s official selection for the international feature Oscar race, as executive producer. Written and directed by Belfast-based filmmaker Damian McCann…",
-   "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-1388091341.jpg"
+   "title": "Trump touts historic '80 Star Letter' backing $1.5T defense budget request",
+   "link": "https://www.foxnews.com/politics/trump-touts-historic-80-star-letter-backing-1-5t-defense-budget-request",
+   "source": "Fox News Politics",
+   "category": "politics",
+   "published": "2026-12-04T08:41:23+00:00",
+   "summary": "President Donald Trump shared an \"80 Star Letter\" from 20 top military leaders urging Congress to fully fund his $1.5 trillion defense budget request.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/trump-80-star-letter-defense-budget-1.jpg?ve=1&tl=1"
   },
   {
-   "title": "PM to 'make sure everything possible' being done over NI budget impasse",
+   "title": "California AG Bonta says death penalty violates state constitution, refuses to defend it in court",
+   "link": "https://www.foxnews.com/politics/california-ag-bonta-death-penalty-violates-state-constitution-refuses-defend-court",
+   "source": "Fox News Politics",
+   "category": "politics",
+   "published": "2026-12-04T08:00:41+00:00",
+   "summary": "California Attorney General Rob Bonta says California won't seek capital punishment, after Gavin Newsom commuted 548 death row sentences to life terms.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/931/523/bob-bonta.jpg?ve=1&tl=1"
+  },
+  {
+   "title": "Can Burnham pull off his pledge to end rough sleeping in England by Christmas? Whisper it, but I think he might | Polly Toynbee",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/04/andy-burnham-homelessness-england-christmas-labour",
+   "source": "The Guardian",
+   "category": "politics",
+   "published": "2026-12-04T08:00:40+00:00",
+   "summary": "For a PM who took a big gamble, this would be a huge symbolic victory – and provide a lifeline to thousands of vulnerable people Andy Burnham is lavish with promises, free and easy with pledges. When he insisted on his…",
+   "image": "https://i.guim.co.uk/img/media/d888efd72e09e940b6f42910402b901e7730cf18/756_0_6355_5084/master/6355.jpg?width=140&quality=85&auto=format&fit=max&s=d853a836f55b75a869df186c65488225"
+  },
+  {
+   "title": "Sienna Spiro Shares ‘The End of the World’ Cover From ‘Avengers: Doomsday’",
+   "link": "https://www.rollingstone.com/music/music-news/sienna-spiro-the-end-of-the-world-cover-avengers-doomsday-1235669917/",
+   "source": "Rolling Stone",
+   "category": "pop",
+   "published": "2026-12-04T07:54:15+00:00",
+   "summary": "The song reimagines the Skeeter Davis heartbreak classic for the forthcoming Marvel film",
+   "image": null
+  },
+  {
+   "title": "Intellectual Debt After Generative AI",
+   "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-04T07:24:44+00:00",
+   "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 50 # Comments: 13",
+   "image": null
+  },
+  {
+   "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "category": "politics",
+   "published": "2026-12-04T07:12:22+00:00",
+   "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg"
+  },
+  {
+   "title": "The chancellor wants us all to fix our energy bills. But what’s the best deal for you?",
+   "link": "https://www.theguardian.com/money/2026/dec/04/the-chancellor-wants-us-all-to-fix-our-energy-bills-but-whats-the-best-deal-for-you",
+   "source": "The Guardian",
+   "category": "politics",
+   "published": "2026-12-04T07:00:38+00:00",
+   "summary": "With the price cap for households in Great Britain jumping 26% in January, experts and even the government are urging people to switch It is the type of advice usually doled out by personal finance guru Martin Lewis…",
+   "image": "https://i.guim.co.uk/img/media/e63acde2997eb2605b372316ea4b9a40ee0e623b/788_806_3398_2718/master/3398.jpg?width=140&quality=85&auto=format&fit=max&s=23b8ae9f39473c66ad3c99278988652e"
+  },
+  {
+   "title": "Future of Software Is Open Source",
+   "link": "https://bexx.io/post/future-of-software-is-open-source/",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-04T06:34:56+00:00",
+   "summary": "Article URL: https://bexx.io/post/future-of-software-is-open-source/ Comments URL: https://news.ycombinator.com/item?id=50757204 Points: 33 # Comments: 15",
+   "image": null
+  },
+  {
+   "title": "Drake Is Coming to ‘Fortnite’: Rapper Announces Video Game Concert",
+   "link": "https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-1236394744/",
+   "source": "Billboard",
+   "category": "pop",
+   "published": "2026-12-04T06:27:55+00:00",
+   "summary": "Drizzy joins a decorated list of rappers to collaborate with Fortnite , including Snoop Dogg, Lil Wayne, Eminem and Travis Scott.",
+   "image": null
+  },
+  {
+   "title": "Who are the winners and losers from the Scottish Budget?",
+   "link": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "category": "politics",
+   "published": "2026-12-04T06:26:00+00:00",
+   "summary": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1baf/live/05d54b50-ef51-11f1-8981-7532b4bad465.jpg"
+  },
+  {
+   "title": "Don Toliver Continues Banner Year With New ‘NITROUS’ Album: Stream It Now",
+   "link": "https://www.billboard.com/music/rb-hip-hop/don-toliver-drops-new-nitrous-album-stream-it-now-octane-1236394508/",
+   "source": "Billboard",
+   "category": "pop",
+   "published": "2026-12-04T06:11:35+00:00",
+   "summary": "The Houston hip-hop star is back for round two.",
+   "image": null
+  },
+  {
+   "title": "Cuba Gooding Jr.’s Space Thriller ‘Quantum Supremacy’ Lands at Hong Kong’s Cappu Films (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/news/cuba-gooding-jr-space-thriller-quantum-supremacy-cappu-sales-1236963080/",
+   "source": "Variety",
+   "category": "pop",
+   "published": "2026-12-04T06:00:00+00:00",
+   "summary": "Cuba Gooding Jr.’s deep-space thriller “Quantum Supremacy” has found an international sales home, with Hong Kong outfit Cappu Films handling sales worldwide, excluding North America, the U.K., Poland, CIS, Latam…",
+   "image": "https://variety.com/wp-content/uploads/2026/12/Quantum-Supremacy.jpg"
+  },
+  {
+   "title": "Ohio lawmakers pass bill allowing Ten Commandments in schools, 'Charlie Kirk Day'",
+   "link": "https://www.foxnews.com/politics/ohio-lawmakers-pass-bill-allowing-ten-commandments-schools-charlie-kirk-day",
+   "source": "Fox News Politics",
+   "category": "politics",
+   "published": "2026-12-04T05:52:43+00:00",
+   "summary": "Ohio's House Bill 486 requires public school classrooms to display the Ten Commandments alongside founding documents, and creates \"Charlie Kirk Day\" statewide.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/06/931/523/ten-commandments.jpg?ve=1&tl=1"
+  },
+  {
+   "title": "BLACKPINK’s Lisa Has a New Blind Box Collection With Bratz That Includes an Ultra-Rare Variation: Shop Here",
+   "link": "https://www.billboard.com/culture/product-recommendations/blackpink-lisa-bratz-bag-charm-blind-box-shop-online-1236391656/",
+   "source": "Billboard",
+   "category": "pop",
+   "published": "2026-12-04T05:50:26+00:00",
+   "summary": "With these collectibles already selling by the thousands, shop the Bratziez x Lisa Seriez now for a chance to snag the ultra-rare fluffy white edition.",
+   "image": null
+  },
+  {
+   "title": "Slayyyter, Don Toliver, LISA & More: New Music Friday Guide",
+   "link": "https://www.billboard.com/music/music-news/slayyyter-don-toliver-lisa-new-music-friday-guide-1236394031/",
+   "source": "Billboard",
+   "category": "pop",
+   "published": "2026-12-04T05:50:01+00:00",
+   "summary": "Check out the must-hear releases of the week.",
+   "image": null
+  },
+  {
+   "title": "Druski Surprise Drops Soundtrack for Comedy Series ‘Collect and Praise’",
+   "link": "https://www.rollingstone.com/music/music-news/druski-comedy-series-collect-and-praise-soundtrack-1235669759/",
+   "source": "Rolling Stone",
+   "category": "pop",
+   "published": "2026-12-04T05:24:53+00:00",
+   "summary": "The album features Kirk Franklin, Fridayy, Belly Gang Kushington, Jac Ross, Mike Epps, and more",
+   "image": null
+  },
+  {
+   "title": "Keeping HTTPS Connections Safe in Chrome",
+   "link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-04T05:16:56+00:00",
+   "summary": "Article URL: https://blog.google/security/keeping-https-connections-safe-in-chrome/ Comments URL: https://news.ycombinator.com/item?id=50756729 Points: 175 # Comments: 88",
+   "image": null
+  },
+  {
+   "title": "LISA Releases Surprise Holiday Single ‘Christmas Came Early’: Stream It Now",
+   "link": "https://www.billboard.com/music/pop/lisa-christmas-came-early-holiday-single-stream-1236394835/",
+   "source": "Billboard",
+   "category": "pop",
+   "published": "2026-12-04T05:07:41+00:00",
+   "summary": "The BLACKPINK member debuted the track as an unannounced encore on the closing night of her Las Vegas residency.",
+   "image": null
+  },
+  {
+   "title": "Lana Del Rey Spreads the Holiday Cheer With ‘Calico Christmas’",
+   "link": "https://www.rollingstone.com/music/music-news/lana-del-rey-calico-christmas-1235667062/",
+   "source": "Rolling Stone",
+   "category": "pop",
+   "published": "2026-12-04T05:00:45+00:00",
+   "summary": "\"This is the most festive way of celebrating our albums being finished!\" singer-songwriter says of upcoming dual album release",
+   "image": null
+  },
+  {
+   "title": "Druski Releases Debut Album, a Soundtrack to His Netflix Series ‘Collect & Praise’",
+   "link": "https://variety.com/2026/music/news/druski-releases-album-collect-and-praise-1236964919/",
+   "source": "Variety",
+   "category": "pop",
+   "published": "2026-12-04T05:00:00+00:00",
+   "summary": "Comedian, actor and digital content creator Druski is adding another title to his resume: recording artist. To accompany his new Netflix megachurch comedy series “Collect & Praise,” Druski has released an official…",
+   "image": "https://variety.com/wp-content/uploads/2026/12/Collect-Praise-Cover-Art-e1796334234552.jpg"
+  },
+  {
+   "title": "Slayyyter’s ‘Wor$t Man in America’: All 9 Tracks Ranked",
+   "link": "https://www.billboard.com/lists/slayyyter-wort-man-in-america-best-songs-ranked/",
+   "source": "Billboard",
+   "category": "pop",
+   "published": "2026-12-04T05:00:00+00:00",
+   "summary": "Billboard takes a look at the new \"brother album\" to Slayyyter's 2026 breakout set 'Wor$t Girl in America.'",
+   "image": null
+  },
+  {
+   "title": "Slayyyter Suits Up for ‘Wor$t Man in America’: Stream It Now",
+   "link": "https://www.billboard.com/music/music-news/slayyyter-wort-man-in-america-is-here-listen-1236394511/",
+   "source": "Billboard",
+   "category": "pop",
+   "published": "2026-12-04T04:21:27+00:00",
+   "summary": "The LP serves as a \"brother album\" to the star's breakthrough album Wor$t Girl in America .",
+   "image": null
+  },
+  {
+   "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+   "link": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-04T04:17:06+00:00",
+   "summary": "Article URL: https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10 Comments URL: https://news.ycombinator.com/item?id=50756380 Points: 85 # Comments: 3",
+   "image": null
+  },
+  {
+   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-04T04:14:12+00:00",
+   "summary": "Article URL: https://futurism.com/artificial-intelligence/openai-financial-trouble Comments URL: https://news.ycombinator.com/item?id=50756365 Points: 169 # Comments: 146",
+   "image": null
+  },
+  {
+   "title": "‘Cupertino’ Creators on the ‘Shocking’ Things They’ve Learned About AI and Having Creative Freedom Under Skydance: ‘Not One Minute of Pushback’",
+   "link": "https://variety.com/2026/tv/news/cupertino-spoilers-kings-terrifying-ai-stories-skydance-1236963766/",
+   "source": "Variety",
+   "category": "pop",
+   "published": "2026-12-04T04:00:00+00:00",
+   "summary": "SPOILER ALERT: This interview contains major spoilers through Season 1, Episode 9 of CBS’ “Cupertino,” now streaming on Paramount+. Few writers are more adept at crafting legal dramas than Robert and Michelle King. For…",
+   "image": "https://variety.com/wp-content/uploads/2026/12/Cupertino-midseason-finale-MikeColter.1.jpg"
+  },
+  {
+   "title": "We Received Hundreds of Gift Guide Submissions This Year — These Are the 42 We’re Recommending",
+   "link": "https://www.rollingstone.com/product-recommendations/gift-guide/best-christmas-gifts-presents-ideas-2026-1235658578/",
+   "source": "Rolling Stone",
+   "category": "pop",
+   "published": "2026-12-04T03:30:00+00:00",
+   "summary": "We round up the best Christmas gifts of 2026 for everyone on your list",
+   "image": null
+  },
+  {
+   "title": "Jensen Huang tells Congress 'I don't remember' as senators question him on alleged Chinese spy ties",
+   "link": "https://www.foxnews.com/politics/jensen-huang-tells-congress-dont-remember-senators-question-alleged-chinese-spy-ties",
+   "source": "Fox News Politics",
+   "category": "politics",
+   "published": "2026-12-04T03:15:28+00:00",
+   "summary": "Nvidia CEO Jensen Huang arrived at the Rayburn House Office Building by Maybach, then faced 12 hours of grilling over AI chips smuggled into China.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/5f0b8e47-jensen-huang-nvidia-senate-hearing.png?ve=1&tl=1"
+  },
+  {
+   "title": "Where to Buy Tickets to Gracie Abrams’ ‘The Look at My Life’ Tour",
+   "link": "https://www.rollingstone.com/product-recommendations/tickets/where-to-buy-gracie-abrams-look-at-my-life-tour-tickets-1235579798/",
+   "source": "Rolling Stone",
+   "category": "pop",
+   "published": "2026-12-04T02:42:47+00:00",
+   "summary": "Abrams' tour is officially underway. Here's what to know about buying last-minute tickets",
+   "image": null
+  },
+  {
+   "title": "China’s space weapon test raises stakes for a Taiwan crisis, former US arms control official warns",
+   "link": "https://www.foxnews.com/politics/chinas-space-weapon-test-raises-stakes-taiwan-crisis-former-us-arms-control-official-warns",
+   "source": "Fox News Politics",
+   "category": "politics",
+   "published": "2026-12-04T02:41:25+00:00",
+   "summary": "Frank Rose warned a Taiwan conflict could spread to orbit after China's space weapons test, putting U.S. nuclear early warning satellites in crosshairs.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/china-airspace-and-flag.png?ve=1&tl=1"
+  },
+  {
+   "title": "The 15 Biggest Revelations From Angie Martinez’s Full ‘Tupac Tapes’ Interview",
+   "link": "https://www.billboard.com/lists/2pac-angie-martinez-full-interview-tupac-tapes-revelations/",
+   "source": "Billboard",
+   "category": "pop",
+   "published": "2026-12-04T02:38:28+00:00",
+   "summary": "The 1996 two-hour interview is now available to stream on Netflix.",
+   "image": null
+  },
+  {
+   "title": "Amazon warns Mamdani-backed delivery bill threatens 5,000 NYC jobs as 180,000 New Yorkers voice opposition",
+   "link": "https://www.foxnews.com/politics/amazon-warns-mamdani-backed-delivery-bill-threatens-5000-nyc-jobs-180000-new-yorkers-voice-opposition",
+   "source": "Fox News Politics",
+   "category": "politics",
+   "published": "2026-12-04T02:37:13+00:00",
+   "summary": "Amazon warns Intro 518 could force delivery operations out of New York City as more than 180,000 New Yorkers email the City Council urging a no vote.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/931/523/nyc-mayor-zohran-mamdani.jpg?ve=1&tl=1"
+  },
+  {
+   "title": "House Committee to Hold Hearing Next Thursday on Hollywood Tax Credit",
+   "link": "https://variety.com/2026/film/news/house-hearing-hollywood-tax-credit-1236965259/",
+   "source": "Variety",
+   "category": "pop",
+   "published": "2026-12-04T02:23:11+00:00",
+   "summary": "The House Ways and Means Committee will hold a hearing next Thursday on the state of the U.S. film industry, as Congress considers whether to pass the first-ever federal film incentive. The committee’s Republican…",
+   "image": "https://variety.com/wp-content/uploads/2026/10/Capitol-Hill-Federal-Tax-Incentive-Watch.jpg"
+  },
+  {
+   "title": "Qwen4-35B-A3B",
+   "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-04T02:12:12+00:00",
+   "summary": "https://artificialanalysis.ai/models/qwen4-35b-a3b Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 631 # Comments: 136",
+   "image": null
+  },
+  {
+   "title": "Cardi B’s War With Jamaican Festival Organizer Escalates With $10 Million Lawsuit",
+   "link": "https://www.rollingstone.com/music/music-news/cardi-b-jamaican-festival-organizer-lawsuit-1235669733/",
+   "source": "Rolling Stone",
+   "category": "pop",
+   "published": "2026-12-04T02:01:49+00:00",
+   "summary": "Cardi dared the company behind BZR WKND Jamaica to sue her, and it did",
+   "image": null
+  },
+  {
+   "title": "Russell Brand Seeks to Appeal Rape and Sexual Assault Conviction, 10-Year Prison Sentence",
+   "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/russell-brand-appeal-rape-conviction-sentence-1235669742/",
+   "source": "Rolling Stone",
+   "category": "pop",
+   "published": "2026-12-04T01:52:47+00:00",
+   "summary": "The disgraced actor was sentenced to 10-and-a-half years in jail",
+   "image": null
+  },
+  {
+   "title": "‘Above the Below’ Review: Idris Elba Directs and Stars in a Budget but Better-Than-Expected Survival Thriller",
+   "link": "https://variety.com/2026/film/reviews/above-the-below-review-1236965234/",
+   "source": "Variety",
+   "category": "pop",
+   "published": "2026-12-04T01:52:10+00:00",
+   "summary": "A survival thriller in which three astronauts must fight their way back to the surface of the ocean when their landing capsule sinks after splashdown, “Above the Below” is that most endangered of species: an authentic…",
+   "image": "https://variety.com/wp-content/uploads/2026/12/above.jpg"
+  },
+  {
+   "title": "Houston Rapper Sauce Walka Arrested on Federal Human Trafficking Charges",
+   "link": "https://www.billboard.com/pro/rapper-sauce-walka-arrested-human-trafficking-charges/",
+   "source": "Billboard",
+   "category": "pop",
+   "published": "2026-12-04T01:50:33+00:00",
+   "summary": "The FBI announced the charges on social media. Details have not yet been revealed.",
+   "image": null
+  },
+  {
+   "title": "Am I a developer or just a good Googler? (2013)",
+   "link": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-04T01:49:01+00:00",
+   "summary": "Article URL: https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler Comments URL: https://news.ycombinator.com/item?id=50755297 Points: 63 # Comments: 30",
+   "image": null
+  },
+  {
+   "title": "DOJ warns public schools could lose federal funding for hiding student gender transitions from parents",
+   "link": "https://www.foxnews.com/politics/doj-warns-public-schools-could-lose-federal-funding-hiding-student-gender-transitions-parents",
+   "source": "Fox News Politics",
+   "category": "politics",
+   "published": "2026-12-04T01:42:02+00:00",
+   "summary": "The Department of Justice says public schools cannot hide a student's gender transition from parents, citing FERPA, the PPRA and constitutional concerns.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/01/931/523/houston-school-district-forced-to-woo-parents-as-enrollment-drops.jpeg?ve=1&tl=1"
+  },
+  {
+   "title": "Afrika Bambaataa’s Alleged Sex Abuse Victim Wins $10 Million Judgment After DJ’s Death",
+   "link": "https://www.billboard.com/pro/afrika-bambaataa-alleged-sex-abuse-victim-wins-10-million/",
+   "source": "Billboard",
+   "category": "pop",
+   "published": "2026-12-04T01:24:06+00:00",
+   "summary": "An unnamed John Doe claimed the late hip-hop pioneer abused him starting when he was 12 years old.",
+   "image": null
+  },
+  {
+   "title": "Crouching Tiger, Hidden Bankers: Southeast Asia’s Film Incentives Will Lure Lenders to the Region, Says Veteran Financier Bennett Pozil",
+   "link": "https://variety.com/2026/film/news/crouching-tiger-hidden-bankers-asean-incentives-lure-lenders-1236965225/",
+   "source": "Variety",
+   "category": "pop",
+   "published": "2026-12-04T01:21:44+00:00",
+   "summary": "Southeast Asia’s newly introduced production incentives are pulling shoots into the region and will bring more lenders in their wake, according to Bennett Pozil, the veteran entertainment banker who helped structure the…",
+   "image": "https://variety.com/wp-content/uploads/2023/06/MCDCRTI_EC014.jpg"
+  },
+  {
+   "title": "DOJ accuses Obama-appointed judge in Omar probe of deviating from rulings made in case against Trump",
+   "link": "https://www.foxnews.com/politics/doj-accuses-obama-appointed-judge-treating-ilhan-omar-case-differently-than-high-profile-case-against-trump",
+   "source": "Fox News Politics",
+   "category": "politics",
+   "published": "2026-12-04T01:14:29+00:00",
+   "summary": "James Boasberg, presiding over the case against Ilhan Omar, is accused by the Justice Department of applying a double standard compared to his handling of Jack Smith's probe of Trump.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/01/931/523/ilhan-omar-january-2026.jpg?ve=1&tl=1"
+  },
+  {
+   "title": "Skydance Australia New Zealand Streaming Chief Beverley McGarvey Tells Asian Academy Creative Awards Audiences Are ‘More in Control Than They Ever Have Been’",
+   "link": "https://variety.com/2026/tv/awards/skydance-anz-beverley-mcgarvey-keynote-aaca-1236965220/",
+   "source": "Variety",
+   "category": "pop",
+   "published": "2026-12-04T01:04:24+00:00",
+   "summary": "Beverley McGarvey, head of streaming at Skydance ANZ and president of Network 10, used her keynote at the Asian Academy Creative Awards’ (AACA) conference in Singapore to deliver a blunt message to the region’s content…",
+   "image": "https://variety.com/wp-content/uploads/2026/12/Beverley-McGarvey.jpg"
+  },
+  {
+   "title": "I quit big tech to build with AI",
+   "link": "https://drawsolve.com/blog/building-with-ai",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-04T00:55:48+00:00",
+   "summary": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents…",
+   "image": null
+  },
+  {
+   "title": "T. Rowe Price raises $880M for late-stage startups",
+   "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-04T00:38:56+00:00",
+   "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+   "image": null
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-04T00:35:52+00:00",
+   "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+   "image": null
+  },
+  {
+   "title": "The post-quantum right answers for December 2026",
+   "link": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-04T00:33:40+00:00",
+   "summary": "Article URL: https://www.latacora.com/blog/post-quantum-right-answers-december-2026/ Comments URL: https://news.ycombinator.com/item?id=50754649 Points: 34 # Comments: 13",
+   "image": null
+  },
+  {
+   "title": "Personal Finance in Claude",
+   "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-04T00:23:05+00:00",
+   "summary": "Article URL: https://claude.com/resources/articles/introducing-personal-finance-in-claude Comments URL: https://news.ycombinator.com/item?id=50754549 Points: 154 # Comments: 149",
+   "image": null
+  },
+  {
+   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+   "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-04T00:14:12+00:00",
+   "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+   "image": null
+  },
+  {
+   "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+   "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+   "source": "The Verge",
+   "category": "tech",
+   "published": "2026-12-04T00:06:25+00:00",
+   "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion…",
+   "image": null
+  },
+  {
+   "title": "Newsom draws ire for grouping US with China and North Korea as Fort Hood gunman seeks reprieve",
+   "link": "https://www.foxnews.com/politics/newsom-draws-ire-grouping-us-china-north-korea-fort-hood-gunman-seeks-reprieve",
+   "source": "Fox News Politics",
+   "category": "politics",
+   "published": "2026-12-04T00:02:12+00:00",
+   "summary": "California Gov. Gavin Newsom faces backlash for listing the U.S. alongside China and Saudi Arabia on firing squads as Nidal Hasan's execution nears.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/08/931/523/gavin-newsom-los-angeles.png?ve=1&tl=1"
+  },
+  {
+   "title": "Afrika Bambaataa Accuser Awarded $10 Million in Child Sex Abuse Lawsuit",
+   "link": "https://www.rollingstone.com/music/music-news/afrika-bambaataa-child-sex-abuse-lawsuit-ten-million-1235669607/",
+   "source": "Rolling Stone",
+   "category": "pop",
+   "published": "2026-12-03T23:52:45+00:00",
+   "summary": "A Bronx judge signed the ruling five months after the hip-hop pioneer's death",
+   "image": null
+  },
+  {
+   "title": "U.S. Mint Drops Collectible Coin Set Featuring Last-Ever Release of the Penny",
+   "link": "https://www.rollingstone.com/product-recommendations/lifestyle/us-mint-official-2026-coin-set-final-issue-us-penny-cent-1235669504/",
+   "source": "Rolling Stone",
+   "category": "pop",
+   "published": "2026-12-03T23:49:48+00:00",
+   "summary": "This official coin set makes for a great collectible, as it includes the last minted circulating cent",
+   "image": null
+  },
+  {
+   "title": "Inference startup Baseten raises $3B at $30B valuation",
+   "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-03T23:49:46+00:00",
+   "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+   "image": null
+  },
+  {
+   "title": "Miky Lee, Janet Yang and Dominic Ng Board Cannes Competition Short ‘The Dream Is a Snail’ as Executive Producers (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/news/miky-lee-janet-yang-cannes-short-dream-is-a-snail-1236965150/",
+   "source": "Variety",
+   "category": "pop",
+   "published": "2026-12-03T23:41:28+00:00",
+   "summary": "CJ Group vice chair Miky Lee, former Academy president Janet Yang and East West Bank chairman and CEO Dominic Ng have signed on as executive producers of “The Dream Is a Snail,” the first Vietnamese short ever to…",
+   "image": "https://variety.com/wp-content/uploads/2026/05/The-Dream-is-a-Snail.jpg"
+  },
+  {
+   "title": "Bootsy Collins Remembers Maceo Parker: ‘He Was Relentless in Anything He Put His Mind To’",
+   "link": "https://www.rollingstone.com/music/music-features/bootsy-collins-maceo-parker-tribute-1235669544/",
+   "source": "Rolling Stone",
+   "category": "pop",
+   "published": "2026-12-03T23:39:52+00:00",
+   "summary": "Collins admired Parker when the saxophonist played with James Brown and later played alongside him in Bootsy's Rubber Band, Parliament, and Funkadelic",
+   "image": null
+  },
+  {
+   "title": "Burnham revives idea of levy on all households to replace BBC licence fee",
+   "link": "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks",
+   "source": "The Guardian",
+   "category": "politics",
+   "published": "2026-12-03T23:15:43+00:00",
+   "summary": "Exclusive: PM believed to have shown fresh interest in funding model previously rejected over concerns it would be seen as new tax A new household levy to fund the BBC is back on the table, after a mounting political…",
+   "image": "https://i.guim.co.uk/img/media/9d56cacb036bddf0351234d35725473f9ef35d5a/538_0_4428_3542/master/4428.jpg?width=140&quality=85&auto=format&fit=max&s=0f7e1865c0ee380f7344e773d558692b"
+  },
+  {
+   "title": "Silicon Valley, is this your king?",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+   "source": "The Verge",
+   "category": "tech",
+   "published": "2026-12-03T23:15:00+00:00",
+   "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had…",
+   "image": null
+  },
+  {
+   "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+   "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-03T23:09:47+00:00",
+   "summary": "https://www.reuters.com/world/china/us-senators-grill-nvidia... https://www.nytimes.com/2026/12/03/business/jensen-huang-sec... , https://archive.ph/6Yopp Comments URL: https://news.ycombinator.com/item?id=50753804…",
+   "image": null
+  },
+  {
+   "title": "Al Jardine on Losing Fellow Beach Boys Founder Mike Love After 65 Years — ‘I Kind of Broke Down; It Caught Me Unawares’ — and What the Future Holds for Fans",
+   "link": "https://variety.com/2026/music/news/al-jardine-losing-mike-love-death-beach-boys-interview-1236965001/",
+   "source": "Variety",
+   "category": "pop",
+   "published": "2026-12-03T23:07:10+00:00",
+   "summary": "Al Jardine is the last man standing from the founding lineup of the Beach Boys, with the passing Saturday of Mike Love. He’s grateful to carry the mantle forward, but moved by the death of a former bandmate he had a…",
+   "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-74286640-e1796336919287.jpg"
+  },
+  {
+   "title": "Rumors of the encryption AI apocalypse keep coming",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+   "source": "The Verge",
+   "category": "tech",
+   "published": "2026-12-03T22:59:14+00:00",
+   "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption…",
+   "image": null
+  },
+  {
+   "title": "'Crunch time' over NI budget impasse, says first minister after Burnham meeting",
    "link": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Politics",
    "category": "politics",
-   "published": "2026-12-03T15:23:25+00:00",
-   "summary": "Sinn Féin sources say the engagements with Andy Burnham will \"focus on public sector pay\", while the DUP says it's an \"opportunity to seek a beneficial resolution\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d589/live/0de23340-ee92-11f1-abd1-5701c4c00f42.jpg"
+   "published": "2026-12-03T22:57:51+00:00",
+   "summary": "Earlier, before the discussions, the PM said he wants to \"make sure everything possible\" is being done to resolve the issue.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d58e/live/188e9660-ef61-11f1-99a1-253766e7ad8b.jpg"
   },
   {
-   "title": "Snap’s $2,195 augmented reality glasses are here, who wants some Specs?",
-   "link": "https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping",
-   "source": "The Verge",
+   "title": "Producer Stacia Peters on Her Career Pivot into Launching Healthcare Concierge Service T.O.P. Elite Care",
+   "link": "https://variety.com/2026/biz/news/stacia-peters-top-elite-care-health-producer-career-pivot-1236965024/",
+   "source": "Variety",
+   "category": "pop",
+   "published": "2026-12-03T22:53:58+00:00",
+   "summary": "After years as a producer, Stacia Peters saw a clear need that led her to a new chapter of her career. Four years ago, Peters launched the healthcare startup T.O.P. Elite Care, which helps coordinate healthcare and…",
+   "image": "https://variety.com/wp-content/uploads/2026/12/StaciaPeters.jpg"
+  },
+  {
+   "title": "GOP senator reveals tech giant’s behind-the-scenes lobbying effort before Huang hearing: ‘I did not cooperate’",
+   "link": "https://www.foxnews.com/politics/gop-senator-reveals-tech-giants-behind-the-scenes-lobbying-effort-before-huang-hearing-i-did-not-cooperate",
+   "source": "Fox News Politics",
+   "category": "politics",
+   "published": "2026-12-03T22:52:50+00:00",
+   "summary": "Nvidia lobbyists sought senators' questions before CEO Jensen Huang faced the Senate Banking Committee, and Elizabeth Warren called it \"outrageous.\"",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/jim-banks-jensen-huang-senate-hearing-1.jpg?ve=1&tl=1"
+  },
+  {
+   "title": "The NSA's six steps to prepare for post-quantum cryptography",
+   "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+   "source": "Ars Technica",
    "category": "tech",
-   "published": "2026-12-03T15:21:54+00:00",
-   "summary": "Snap announced preorders for its $2,195 Specs AR smart glasses are starting to ship today, with a \"limited number\" available immediately at its LA pop-up store. They pack an entire computing platform directly into the…",
-   "image": null
+   "published": "2026-12-03T22:46:16+00:00",
+   "summary": "Preparing for quantum-safe encryption means securing today's systems.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-500x500.jpg"
   },
   {
-   "title": "Metroid Prime 4: Beyond is over half off for Switch 2",
-   "link": "https://www.theverge.com/gadgets/1049312/metroid-prime-4-switch-2-controller-eufy-security-cam-deal-sale",
-   "source": "The Verge",
-   "category": "tech",
-   "published": "2026-12-03T15:17:48+00:00",
-   "summary": "The Nintendo Switch 2 has a lot of great games, but it’s fun to play one that feels like it really sings on the updated hardware. While Metroid Prime 4: Beyond also launched for the original Switch, it runs and looks…",
-   "image": null
-  },
-  {
-   "title": "Dew’s new web browser is an Arc alternative with AI agents",
-   "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+   "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+   "link": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
    "source": "TechCrunch",
    "category": "tech",
-   "published": "2026-12-03T15:17:42+00:00",
-   "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+   "published": "2026-12-03T22:46:02+00:00",
+   "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
    "image": null
   },
   {
-   "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-   "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+   "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+   "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "published": "2026-12-03T22:27:30+00:00",
+   "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1230557923-500x500.jpg"
+  },
+  {
+   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+   "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-03T22:22:38+00:00",
+   "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+   "image": null
+  },
+  {
+   "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+   "link": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-03T22:10:01+00:00",
+   "summary": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
+   "image": null
+  },
+  {
+   "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+   "link": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-03T21:58:21+00:00",
+   "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
+   "image": null
+  },
+  {
+   "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
+   "link": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
+   "source": "NPR Politics",
+   "category": "politics",
+   "published": "2026-12-03T21:55:01+00:00",
+   "summary": "The court denied a request from a Maine parent for his son to be exempted from state-mandated vaccines.",
+   "image": null
+  },
+  {
+   "title": "9 big moments from Jensen Huang’s hearing",
+   "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
    "source": "The Verge",
    "category": "tech",
-   "published": "2026-12-03T15:16:24+00:00",
-   "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid…",
+   "published": "2026-12-03T21:47:18+00:00",
+   "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his…",
    "image": null
   },
   {
-   "title": "Mastodon Mark Ozzy Osbourne’s Birthday With ‘Supernaut’ Cover",
-   "link": "https://www.rollingstone.com/music/music-news/mastodon-ozzy-osbourne-birthday-black-sabbath-supernaut-1235668954/",
-   "source": "Rolling Stone",
-   "category": "pop",
-   "published": "2026-12-03T15:15:53+00:00",
-   "summary": "Atlanta band first performed Black Sabbath's Vol. 4 classic at Back to the Beginning concert before adding it their own setlist over the past year",
+   "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+   "link": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-03T21:43:28+00:00",
+   "summary": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
    "image": null
   },
   {
-   "title": "Annecy Winner ‘The Violinist’ Takes Two Asian Academy Creative Awards, Including Best Feature Film, as Japan Tops Tally",
-   "link": "https://variety.com/2026/tv/awards/annecy-winner-the-violinist-asian-academy-creative-awards-1236964323/",
-   "source": "Variety",
-   "category": "pop",
-   "published": "2026-12-03T15:14:59+00:00",
-   "summary": "Animated epic “The Violinist” won best feature film and best animation at the Asian Academy Creative Awards on Thursday, giving Singapore a coveted win in the feature category, though Japan topped the overall tally with…",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Ervin-Han-AACA.jpg"
+   "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+   "link": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-03T21:41:18+00:00",
+   "summary": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item?id=50752861 Points: 294 # Comments: 203",
+   "image": null
   },
   {
-   "title": "Josh Safdie on Producing Slate, Including Kyle Edward Ball’s ‘The Land of Nod’: ‘This Is Like No Horror Film Ever Made’",
-   "link": "https://variety.com/2026/film/festivals/josh-safdie-producing-slate-1236963762/",
-   "source": "Variety",
-   "category": "pop",
-   "published": "2026-12-03T15:10:51+00:00",
-   "summary": "Josh Safdie is keeping quiet about his next directorial outing after “Marty Supreme,” but as a producer, the recent Oscar nominee has plenty to share. After all, 2027 looks like a big year for Central Pictures, the…",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Josh-Safdie.jpg"
+   "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+   "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "published": "2026-12-03T21:38:30+00:00",
+   "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-500x500.webp"
   },
   {
-   "title": "Farage tells Zia Yusuf ‘I’m the boss’ after claim ex-Tories in Reform UK are banned from devising migration policy – UK politics live",
+   "title": "Congress to Jensen: Seriously?",
+   "link": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+   "source": "The Verge",
+   "category": "tech",
+   "published": "2026-12-03T21:36:56+00:00",
+   "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable…",
+   "image": null
+  },
+  {
+   "title": "Twitch’s new CEO says gaming prepared him to become an executive",
+   "link": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+   "source": "The Verge",
+   "category": "tech",
+   "published": "2026-12-03T21:33:10+00:00",
+   "summary": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down…",
+   "image": null
+  },
+  {
+   "title": "Licence fee decision will be made with cost of living in mind, PM says",
+   "link": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "category": "politics",
+   "published": "2026-12-03T21:29:18+00:00",
+   "summary": "Andy Burnham's comments come after speculation that streaming subscribers may be made to pay a levy to fund the BBC.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8101/live/0dffd380-ef39-11f1-8877-c55f6d31b950.jpg"
+  },
+  {
+   "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
+   "link": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
+   "source": "The Verge",
+   "category": "tech",
+   "published": "2026-12-03T21:28:07+00:00",
+   "summary": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from Best Buy — down…",
+   "image": null
+  },
+  {
+   "title": "Honeypots that hack the hacking agent back",
+   "link": "https://github.com/NebuSec/ArtexPot",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-03T21:20:34+00:00",
+   "summary": "Article URL: https://github.com/NebuSec/ArtexPot Comments URL: https://news.ycombinator.com/item?id=50752625 Points: 82 # Comments: 25",
+   "image": null
+  },
+  {
+   "title": "Tech titan fumbles through fiery Senate hearing over China sales and alleged spy ties",
+   "link": "https://www.foxnews.com/politics/tech-titan-fumbles-fiery-senate-hearing-china-sales-alleged-spy-ties",
+   "source": "Fox News Politics",
+   "category": "politics",
+   "published": "2026-12-03T21:02:23+00:00",
+   "summary": "Nvidia CEO Jensen Huang said he didn't know or couldn't remember about once every nine minutes as senators pressed him on chip diversions to China.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/jensen-huang-nvidia-sentae-hearing-1.png?ve=1&tl=1"
+  },
+  {
+   "title": "Two intact royal tombs discovered in Guatemalan jungle",
+   "link": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "published": "2026-12-03T20:35:00+00:00",
+   "summary": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tombs1-500x500.jpg"
+  },
+  {
+   "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+   "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-03T20:30:54+00:00",
+   "summary": "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 Comments URL: https://news.ycombinator.com/item?id=50751970 Points: 320 # Comments: 65",
+   "image": null
+  },
+  {
+   "title": "Government backs 'next generation' nuclear plans",
+   "link": "https://www.bbc.co.uk/news/articles/c3pw4kp9vgrpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "category": "politics",
+   "published": "2026-12-03T20:30:18+00:00",
+   "summary": "Under plans, Hartlepool will see Europe’s first commercial advanced modular reactor development.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/65e9/live/1514bc10-ef18-11f1-8cfa-0705f7da6c54.jpg"
+  },
+  {
+   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+   "source": "The Verge",
+   "category": "tech",
+   "published": "2026-12-03T20:22:46+00:00",
+   "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint…",
+   "image": null
+  },
+  {
+   "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+   "link": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "published": "2026-12-03T20:22:32+00:00",
+   "summary": "Happy Rocky Day!",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120326a-lg-500x500.jpg"
+  },
+  {
+   "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+   "link": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-03T20:15:19+00:00",
+   "summary": "Article URL: https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901 Comments URL: https://news.ycombinator.com/item?id=50751763 Points: 159 # Comments: 60",
+   "image": null
+  },
+  {
+   "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
+   "link": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+   "source": "The Verge",
+   "category": "tech",
+   "published": "2026-12-03T20:13:23+00:00",
+   "summary": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the…",
+   "image": null
+  },
+  {
+   "title": "Google gives Googlebook OS some much-needed attention in big December update",
+   "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "published": "2026-12-03T20:01:42+00:00",
+   "summary": "Google is addressing several notable pain points in its new laptop OS.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/Googlebooks-8-500x500.jpg"
+  },
+  {
+   "title": "The most important indicator in AI hasn’t turned red yet",
+   "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-03T19:59:55+00:00",
+   "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+   "image": null
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+   "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-03T19:52:11+00:00",
+   "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+   "image": null
+  },
+  {
+   "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+   "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "published": "2026-12-03T19:50:34+00:00",
+   "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ukraine-robot-with-baby-500x500.jpg"
+  },
+  {
+   "title": "Soros-backed prosecutor Steve Descano back in hot seat amid eye-popping crime increase in Fairfax, Virginia",
+   "link": "https://www.foxnews.com/politics/soros-backed-prosecutor-steve-descano-hot-seat-amid-eye-popping-crime-increase-fairfax-virginia",
+   "source": "Fox News Politics",
+   "category": "politics",
+   "published": "2026-12-03T19:50:04+00:00",
+   "summary": "Fairfax County Commonwealth's Attorney Steve Descano faces Trump and DHS scrutiny as violent crime climbed 33% in his tenure, while Democrats call the reports cherry-picked.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/931/523/Descano-and-Kincaid-in-Congress-1.jpg?ve=1&tl=1"
+  },
+  {
+   "title": "Home Office strips university of licence to sponsor international students",
+   "link": "https://www.theguardian.com/education/2026/dec/03/home-office-buckinghamshire-new-university-licence-international-students",
+   "source": "The Guardian",
+   "category": "politics",
+   "published": "2026-12-03T19:41:10+00:00",
+   "summary": "Buckinghamshire New University calls decision ‘unjustified’ as hundreds of students face upheaval A public university in England has been stripped of its ability to accept international students, forcing hundreds –…",
+   "image": "https://i.guim.co.uk/img/media/25c801c6e5bc761daace7e19355f6e4228103b05/435_0_5031_4024/master/5031.jpg?width=140&quality=85&auto=format&fit=max&s=bccb5b3dfecaeb4c7a232da3e100a032"
+  },
+  {
+   "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+   "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "published": "2026-12-03T19:28:02+00:00",
+   "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-1952157610-500x500-1753386908.jpg"
+  },
+  {
+   "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
+   "link": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "published": "2026-12-03T19:17:46+00:00",
+   "summary": "Sen. Tillis thwarts plan to confirm FCC candidate in package of 100 nominations.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/thom-tillis-500x500.jpg"
+  },
+  {
+   "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+   "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+   "source": "NPR Politics",
+   "category": "politics",
+   "published": "2026-12-03T19:17:02+00:00",
+   "summary": "Huang acknowledged for the first time that Nvidia's advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence.",
+   "image": null
+  },
+  {
+   "title": "Scotland to freeze higher tax thresholds in effort to plug spending gap",
+   "link": "https://www.theguardian.com/politics/2026/dec/03/scotland-budget-freeze-higher-tax-thresholds-private-jets-spending-gap",
+   "source": "The Guardian",
+   "category": "politics",
+   "published": "2026-12-03T19:16:09+00:00",
+   "summary": "Jenny Gilruth’s first budget, criticised by some finance bodies for lack of transparency, also includes 400% duty rise for private jets Scottish ministers have vowed to raise about £1.4bn through taxes on middle and…",
+   "image": "https://i.guim.co.uk/img/media/eede008ef4b4cfdb8ab3de409c1620e66bd25dd8/539_0_4408_3527/master/4408.jpg?width=140&quality=85&auto=format&fit=max&s=28da190b44aec851286d528a4faae838"
+  },
+  {
+   "title": "ICE 'weakened officer readiness' for thousands of recruits in deportation wing by reducing training: watchdog",
+   "link": "https://www.foxnews.com/politics/ice-weakened-officer-readiness-thousands-recruits-deportation-wing-reducing-training-watchdog",
+   "source": "Fox News Politics",
+   "category": "politics",
+   "published": "2026-12-03T19:15:22+00:00",
+   "summary": "A DHS watchdog says ICE weakened officer readiness by cutting basic training up to 45 percent for over 2,200 deportation officers before field deployment.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/ice-ero-agents-protesters-newark-1.jpg?ve=1&tl=1"
+  },
+  {
+   "title": "YouTube TV’s base plan price is increasing by $7",
+   "link": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-03T19:10:41+00:00",
+   "summary": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
+   "image": null
+  },
+  {
+   "title": "Jeffries, Trump phone call focused on ‘healthcare and immigration’ ahead of new Congress taking office",
+   "link": "https://www.foxnews.com/politics/jeffries-trump-phone-call-focused-healthcare-immigration-ahead-new-congress-taking-office",
+   "source": "Fox News Politics",
+   "category": "politics",
+   "published": "2026-12-03T19:07:08+00:00",
+   "summary": "House Speaker-designate Hakeem Jeffries and President Donald Trump spoke Thursday for the first time since the midterm elections, Jeffries' office said.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Hakeem-Jeffries-Donald-Trump-1.jpg?ve=1&tl=1"
+  },
+  {
+   "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
+   "link": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-03T19:02:41+00:00",
+   "summary": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
+   "image": null
+  },
+  {
+   "title": "Angel mom blames Newsom CDL policies for newlyweds' deaths as DHS announces 5,188 illegal trucker arrests",
+   "link": "https://www.foxnews.com/politics/angel-mom-blames-newsom-cdl-policies-newlyweds-deaths-dhs-announces-5188-illegal-trucker-arrests",
+   "source": "Fox News Politics",
+   "category": "politics",
+   "published": "2026-12-03T18:55:12+00:00",
+   "summary": "Libby Carter, whose newlywed son died in an Oregon truck crash, joined Homeland Security as it announced 5,188 arrests over illegally issued CDLs.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/libby-carter-presser-1.jpg?ve=1&tl=1"
+  },
+  {
+   "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+   "link": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+   "source": "The Verge",
+   "category": "tech",
+   "published": "2026-12-03T18:42:42+00:00",
+   "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X…",
+   "image": null
+  },
+  {
+   "title": "Trump called to congratulate Schumer after veteran Dem lawmaker's leadership win",
+   "link": "https://www.foxnews.com/politics/trump-called-congratulate-schumer-veteran-dem-lawmaker-leadership-win",
+   "source": "Fox News Politics",
+   "category": "politics",
+   "published": "2026-12-03T18:39:57+00:00",
+   "summary": "President Trump called to congratulate Senate Democratic Leader Chuck Schumer for winning the Senate Democratic leadership contest, according to a source familiar with the call.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/TRUMP-SCHUMER-2-1.jpg?ve=1&tl=1"
+  },
+  {
+   "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+   "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "published": "2026-12-03T18:39:06+00:00",
+   "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-500x500-1796320629.jpg"
+  },
+  {
+   "title": "Director general of No 10 North to leave role",
+   "link": "https://www.bbc.co.uk/news/articles/ckd71z8xzewpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "category": "politics",
+   "published": "2026-12-03T18:33:51+00:00",
+   "summary": "Sam Lister, who set up the new Manchester office in July, is moving to another civil service role, the BBC understands.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bcd8/live/7abc8050-ef42-11f1-ac9e-c777e43aa98b.jpg"
+  },
+  {
+   "title": "Flux 3.1 Image",
+   "link": "https://bfl.ai/blog/flux-3-1",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-03T18:30:20+00:00",
+   "summary": "Article URL: https://bfl.ai/blog/flux-3-1 Comments URL: https://news.ycombinator.com/item?id=50750293 Points: 146 # Comments: 45",
+   "image": null
+  },
+  {
+   "title": "Post-quantum key exchange in Tailscale v1.106",
+   "link": "https://tailscale.com/blog/pqc-key-exchange",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-03T18:29:02+00:00",
+   "summary": "Article URL: https://tailscale.com/blog/pqc-key-exchange Comments URL: https://news.ycombinator.com/item?id=50750276 Points: 408 # Comments: 71",
+   "image": null
+  },
+  {
+   "title": "If Conservatives prize free speech, why is Kemi Badenoch so keen on mind control? | Simon Jenkins",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/03/conservatives-kemi-badenoch-tory-mps-leader-party",
+   "source": "The Guardian",
+   "category": "politics",
+   "published": "2026-12-03T18:14:29+00:00",
+   "summary": "Broadmindedness was once a Tory strength. By seeking only MPs who agree with her, the leader is damaging her party and the nation What is the matter with Kemi Badenoch, the ever more eccentric leader of the Conservative…",
+   "image": "https://i.guim.co.uk/img/media/70342b8f7cab33da53ab3c2bcb8725a79bf0413f/433_0_4316_3454/master/4316.jpg?width=140&quality=85&auto=format&fit=max&s=312ea4973986697da77ab63f62067392"
+  },
+  {
+   "title": "Fort Hood gunman claims Trump green lit execution because he’s Muslim as case heads to Supreme Court",
+   "link": "https://www.foxnews.com/politics/fort-hood-gunman-claims-trump-green-lit-execution-because-hes-muslim-case-heads-supreme-court",
+   "source": "Fox News Politics",
+   "category": "politics",
+   "published": "2026-12-03T18:06:59+00:00",
+   "summary": "Fort Hood shooter Nidal Hasan claims Trump approved his death sentence over anti-Muslim bias as his lawyers urge the Supreme Court to reinstate a stay.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/trump-hasan-hegseth-3-split-1.jpg?ve=1&tl=1"
+  },
+  {
+   "title": "Farage tells Zia Yusuf ‘I’m the boss’ after claim ex-Tories in Reform UK are banned from devising migration policy – as it happened",
    "link": "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
    "source": "The Guardian",
    "category": "politics",
-   "published": "2026-12-03T15:07:41+00:00",
+   "published": "2026-12-03T18:01:01+00:00",
    "summary": "Reform leader rebukes his home affairs spokesman for having previous claim that former Tories were banned from policy decisions Nigel Farage , the Reform UK leader, and Zia Yusuf , the party’s home affairs spokesperson…",
    "image": "https://i.guim.co.uk/img/media/6b74e62c3ca7e659f014b677beeca7a167233d31/0_0_6254_5003/master/6254.jpg?width=140&quality=85&auto=format&fit=max&s=005407cde49959ff47243313ec055abd"
   },
   {
-   "title": "Tunji Balogun Named President of Urban Music at Warner Records",
-   "link": "https://www.billboard.com/pro/tunji-balogun-warner-records-head-urban-music/",
-   "source": "Billboard",
-   "category": "pop",
-   "published": "2026-12-03T15:05:47+00:00",
-   "summary": "The new role follows Balogun's departure as chairman and CEO of Def Jam amid Universal Music's restructure.",
-   "image": null
-  },
-  {
-   "title": "Warner Records Names Tunji Balogun President of Urban Music",
-   "link": "https://variety.com/2026/music/news/warner-records-tunji-balogun-president-urban-music-1236964326/",
-   "source": "Variety",
-   "category": "pop",
-   "published": "2026-12-03T15:05:44+00:00",
-   "summary": "Warner Records has announced the appointment of Tunji Balogun to the role of President, Urban Music. Based in Los Angeles and reporting to Warner Records Group Chairman & CEO Aaron Bay-Schuck, Balogun will lead the…",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Tunji-Balogun-e1796309966592.jpeg"
-  },
-  {
-   "title": "‘He Would Have Loved To See It Continue’: Barry Manilow, Brandi Carlile and More On Best Clive Davis Pre-Grammy Gala Memories",
-   "link": "https://www.billboard.com/lists/clive-davis-pre-grammy-gala-stories/",
-   "source": "Billboard",
-   "category": "pop",
-   "published": "2026-12-03T15:05:00+00:00",
-   "summary": "Fifty years after its start, it’s impossible to imagine Grammy Week without the celebrity-studded event — which is continuing even after the passing of its founder and consummate host.",
-   "image": null
-  },
-  {
-   "title": "Ford issues massive recall after exhaust leaks kill two",
-   "link": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
-   "source": "Ars Technica",
+   "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+   "link": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+   "source": "TechCrunch",
    "category": "tech",
-   "published": "2026-12-03T15:00:02+00:00",
-   "summary": "Cracks in the catalyst’s intake cone can allow carbon monoxide into the cabin.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2203101891-500x500.jpg"
-  },
-  {
-   "title": "The head of Zocdoc is preparing for a world without websites",
-   "link": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-   "source": "The Verge",
-   "category": "tech",
-   "published": "2026-12-03T15:00:00+00:00",
-   "summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents…",
+   "published": "2026-12-03T18:00:00+00:00",
+   "summary": "Pillowfort will be available to users aged 18 and above at launch.",
    "image": null
   },
   {
-   "title": "‘The Morning Show’ Season 5: Apple Drops First Look at Jennifer Aniston and Reese Witherspoon in Final Episodes and Sets Spring Release Date",
-   "link": "https://variety.com/2026/tv/news/the-morning-show-season-5-first-look-release-date-1236964278/",
-   "source": "Variety",
-   "category": "pop",
-   "published": "2026-12-03T15:00:00+00:00",
-   "summary": "“The Morning Show” is gearing up for its last hurrah. Apple TV’s starry, campy drama series will return for its fifth and final season on March 31. After a two-episode premiere, Apple will drop one episode per week on…",
-   "image": "https://variety.com/wp-content/uploads/2026/12/TheMorningShow_501_01277F.jpg"
+   "title": "GOP senators clash in public hearing: 'You're not going to keep your word'",
+   "link": "https://www.foxnews.com/politics/gop-senators-clash-public-hearing-youre-not-going-keep-your-word",
+   "source": "Fox News Politics",
+   "category": "politics",
+   "published": "2026-12-03T17:58:21+00:00",
+   "summary": "Republican Sen. Josh Hawley of Missouri and outgoing GOP Sen. Bill Cassidy of Louisiana sparred during a heated argument in a Senate committee hearing.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/hawley-cassidy-1.jpg?ve=1&tl=1"
   },
   {
-   "title": "Ella Langley and Olivia Dean Dominate Variety’s Hitmakers’ Top 25 Songs of 2026",
-   "link": "https://variety.com/2026/music/news/variety-hitmakers-top-25-songs-2026-ella-langley-1236962489/",
-   "source": "Variety",
-   "category": "pop",
-   "published": "2026-12-03T15:00:00+00:00",
-   "summary": "If the 2027 Grammy nominations weren’t sufficient proof, one look at the year’s top songs certainly amplifies the point: Women have dominated 2026. Two years ago, Ella Langley (who has four songs on this list) and…",
-   "image": "https://variety.com/wp-content/uploads/2026/12/FotoJet-4-e1784212411446.jpg"
+   "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+   "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "category": "politics",
+   "published": "2026-12-03T17:49:22+00:00",
+   "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg"
   },
   {
-   "title": "Olivia Rodrigo on Internet Boundaries, Taking a Break, Wanting Her Music in the ‘Glee’ Reboot and More: ‘I Have a Few Inklings’ About the Next Album",
-   "link": "https://variety.com/2026/music/news/olivia-rodrigo-music-break-glee-reboot-next-album-1236958274/",
-   "source": "Variety",
-   "category": "pop",
-   "published": "2026-12-03T15:00:00+00:00",
-   "summary": "In just eight hours, Olivia Rodrigo will sing her heart out to 20,000 screaming fans on her sold-out, 86-date “Unraveled” world tour. But this morning, she’s cozied up in an Atlanta hotel room in a plain white T-shirt…",
-   "image": "https://variety.com/wp-content/uploads/2026/11/Olivia-Rodrigo-Hitmakers.jpg"
+   "title": "'Landlord tax' to be introduced in Scotland, Gilruth announces in Budget",
+   "link": "https://www.bbc.co.uk/news/articles/c6qx5y8lgjn1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "category": "politics",
+   "published": "2026-12-03T17:44:42+00:00",
+   "summary": "Finance Secretary Jenny Gilruth has announced the government's tax and spending plans for 2027-28.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7607/live/e0935360-ef36-11f1-99b6-a35a62fa4264.jpg"
   },
   {
-   "title": "Hans Zimmer on Scoring ‘Dune: Part Three,’ ‘Harry Potter’ and Why His Emotional Journey Is Just Getting Started",
-   "link": "https://variety.com/2026/artisans/news/hans-zimmer-dune-part-three-harry-potter-scoring-1236953555/",
-   "source": "Variety",
+   "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
+   "link": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-03T17:40:44+00:00",
+   "summary": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
+   "image": null
+  },
+  {
+   "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+   "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-03T17:36:34+00:00",
+   "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+   "image": null
+  },
+  {
+   "title": "Prelude 9B open European model",
+   "link": "https://openeurollm.eu/blog/prelude-announcement",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-03T17:32:51+00:00",
+   "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 880 # Comments: 224",
+   "image": null
+  },
+  {
+   "title": "With every repetitive press conference, Farage the clone makes Reform slide down the polls | John Crace",
+   "link": "https://www.theguardian.com/politics/2026/dec/03/nigel-farage-press-conferences-reform-polls",
+   "source": "The Guardian",
+   "category": "politics",
+   "published": "2026-12-03T17:29:13+00:00",
+   "summary": "It’s clear that Nigel desperately needs an audience, even when, as now, he has nothing to say. Is his grip on his party slipping? Not another one. These days, a Nigel Farage press conference comes at you thick and fast…",
+   "image": "https://i.guim.co.uk/img/media/c1e921bde2dffc079ecf657cbfbafe44cd955812/1825_315_4622_3697/master/4622.jpg?width=140&quality=85&auto=format&fit=max&s=a2c46742c16e7c7d3eb9e3cac8a16efe"
+  },
+  {
+   "title": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
+   "link": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-03T17:25:40+00:00",
+   "summary": "The company adds PC gaming and a $99.99 Backbone Neo, designed with Sony, to bring familiar PlayStation controls to its device.",
+   "image": null
+  },
+  {
+   "title": "Burnham says government 'not dragging our feet' over Rosebank decision",
+   "link": "https://www.bbc.co.uk/news/articles/c9vg2dpj32v5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "category": "politics",
+   "published": "2026-12-03T17:21:29+00:00",
+   "summary": "There are splits in the Labour ranks over whether to give the green light to the project.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0be/live/2ecff280-d2f0-11f1-8d86-83eebc838351.jpg"
+  },
+  {
+   "title": "Rex is now available to everyone",
+   "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-03T17:20:53+00:00",
+   "summary": "Article URL: https://www.superlogical.com/updates/rex-available-to-everyone Comments URL: https://news.ycombinator.com/item?id=50749139 Points: 848 # Comments: 287",
+   "image": null
+  },
+  {
+   "title": "Government body critical of mayor's tram timeline",
+   "link": "https://www.bbc.co.uk/news/articles/c6m2l1jj7jm3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "category": "politics",
+   "published": "2026-12-03T17:12:53+00:00",
+   "summary": "A Treasury body criticises the focus on trams and also promises of \"spades in the ground\" by 2028.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09e5/live/7f6a0070-ef0e-11f1-bd44-5519a705eaf5.jpg"
+  },
+  {
+   "title": "Parkland survivor, gun rights advocates face off at Supreme Court: 'Common use' or 'unusually dangerous'?",
+   "link": "https://www.foxnews.com/politics/common-use-unusually-dangerous-parkland-survivor-gun-rights-advocates-face-off-supreme-court",
+   "source": "Fox News Politics",
+   "category": "politics",
+   "published": "2026-12-03T17:05:02+00:00",
+   "summary": "Parkland survivor Aalayah Eastmond rallied outside the Supreme Court Wednesday as justices weighed AR-15 bans in Connecticut and Cook County.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Gun-Control-Racist001-1-scaled.jpg?ve=1&tl=1"
+  },
+  {
+   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+   "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-03T16:40:08+00:00",
+   "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen…",
+   "image": null
+  },
+  {
+   "title": "Laravel for COBOL",
+   "link": "https://github.com/pihedy/laravel-cobol",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-03T16:37:44+00:00",
+   "summary": "Article URL: https://github.com/pihedy/laravel-cobol Comments URL: https://news.ycombinator.com/item?id=50748433 Points: 431 # Comments: 136",
+   "image": null
+  },
+  {
+   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+   "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-03T16:27:49+00:00",
+   "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+   "image": null
+  },
+  {
+   "title": "Illegal alien murders in DC suburb brushed off as ‘practically nothing’ by Cato Institute director",
+   "link": "https://www.foxnews.com/politics/illegal-alien-murders-dc-suburb-brushed-off-practically-nothing-cato-institute-director",
+   "source": "Fox News Politics",
+   "category": "politics",
+   "published": "2026-12-03T16:23:36+00:00",
+   "summary": "Cato Institute's David Bier called four killings by illegal aliens in Fairfax County, Virginia, \"practically nothing,\" sparking outrage among conservatives.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/david-bier-cato-institute.jpg?ve=1&tl=1"
+  },
+  {
+   "title": "Nvidia's $2.2 trillion wipeout isn't just a Silicon Valley crisis — it's hitting your 401(k)",
+   "link": "https://www.foxnews.com/politics/nvidia-2-2-trillion-wipeout-isnt-just-silicon-valley-crisis-hitting-your-401k",
+   "source": "Fox News Politics",
+   "category": "politics",
+   "published": "2026-12-03T16:00:24+00:00",
+   "summary": "Nvidia CEO Jensen Huang heads to Capitol Hill as a Wharton professor says November's $2.2 trillion sell-off is hitting Americans' retirement accounts.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/nvidia-market-sell-off-1.png?ve=1&tl=1"
+  },
+  {
+   "title": "Burnham to end ban on Catholic and Jewish PMs advising monarch on Church of England appointments",
+   "link": "https://www.theguardian.com/politics/2026/dec/03/andy-burnham-end-ban-catholic-jewish-prime-ministers-advising-monarch-church-of-england-appointments",
+   "source": "The Guardian",
+   "category": "politics",
+   "published": "2026-12-03T16:00:19+00:00",
+   "summary": "New law expected to come into effect ending ‘historical injustice’ after prime minister refuses to renounce faith For all new prime ministers, their formal appointment in an audience with the monarch carries with it an…",
+   "image": "https://i.guim.co.uk/img/media/588e67d23a53bec6a3feafb5e0a7d98d3a290edd/876_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=7a3fdfa08919be77b33d6675cd61515b"
+  },
+  {
+   "title": "Five of the best young adult books of 2026",
+   "link": "https://www.theguardian.com/books/2026/dec/03/five-of-the-best-young-adult-books-of-2026",
+   "source": "The Guardian Culture",
    "category": "pop",
-   "published": "2026-12-03T15:00:00+00:00",
-   "summary": "Hans Zimmer is currently in the middle of a world tour. He’s beaming with that post-performance adrenaline high, a post-show dinner awaiting him. Zimmer gushes as he spins his laptop around to show a desert view of…",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Hans-Zimmer-Feature-Portrait.jpg"
+   "published": "2026-12-03T16:00:19+00:00",
+   "summary": "A standout feminist fantasy, metaphysical mysteries, and power games in a medieval kingdom The Teller of Tall Tales Liz Hyder, illustrated by Tom de Freston (Pushkin) After years of estrangement, Oma’s grandchild begins…",
+   "image": "https://i.guim.co.uk/img/media/96052ba513e2ea8b944b35b9744a6f288d688366/0_343_2362_1890/master/2362.jpg?width=140&quality=85&auto=format&fit=max&s=626953435f169430320ca04c07ed9c73"
+  },
+  {
+   "title": "Two £36m donations to Reform UK came days before rules were tightened",
+   "link": "https://www.theguardian.com/politics/2026/dec/03/two-36m-donations-reform-uk-days-before-rules-tightened",
+   "source": "The Guardian",
+   "category": "politics",
+   "published": "2026-12-03T15:59:56+00:00",
+   "summary": "Cap on overseas contributors applies to those moving back to Britain after 25 March 2026, potentially covering Christopher Harborne and Ben Delo Nigel Farage’s Reform UK was given £72m by two billionaire crypto-donors…",
+   "image": "https://i.guim.co.uk/img/media/b3634e8ba00fed5170ae47ae8481061bec98daa1/198_0_3349_2681/master/3349.jpg?width=140&quality=85&auto=format&fit=max&s=1253b9f07b3c9babf3b794384215abd8"
+  },
+  {
+   "title": "Jimmy Kimmel on new Epstein files act: ‘The DoJ treats these like Christmas cards from a co-worker’",
+   "link": "https://www.theguardian.com/culture/2026/dec/03/jimmy-kimmel-epstein-files-trump",
+   "source": "The Guardian Culture",
+   "category": "pop",
+   "published": "2026-12-03T15:45:21+00:00",
+   "summary": "The host discussed the passage of a second Epstein transparency act and Jensen Huang’s testimony to Congress On Tuesday’s episode of Jimmy Kimmel Live!, the host opened with news that the US Senate near-unanimously…",
+   "image": "https://i.guim.co.uk/img/media/f637a9caee9b0eb0ab2d9c71b787ecb8d08fe512/245_0_1312_1050/master/1312.jpg?width=140&quality=85&auto=format&fit=max&s=c988c8f00e6f0cfc4bfaa2de80cf5025"
+  },
+  {
+   "title": "Is the UK government prepared for an AI attack? – podcast",
+   "link": "https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast",
+   "source": "The Guardian",
+   "category": "politics",
+   "published": "2026-12-03T15:39:50+00:00",
+   "summary": "Earlier this week, Andy Burnham seemed taken aback by the strength of the threat that AI posed after a cyber-attack on the Department for Work and Pensions. Speaking to MPs at the liaison committee, he said AI was…",
+   "image": "https://i.guim.co.uk/img/media/302a68f27eaf0c9cfc7f66a0b341325ea65f90d2/877_0_6400_5120/master/6400.jpg?width=140&quality=85&auto=format&fit=max&s=418219f268e9fc7ad0c6f9ddfad0b862"
+  },
+  {
+   "title": "‘He wanted to do a workout video called Drinking and Smoking Cigars’: readers’ tributes to Michael Caine",
+   "link": "https://www.theguardian.com/film/2026/dec/03/he-wanted-to-do-a-workout-video-called-drinking-and-smoking-cigars-readers-tributes-to-michael-caine",
+   "source": "The Guardian Culture",
+   "category": "pop",
+   "published": "2026-12-03T15:34:56+00:00",
+   "summary": "From buying records to introducing himself unnecessarily, the star of Alfie, Zulu and The Italian Job made friends wherever he went Michael Caine was an essential part of so many unforgettable movies. My father, now…",
+   "image": "https://i.guim.co.uk/img/media/3f7e0e8d65a3cf2c0bc58b021a9532c26943e96b/747_188_2325_1860/master/2325.jpg?width=140&quality=85&auto=format&fit=max&s=b161f79b1668b3bae71150b4fa9b2e14"
   },
   {
    "title": "Dems fight Trump pledge to ‘clean up’ notorious sanctuary county as slain woman’s mom urges intervention",
@@ -191,130 +1244,13 @@
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/donald-trump-cheryl-minter.jpg?ve=1&tl=1"
   },
   {
-   "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-   "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+   "title": "Tech companies issue urgent call for advanced security over AI threat",
+   "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
    "source": "BBC Politics",
    "category": "politics",
-   "published": "2026-12-03T14:53:09+00:00",
-   "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg"
-  },
-  {
-   "title": "1 in 3 Americans skip medical care in recent months due to cost, per Gallup poll",
-   "link": "https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-03T14:52:13+00:00",
-   "summary": "Article URL: https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a Comments URL: https://news.ycombinator.com/item?id=50746592 Points: 29 # Comments: 4",
-   "image": null
-  },
-  {
-   "title": "Flock's cameras are everywhere. Its customers are starting to disappear",
-   "link": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "published": "2026-12-03T14:50:20+00:00",
-   "summary": "Flock is realizing that mass surveillance has a PR problem.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/flockprotest-500x500.jpg"
-  },
-  {
-   "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-   "link": "https://www.grilled.media/feed-a-bee/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-03T14:43:06+00:00",
-   "summary": "Article URL: https://www.grilled.media/feed-a-bee/ Comments URL: https://news.ycombinator.com/item?id=50746447 Points: 74 # Comments: 30",
-   "image": null
-  },
-  {
-   "title": "Rapid growth in children’s homes in England attracting ‘shady world’ of criminal gangs",
-   "link": "https://www.theguardian.com/education/2026/dec/03/childrens-homes-illegal-england-criminal-gangs-ofsted",
-   "source": "The Guardian",
-   "category": "politics",
-   "published": "2026-12-03T14:39:38+00:00",
-   "summary": "Hundreds of children continue to live in illegal, unregistered homes without safeguards, Ofsted finds The rapid growth in children’s homes in England is attracting a “shady world” of profiteers, money launderers and…",
-   "image": "https://i.guim.co.uk/img/media/17052718b449f24288dd7cdbaa8dd313d377cc62/538_0_5423_4338/master/5423.jpg?width=140&quality=85&auto=format&fit=max&s=0935e2c360dd6be7e7558181674d688e"
-  },
-  {
-   "title": "Marvel Unveils Ultra-Rare ‘Avengers: Doomsday’ Trading Cards Featuring Autographed Cards From Chris Evans, Florence Pugh and Pedro Pascal",
-   "link": "https://variety.com/2026/shopping/news/avengers-doomsday-trading-cards-autographed-marvel-shop-online-1236964271/",
-   "source": "Variety",
-   "category": "pop",
-   "published": "2026-12-03T14:32:44+00:00",
-   "summary": "Doctor Doom is coming for the trading card world. Topps is putting Marvel’s newest big-screen villain front and center in its 2026 Topps Chrome Marvel Studios collection, which marks the trading card debut of the…",
-   "image": "https://variety.com/wp-content/uploads/2026/12/topps-avengers-doomsday-trading-cards.png"
-  },
-  {
-   "title": "Pink Floyd Release Early Version of ‘Dogs’ to Mark 50th Anniversary of ‘Animals’ Cover Shoot",
-   "link": "https://www.rollingstone.com/music/music-news/pink-floyd-dogs-50th-animals-1235668354/",
-   "source": "Rolling Stone",
-   "category": "pop",
-   "published": "2026-12-03T14:32:13+00:00",
-   "summary": "Fifty years ago today, Pink Floyd made rock history by launching an inflatable pig named \"Algie\" into the sky above London's Battersea Power Station",
-   "image": null
-  },
-  {
-   "title": "CD Baby Relaunches Distribution Platform Under Virgin Music",
-   "link": "https://www.billboard.com/pro/cd-baby-relaunches-distribution-platform-virgin-music/",
-   "source": "Billboard",
-   "category": "pop",
-   "published": "2026-12-03T14:30:04+00:00",
-   "summary": "The platform's relaunch, which now combines AI-powered release checks with human review, follows CD Baby's support of the IFPI’s Streaming Integrity Initiative.",
-   "image": null
-  },
-  {
-   "title": "Backbone made a free PC game streaming app for phones and TVs, and it rules",
-   "link": "https://www.theverge.com/tech/1048236/backbone-pc-remote-play-streaming-apple-tv-roku-hands-on",
-   "source": "The Verge",
-   "category": "tech",
-   "published": "2026-12-03T14:30:00+00:00",
-   "summary": "Backbone's phone-gripping controllers are great, and its mobile app has long been a convenient way to stream console games on the go. Now Backbone is adding PC game streaming to the menu - and it's free even if you…",
-   "image": null
-  },
-  {
-   "title": "Backbone’s PlayStation-friendly mobile controller now looks more like a DualShock",
-   "link": "https://www.theverge.com/tech/1048953/backbone-neo-playstation-mobile-controller-ios-android-pc-streaming",
-   "source": "The Verge",
-   "category": "tech",
-   "published": "2026-12-03T14:30:00+00:00",
-   "summary": "When Backbone debuted the PlayStation version of its clamp-on smartphone controller four years ago, it left some Sony fans confused with the company's decision to use an asymmetrical thumbstick layout commonly found on…",
-   "image": null
-  },
-  {
-   "title": "A Decade After Leaving, JoJo Siwa Takes It Back to One in Trailer For Season 3 of ‘Dance Moms: New Era’: ‘Welcome to California’",
-   "link": "https://www.billboard.com/culture/tv-film/jojo-siwa-star-season-3-dance-moms-new-era-1236393783/",
-   "source": "Billboard",
-   "category": "pop",
-   "published": "2026-12-03T14:24:07+00:00",
-   "summary": "The singer and dancer who got her start on Dance Moms when she was a pre-teen is back in the fold for the spin-off that debuts on Thursday (Dec. 3).",
-   "image": null
-  },
-  {
-   "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-   "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "published": "2026-12-03T14:20:33+00:00",
-   "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
-   "image": null
-  },
-  {
-   "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
-   "link": "https://github.com/giovantenne/nixorium",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-03T14:15:12+00:00",
-   "summary": "Article URL: https://github.com/giovantenne/nixorium Comments URL: https://news.ycombinator.com/item?id=50746009 Points: 4 # Comments: 1",
-   "image": null
-  },
-  {
-   "title": "Ford rethinks hands-free driving from the chip up, starting with its Fathom electric truck",
-   "link": "https://techcrunch.com/2026/12/03/ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-its-fathom-electric-truck/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "published": "2026-12-03T14:09:00+00:00",
-   "summary": "Ford said Wednesday the advanced driving system is inexpensive enough to make the hardware standard on all Fathom vehicles, which are expected to go on sale in 2027 with a planned starting price of $28,350.",
-   "image": null
+   "published": "2026-12-03T14:55:41+00:00",
+   "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg"
   },
   {
    "title": "Birthplace of American Revolution draws fire over ‘snitch line’ plan to let neighbors report each other",
@@ -326,15 +1262,6 @@
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/931/523/REV-WAR-BATTLEFIELDS-ARCHAEOLOGY-DISCOVERY-HISTORY-1.jpeg?ve=1&tl=1"
   },
   {
-   "title": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
-   "link": "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "published": "2026-12-03T14:00:19+00:00",
-   "summary": "It will show up first in the sub-$30,000 Fathom, then other gas and electric models.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ford-ADAS-500x500.jpg"
-  },
-  {
    "title": "Grand Theft Auto VI split the American right into moralisers v manosphere – but neither wants women along for the joyride",
    "link": "https://www.theguardian.com/games/2026/dec/03/grand-theft-auto-vi-has-divided-the-american-right-but-not-on-reactionary-sexual-politics",
    "source": "The Guardian Culture",
@@ -342,87 +1269,6 @@
    "published": "2026-12-03T14:00:16+00:00",
    "summary": "While voices on Fox have been hitting the moral panic button about its amorality, alt-right gamers complain it’s gone woke – but both sides are showing how outdated they remain united in their sexual politics When Grand…",
    "image": "https://i.guim.co.uk/img/media/1053f6360dabcacdca096ffd5b58208f62a9358b/332_0_2699_2160/master/2699.jpg?width=140&quality=85&auto=format&fit=max&s=72442043f7a5a43d9d4493dfd47ebb62"
-  },
-  {
-   "title": "The 100 Best Songs of 2026",
-   "link": "https://www.rollingstone.com/music/music-lists/best-songs-of-2026-1235657548/",
-   "source": "Rolling Stone",
-   "category": "pop",
-   "published": "2026-12-03T14:00:04+00:00",
-   "summary": "Hip-hop anthems, soul divas, indie upstarts, reggaeton beats, disco kicks, and more",
-   "image": null
-  },
-  {
-   "title": "Can Ford democratize hands-free driving?",
-   "link": "https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving",
-   "source": "The Verge",
-   "category": "tech",
-   "published": "2026-12-03T14:00:00+00:00",
-   "summary": "When it goes on sale next year, Ford's all-new Fathom electric truck will have some unexpected perks, like bidirectional charging, embedded Apple Maps, and a sleek, aerodynamic shape for improved battery range. But the…",
-   "image": null
-  },
-  {
-   "title": "Xgimi is introducing a laser engraver with a projector that previews your design",
-   "link": "https://www.theverge.com/tech/1048833/xgimi-makezen-laser-engraver-projector-diy",
-   "source": "The Verge",
-   "category": "tech",
-   "published": "2026-12-03T14:00:00+00:00",
-   "summary": "After expanding from projectors to smart glasses earlier this year with its MemoMind One, Xgimi is once again leveraging its expertise in optics for a new product line that will focus on precision creative tools. The…",
-   "image": null
-  },
-  {
-   "title": "Leica’s Q3 43 camera now comes in an $8,500 black-and-white-only version",
-   "link": "https://www.theverge.com/gadgets/1049225/leica-q3-43-monochrom-black-and-white-camera-price-specs",
-   "source": "The Verge",
-   "category": "tech",
-   "published": "2026-12-03T14:00:00+00:00",
-   "summary": "Leica is announcing the Q3 43 Monochrom, an $8,500 black-and-white-only digital camera based on its current 43mm Q3 variant. This is the third Monochrom offering of Leica's current portfolio, after the M11 Monochrom and…",
-   "image": null
-  },
-  {
-   "title": "Flo expands into telehealth with Flo Clinic, acquisition of Elektra Health",
-   "link": "https://techcrunch.com/2026/12/03/flo-expands-into-telehealth-with-flo-clinic-acquisition-of-elektra-health/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "published": "2026-12-03T14:00:00+00:00",
-   "summary": "Flo Clinic will initially offer care for perimenopause, with plans to expand into other areas of reproductive, hormonal, and overall health in the coming months.",
-   "image": null
-  },
-  {
-   "title": "Adéla, Slayyyter, Sienna Spiro & More Nominated for 2027 TikTok Awards US: Full Nominations List",
-   "link": "https://www.billboard.com/lists/2027-tiktok-awards-us-nominees-list-adela-slayyyter/",
-   "source": "Billboard",
-   "category": "pop",
-   "published": "2026-12-03T14:00:00+00:00",
-   "summary": "Nicole Kidman, Jonas Brothers & Zara Larsson are among the nominees for muse of the year.",
-   "image": null
-  },
-  {
-   "title": "In Rare Interview, Britney Spears Calls Her 45th Birthday ‘Forever’ Zine a ‘Trip Down Memory Lane’",
-   "link": "https://www.billboard.com/music/pop/britney-spears-interview-45th-birthday-forever-zine-merch-1236393764/",
-   "source": "Billboard",
-   "category": "pop",
-   "published": "2026-12-03T13:53:23+00:00",
-   "summary": "The singer says the throwback pics are from a time before social media, \"when you told a story with your outfits on and off stage.\"",
-   "image": null
-  },
-  {
-   "title": "What formal verification is in reality",
-   "link": "https://formalverification.fail/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-03T13:43:58+00:00",
-   "summary": "Article URL: https://formalverification.fail/ Comments URL: https://news.ycombinator.com/item?id=50745550 Points: 21 # Comments: 10",
-   "image": null
-  },
-  {
-   "title": "Two £36m donations to Reform UK came days before rules were tightened",
-   "link": "https://www.theguardian.com/politics/2026/dec/03/two-36m-donations-reform-uk-days-before-rules-tightened",
-   "source": "The Guardian",
-   "category": "politics",
-   "published": "2026-12-03T13:31:54+00:00",
-   "summary": "Cap on overseas contributors applies to those moving back to Britain after 25 March 2026, potentially covering Christopher Harborne and Ben Delo UK politics live – latest updates Nigel Farage’s Reform UK was given £72m…",
-   "image": "https://i.guim.co.uk/img/media/b3634e8ba00fed5170ae47ae8481061bec98daa1/198_0_3349_2681/master/3349.jpg?width=140&quality=85&auto=format&fit=max&s=1253b9f07b3c9babf3b794384215abd8"
   },
   {
    "title": "Trump doubles down on Hegseth support, denies searching for replacement",
@@ -443,69 +1289,6 @@
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/29d663a3-blake-miguez.jpg?ve=1&tl=1"
   },
   {
-   "title": "Workers' share of economic pie has slid to less than 50%",
-   "link": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-03T13:25:18+00:00",
-   "summary": "Article URL: https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236 Comments URL: https://news.ycombinator.com/item?id=50745275 Points: 171 # Comments: 133",
-   "image": null
-  },
-  {
-   "title": "Transferring Human Thoughts into Qwen",
-   "link": "https://ruxytrace.com/research/thought-transfer/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-03T13:20:42+00:00",
-   "summary": "Article URL: https://ruxytrace.com/research/thought-transfer/ Comments URL: https://news.ycombinator.com/item?id=50745210 Points: 53 # Comments: 13",
-   "image": null
-  },
-  {
-   "title": "All Software Sucks",
-   "link": "https://harmful.cat-v.org/software/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-03T13:16:56+00:00",
-   "summary": "Article URL: https://harmful.cat-v.org/software/ Comments URL: https://news.ycombinator.com/item?id=50745164 Points: 79 # Comments: 71",
-   "image": null
-  },
-  {
-   "title": "LIVE CHAT: Nvidia's Jensen Huang testifies in public Senate hearing",
-   "link": "https://www.foxnews.com/politics/live-chat-nvidias-jensen-huang-testifies-public-senate-hearing",
-   "source": "Fox News Politics",
-   "category": "politics",
-   "published": "2026-12-03T13:05:21+00:00",
-   "summary": "Nvidia CEO Jensen Huang testifies in a highly anticipated open Senate hearing. Watch the stream here and give us your thoughts as the hearing unfolds.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/jensen-huang-nvidia-capitol-hill.jpg?ve=1&tl=1"
-  },
-  {
-   "title": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here’s how it will build one.",
-   "link": "https://techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "published": "2026-12-03T13:00:00+00:00",
-   "summary": "Inertia Enterprises wants to build a power plant with 1,000 lasers, but first it needs to build one. Here's how that will happen.",
-   "image": null
-  },
-  {
-   "title": "Alicia Keys and Swizz Beatz Talk First Joint Album, ‘Lovers Rose’: ‘An Invitation to Let Your Nervous System Breathe’",
-   "link": "https://www.billboard.com/music/rb-hip-hop/alicia-keys-swizz-beatz-talk-first-joint-album-lovers-rose-1236393749/",
-   "source": "Billboard",
-   "category": "pop",
-   "published": "2026-12-03T12:59:16+00:00",
-   "summary": "Keys is gearing up to perform during the pre-game for Super Bowl LXI on Feb. 14.",
-   "image": null
-  },
-  {
-   "title": "Stop It. Just Stop It",
-   "link": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-03T12:40:15+00:00",
-   "summary": "Article URL: https://www.science.org/content/blog-post/stop-it-just-stop-it Comments URL: https://news.ycombinator.com/item?id=50744748 Points: 771 # Comments: 373",
-   "image": null
-  },
-  {
    "title": "'Christmas arrives' for Alstom with £1.7bn rail deal",
    "link": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Politics",
@@ -515,24 +1298,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4aed/live/607cc510-ee75-11f1-b90e-97940d1d4fba.png"
   },
   {
-   "title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
-   "link": "https://github.com/hyscaler/HyScribe",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-03T12:28:00+00:00",
-   "summary": "Article URL: https://github.com/hyscaler/HyScribe Comments URL: https://news.ycombinator.com/item?id=50744619 Points: 59 # Comments: 47",
-   "image": null
-  },
-  {
-   "title": "Cloudflare will be fully post-quantum in 2027",
-   "link": "https://blog.cloudflare.com/project-quantum-leap/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-03T12:26:38+00:00",
-   "summary": "Article URL: https://blog.cloudflare.com/project-quantum-leap/ Comments URL: https://news.ycombinator.com/item?id=50744609 Points: 328 # Comments: 178",
-   "image": null
-  },
-  {
    "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
    "link": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
    "source": "NPR Politics",
@@ -540,33 +1305,6 @@
    "published": "2026-12-03T12:24:02+00:00",
    "summary": "The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells' parents sit down for an interview with NPR.",
    "image": null
-  },
-  {
-   "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
-   "link": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "published": "2026-12-03T12:15:38+00:00",
-   "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMD_Ryzen_8000_G-Series-Processors-500x426.png"
-  },
-  {
-   "title": "Backstreet Boys Expand Residency at The O2 Arena’s 20th Anniversary Celebrations: See Full Lineup",
-   "link": "https://www.billboard.com/lists/o2-20th-anniversary-celebration-lineup-concerts/",
-   "source": "Billboard",
-   "category": "pop",
-   "published": "2026-12-03T12:13:47+00:00",
-   "summary": "Maisie Peters will kick off the celebrations in May 2027.",
-   "image": null
-  },
-  {
-   "title": "Foreign ‘businesswoman’ nabbed at US airport accused of mining Washington insiders for sensitive intel",
-   "link": "https://www.foxnews.com/politics/foreign-businesswoman-nabbed-us-airport-accused-mining-washington-insiders-sensitive-intel",
-   "source": "Fox News Politics",
-   "category": "politics",
-   "published": "2026-12-03T12:00:56+00:00",
-   "summary": "Di Jin allegedly gathered intelligence for the Chinese Communist Party while posing as a Beijing think tank businesswoman, with U.S. officials.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/08/931/523/kash-patel-dc-crackdown-fbi_05.jpg?ve=1&tl=1"
   },
   {
    "title": "Sure, the Greens would win seats if Labour approves Rosebank. But the climate vandals would win too | Zack Polanski",
@@ -587,33 +1325,6 @@
    "image": "https://i.guim.co.uk/img/media/5cad40ad39a45de8c64cbc662cb446304a0bd0a9/0_328_2298_1838/master/2298.jpg?width=140&quality=85&auto=format&fit=max&s=2a325369f46f613386486245274fe84a"
   },
   {
-   "title": "2026 showed that Windows cannot be Xbox",
-   "link": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally",
-   "source": "The Verge",
-   "category": "tech",
-   "published": "2026-12-03T12:00:00+00:00",
-   "summary": "One year ago, Microsoft said it would make Windows \"the best place to play.\" The company had just recently released its first \"Xbox\" handhelds, marketing the new Ally portables as the way to \"#playALLYourgames.\" While…",
-   "image": null
-  },
-  {
-   "title": "Sex, spies and AI supremacy: Senate set to grill Nvidia’s Jensen Huang in first public testimony",
-   "link": "https://www.foxnews.com/politics/sex-spies-ai-supremacy-senate-grill-nvidia-jensen-huang-first-public-testimony",
-   "source": "Fox News Politics",
-   "category": "politics",
-   "published": "2026-12-03T11:00:59+00:00",
-   "summary": "Nvidia CEO Jensen Huang faces a Senate Banking Committee hearing as Sen. Elizabeth Warren says he has \"a whole lot of explaining to do\" over China ties.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/jensen-huang-nvidia-cap-hill-1.png?ve=1&tl=1"
-  },
-  {
-   "title": "London Green council to propose 30% council tax rise amid £150m shortfall",
-   "link": "https://www.theguardian.com/money/2026/dec/03/green-council-lambeth-london-council-tax-rise",
-   "source": "The Guardian",
-   "category": "politics",
-   "published": "2026-12-03T11:00:49+00:00",
-   "summary": "Exclusive: Lambeth council says it also plans to cut senior managers by 50% and may sell town hall as it calls for Burnham to act A Green council in London is seeking permission from ministers to raise council tax by as…",
-   "image": "https://i.guim.co.uk/img/media/b12cb17ede42a3e01b7a1ae5f82aba812c4cb035/251_144_3518_2815/master/3518.jpg?width=140&quality=85&auto=format&fit=max&s=7c64085c002e577bcddadd3497453874"
-  },
-  {
    "title": "Art Basel Miami 2026: artists confront onset of AI and advanced technology",
    "link": "https://www.theguardian.com/artanddesign/2026/dec/03/art-basel-miami-ai-technology",
    "source": "The Guardian Culture",
@@ -623,24 +1334,6 @@
    "image": "https://i.guim.co.uk/img/media/6ab64339a72a3ab2ee748f985aca060d5e648b2b/210_0_2067_1654/master/2067.jpg?width=140&quality=85&auto=format&fit=max&s=1e983b178343d4407d39c029eff24f82"
   },
   {
-   "title": "Trump’s sweeping energy victory could save American families hundreds a year, but experts flag major caveat",
-   "link": "https://www.foxnews.com/politics/trumps-sweeping-energy-victory-could-save-american-families-hundreds-year-experts-flag-major-caveat",
-   "source": "Fox News Politics",
-   "category": "politics",
-   "published": "2026-12-03T11:00:32+00:00",
-   "summary": "The White House claims BAAJA permitting reform will unlock up to $1.5 trillion in new investment, but the administration stayed silent on key questions.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/donald-trump-wh-april-2026.jpg?ve=1&tl=1"
-  },
-  {
-   "title": "This geothermal startup is betting lasers can slash drilling costs 95%",
-   "link": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "published": "2026-12-03T11:00:00+00:00",
-   "summary": "Superhot rock geothermal could end debates about data center power, and TerraWave says its lasers could cut drilling costs by 20x.",
-   "image": null
-  },
-  {
    "title": "James Brown, Prince and the joy of Groove Is in the Heart: 10 tracks that made Maceo Parker a titan of funk",
    "link": "https://www.theguardian.com/music/2026/dec/03/maceo-parker-james-brown-prince-groove-is-in-the-heart-funk",
    "source": "The Guardian Culture",
@@ -648,24 +1341,6 @@
    "published": "2026-12-03T10:42:34+00:00",
    "summary": "The James Brown sideman, who has died aged 83 , lent verve and party-starting power to everything he played on – from his own groups to the P-funk universe and beyond James Brown subsequently claimed he didn’t want to…",
    "image": "https://i.guim.co.uk/img/media/977a55981d2d77f1136dacc2e1ba6977e0b3a1d2/0_269_2730_2184/master/2730.jpg?width=140&quality=85&auto=format&fit=max&s=05a546817c5de1bd448e60f19305d0fe"
-  },
-  {
-   "title": "Amazon just broke its own record for the largest launch contract in history",
-   "link": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "published": "2026-12-03T10:31:08+00:00",
-   "summary": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Gallery-NG3_VerticalNight2-500x500.jpg"
-  },
-  {
-   "title": "Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)",
-   "link": "https://data.yappman.com/shelf-price-index/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-03T10:23:15+00:00",
-   "summary": "Article URL: https://data.yappman.com/shelf-price-index/ Comments URL: https://news.ycombinator.com/item?id=50743564 Points: 69 # Comments: 51",
-   "image": null
   },
   {
    "title": "Violent Night 2 review – David Harbour’s bad Santa is back but does anyone care?",
@@ -686,21 +1361,21 @@
    "image": "https://i.guim.co.uk/img/media/94f1fb891d1f33008231122100e195d0440c99c5/0_267_2000_1599/master/2000.jpg?width=140&quality=85&auto=format&fit=max&s=fb7ca46d4852fe257fbcd1dbad50028b"
   },
   {
+   "title": "Nvidia CEO Jensen Huang testifies to Senate committee",
+   "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+   "source": "NPR Politics",
+   "category": "politics",
+   "published": "2026-12-03T10:00:00+00:00",
+   "summary": "The CEO is facing questions over how his company's advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese intelligence.",
+   "image": null
+  },
+  {
    "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
    "link": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
    "source": "NPR Politics",
    "category": "politics",
    "published": "2026-12-03T10:00:00+00:00",
    "summary": "People who say they were harmed by President Trump's immigration crackdown are increasingly turning to an obscure law from the 1940s in hopes of eventually suing the federal government.",
-   "image": null
-  },
-  {
-   "title": "WATCH LIVE: Nvidia CEO Jensen Huang testifies to Senate committee",
-   "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
-   "source": "NPR Politics",
-   "category": "politics",
-   "published": "2026-12-03T10:00:00+00:00",
-   "summary": "The CEO is facing questions over how his company's advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese intelligence.",
    "image": null
   },
   {
@@ -713,15 +1388,6 @@
    "image": "https://i.guim.co.uk/img/media/81a3a5d8a012c9a6ae860d24dfb9ed30a5f71148/0_19_1169_935/master/1169.jpg?width=140&quality=85&auto=format&fit=max&s=a79ec5df105f7c9edf87f90fa8d3d4d5"
   },
   {
-   "title": "Government backs 'next generation' nuclear plans",
-   "link": "https://www.bbc.co.uk/news/articles/c3pw4kp9vgrpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "category": "politics",
-   "published": "2026-12-03T09:33:11+00:00",
-   "summary": "Under plans, Hartlepool will see Europe’s first commercial advanced modular reactor development.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/65e9/live/1514bc10-ef18-11f1-8cfa-0705f7da6c54.jpg"
-  },
-  {
    "title": "Make my sleigh! Why Santa Claus is returning to his roots as the original action hero",
    "link": "https://www.theguardian.com/film/2026/dec/03/make-my-sleigh-why-santa-claus-is-returning-to-his-roots-as-the-original-action-hero",
    "source": "The Guardian Culture",
@@ -729,60 +1395,6 @@
    "published": "2026-12-03T09:00:46+00:00",
    "summary": "The guy who couldn’t get down the chimney has been replaced by a buff new superhero, defending Christmas in movies such as Violent Night 2 this season. But how did we get here? Impaling armed robbers with Christmas tree…",
    "image": "https://i.guim.co.uk/img/media/25710b68eb9b3376bc912348acb3d5e1529d0855/441_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=96010fac71c2dfcf9fbae0bef6ccff93"
-  },
-  {
-   "title": "Blueface Reportedly Arrested In Los Angeles Following Domestic Violence Incident",
-   "link": "https://www.billboard.com/music/rb-hip-hop/blueface-arrested-los-angeles-domestic-violence-incident-1236393723/",
-   "source": "Billboard",
-   "category": "pop",
-   "published": "2026-12-03T08:45:45+00:00",
-   "summary": "The 29-year-old rapper was allegedly taken into custody when officers responded to a 911 call about a \"physical struggle.\"",
-   "image": null
-  },
-  {
-   "title": "Vin Diesel Pays Tribute to Michael Caine: ‘You Remind Us of Our Humanity’",
-   "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/vin-diesel-michael-caine-tribute-the-last-witch-hunter-1235668888/",
-   "source": "Rolling Stone",
-   "category": "pop",
-   "published": "2026-12-03T08:39:04+00:00",
-   "summary": "The actor also confirmed that Caine came out of retirement to film a sequel to their 2015 collaboration The Last Witch Hunter",
-   "image": null
-  },
-  {
-   "title": "Scrap 50% turnout rule for public sector pay strike, business secretary told",
-   "link": "https://www.theguardian.com/politics/2026/dec/02/union-leaders-urge-business-secretary-to-scrap-strict-strike-ballot-requirements",
-   "source": "The Guardian",
-   "category": "politics",
-   "published": "2026-12-03T08:37:38+00:00",
-   "summary": "Exclusive: Heads of Unison and Unite fear strict conditions could prevent industrial action over potential 2027 pay cut Trade union leaders are pushing the business secretary to scrap strict ballot rules that could…",
-   "image": "https://i.guim.co.uk/img/media/5a68dcaf43999124fbed37c290cf130f90474c02/263_0_3410_2728/master/3410.jpg?width=140&quality=85&auto=format&fit=max&s=5f8ec363e212b6a3486561887de4179a"
-  },
-  {
-   "title": "Watch Jamie Foxx Perform ‘Little Drummer Boy’ on Snoop Dogg’s Christmas Special",
-   "link": "https://www.rollingstone.com/music/music-news/jamie-foxx-little-drummer-boy-snoop-doggs-christmas-special-1235668882/",
-   "source": "Rolling Stone",
-   "category": "pop",
-   "published": "2026-12-03T08:21:59+00:00",
-   "summary": "Christmas With Snoop also featured Kristin Chenoweth, October London, Nicole Scherzinger, and Gwen Stefani",
-   "image": null
-  },
-  {
-   "title": "Anatomy of an AI Kill Chain",
-   "link": "https://ai-killchain.airwars.org",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-03T08:18:38+00:00",
-   "summary": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 378 # Comments: 280",
-   "image": null
-  },
-  {
-   "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
-   "link": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-03T08:07:51+00:00",
-   "summary": "Article URL: https://github.com/welcome-to-the-sunny-side/misa77/tree/main Comments URL: https://news.ycombinator.com/item?id=50742379 Points: 145 # Comments: 44",
-   "image": null
   },
   {
    "title": "Pride and Prejudice review – instantly up there with the Austen TV greats",
@@ -821,42 +1433,6 @@
    "image": "https://i.guim.co.uk/img/media/d37dbe8666c2512bb2f2d66b711c9a0b813e5c69/327_0_1350_1080/master/1350.png?width=140&quality=85&auto=format&fit=max&s=e3a0f5c5917beeda404a1ddb5a526242"
   },
   {
-   "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
-   "link": "https://jiga.io/about-us/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-03T07:00:05+00:00",
-   "summary": "Article URL: https://jiga.io/about-us/ Comments URL: https://news.ycombinator.com/item?id=50741799 Points: 0 # Comments: 0",
-   "image": null
-  },
-  {
-   "title": "Snoop Dogg Checks In For Christmas With All-Star Special",
-   "link": "https://www.billboard.com/music/rb-hip-hop/snoop-dogg-christmas-all-star-special-1236393711/",
-   "source": "Billboard",
-   "category": "pop",
-   "published": "2026-12-03T06:52:02+00:00",
-   "summary": "NBC's \"Christmas Music Snoop\" featured such music guests as Jamie Foxx, Kristin Chenoweth, October London, Nicole Scherzinger, Gwen Stefani and others.",
-   "image": null
-  },
-  {
-   "title": "Five things that could shape this year's Scottish Budget",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly5z0xnz58o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "category": "politics",
-   "published": "2026-12-03T06:31:47+00:00",
-   "summary": "With warnings of a \"black hole\" in Scotland's finances, something has got to give if the government is going to make the numbers work.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/705d/live/2dae8970-ee7a-11f1-b90e-97940d1d4fba.jpg"
-  },
-  {
-   "title": "Jensen Huang to apologize for affair, deny giving secrets to alleged Chinese spy in Senate testimony",
-   "link": "https://www.foxnews.com/politics/jensen-huang-apologize-affair-deny-giving-secrets-alleged-chinese-spy-senate-testimony",
-   "source": "Fox News Politics",
-   "category": "politics",
-   "published": "2026-12-03T06:30:19+00:00",
-   "summary": "Nvidia CEO Jensen Huang will tell the Senate Banking Committee he never shared sensitive information with Alice Huang, who is accused of being a Chinese spy.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/jensen-huang-nvidia-capitol-hill.jpg?ve=1&tl=1"
-  },
-  {
    "title": "Former RAF base could house 1,700 asylum seekers",
    "link": "https://www.bbc.co.uk/news/articles/c9vg280el354o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Politics",
@@ -884,33 +1460,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36b2/live/199de890-ee66-11f1-aca5-a54ec43fd11f.jpg"
   },
   {
-   "title": "Blueface Arrested for Alleged Domestic Violence in Beverly Hills",
-   "link": "https://www.rollingstone.com/music/music-news/blueface-arrested-domestic-violence-beverly-hills-1235668866/",
-   "source": "Rolling Stone",
-   "category": "pop",
-   "published": "2026-12-03T05:06:15+00:00",
-   "summary": "Police say an alleged victim was transported to the hospital",
-   "image": null
-  },
-  {
-   "title": "From TikTok to AI, what is really in Labour’s education plans for England?",
-   "link": "https://www.theguardian.com/politics/2026/dec/03/tiktok-ai-labour-education-reforms-england",
-   "source": "The Guardian",
-   "category": "politics",
-   "published": "2026-12-03T05:00:44+00:00",
-   "summary": "Proposals include a new definition of modern literature, ending compulsory spelling tests and condensing some GCSE courses Lucy Powell, the education secretary, says proposals to change the curriculum in England are…",
-   "image": "https://i.guim.co.uk/img/media/6a8dec7d37fe04785753d882e72df8142ce033b9/187_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=4edd43ebb677c95e4a59d7efcbc65431"
-  },
-  {
-   "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
-   "link": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "published": "2026-12-03T05:00:00+00:00",
-   "summary": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
-   "image": null
-  },
-  {
    "title": "Chi McBride, actor in Pushing Daisies, House and Hawaii Five-O, dies aged 65",
    "link": "https://www.theguardian.com/tv-and-radio/2026/dec/03/chi-mcbride-dies-aged-65-actor-in-pushing-daisies-house-and-hawaii-five-o",
    "source": "The Guardian Culture",
@@ -929,60 +1478,6 @@
    "image": null
   },
   {
-   "title": "Agent harnesses need their eBPF",
-   "link": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-03T03:55:54+00:00",
-   "summary": "Article URL: https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/ Comments URL: https://news.ycombinator.com/item?id=50740535 Points: 225 # Comments: 59",
-   "image": null
-  },
-  {
-   "title": "Flock Safety slashes 28% of workforce as backlash against surveillance cameras mounts",
-   "link": "https://www.foxnews.com/politics/flock-safety-slashes-28-percent-workforce-backlash-surveillance-cameras-mounts",
-   "source": "Fox News Politics",
-   "category": "politics",
-   "published": "2026-12-03T02:22:28+00:00",
-   "summary": "Flock Safety is slashing 28% of its workforce while doubling down on drones, its fastest-growing product line, even as some cities move to sever ties.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/931/523/car-drives-by-flock-camera-fox-news-001.jpg?ve=1&tl=1"
-  },
-  {
-   "title": "Lawmaker compares Ilhan Omar raid to Nvidia probe, accuses White House of 'interference'",
-   "link": "https://www.foxnews.com/politics/lawmaker-compares-ilhan-omar-raid-nvidia-probe-accuses-white-house-interference",
-   "source": "Fox News Politics",
-   "category": "politics",
-   "published": "2026-12-03T02:19:58+00:00",
-   "summary": "House Republican chairmen questioned Nvidia's AI chip safeguards after seven hours of closed-door testimony, and Democrats pledged new subpoenas.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/b347922c-alice-huang.jpg?ve=1&tl=1"
-  },
-  {
-   "title": "Mike Johnson takes jab at protesters who heckled him during US Capitol Christmas tree lighting",
-   "link": "https://www.foxnews.com/politics/mike-johnson-takes-jab-protesters-heckled-us-capitol-christmas-tree-lighting",
-   "source": "Fox News Politics",
-   "category": "politics",
-   "published": "2026-12-03T02:18:12+00:00",
-   "summary": "House Speaker Mike Johnson jabbed at protesters' Christmas spirit when they interrupted the Capitol Christmas tree lighting, shouting about Iran.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/mike-johnson-speaks-capitol-christmas-tree-lighting-1.png?ve=1&tl=1"
-  },
-  {
-   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-   "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "published": "2026-12-03T02:10:36+00:00",
-   "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-   "image": null
-  },
-  {
-   "title": "Mamdani touts crime progress in response to brutal NYC subway beating that left chef on life support",
-   "link": "https://www.foxnews.com/politics/mamdani-touts-crime-progress-response-brutal-nyc-subway-beating-left-chef-life-support",
-   "source": "Fox News Politics",
-   "category": "politics",
-   "published": "2026-12-03T01:51:05+00:00",
-   "summary": "New York City Mayor Zohran Mamdani broke his silence on the Thanksgiving Eve subway beating that left Brooklyn chef Jie Cai Liang on life support.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/nyc-thanksgiving-eve-attack.png?ve=1&tl=1"
-  },
-  {
    "title": "Adrienne Kennedy, influential US playwright, dies aged 95",
    "link": "https://www.theguardian.com/stage/2026/dec/03/adrienne-kennedy-influential-us-playwright-dies-aged-95",
    "source": "The Guardian Culture",
@@ -990,105 +1485,6 @@
    "published": "2026-12-03T01:48:16+00:00",
    "summary": "Writer of celebrated plays Funnyhouse of a Negro and Ohio State Murders made her Broadway debut in her nineties Adrienne Kennedy, the Obie-winning US playwright whose experimental, surreal productions reckoned with…",
    "image": "https://i.guim.co.uk/img/media/a95b96ea29c0fa380b3007c57f3f9f99831c288b/102_0_1865_1492/master/1865.jpg?width=140&quality=85&auto=format&fit=max&s=fe15b817fa859a2d736af5f3ed363b23"
-  },
-  {
-   "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-   "link": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "published": "2026-12-03T01:44:59+00:00",
-   "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
-   "image": null
-  },
-  {
-   "title": "Britney Spears Says Long-Awaited Debut of Her Jewelry Line Is the ‘Best Birthday Gift Ever’",
-   "link": "https://www.rollingstone.com/product-recommendations/style/britney-spears-b-tiny-jewelry-line-shop-collection-online-1235668018/",
-   "source": "Rolling Stone",
-   "category": "pop",
-   "published": "2026-12-03T01:36:47+00:00",
-   "summary": "The 'B Tiny' collection features mini charms, stackable rings, earrings, and anklets inspired by whimsical motifs",
-   "image": null
-  },
-  {
-   "title": "‘Blackmail' threat: Lawmakers urge US preparedness for Huang-like scandals amid mounting security concerns",
-   "link": "https://www.foxnews.com/politics/blackmail-threat-lawmakers-urge-us-preparedness-huang-like-scandals-amid-mounting-security-concerns",
-   "source": "Fox News Politics",
-   "category": "politics",
-   "published": "2026-12-03T01:30:22+00:00",
-   "summary": "Lawmakers say Nvidia CEO Jensen Huang received no counterintelligence training before trips to China, raising alarms over CCP espionage threats.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Jensen-Huang-Capitol-Hill-hallway.jpg?ve=1&tl=1"
-  },
-  {
-   "title": "Ilhan Omar pushes back on calling Warren Buffett an American icon a day after his death",
-   "link": "https://www.foxnews.com/politics/ilhan-omar-pushes-back-calling-warren-buffett-american-icon-day-after-death",
-   "source": "Fox News Politics",
-   "category": "politics",
-   "published": "2026-12-03T01:19:01+00:00",
-   "summary": "Ilhan Omar questioned whether Warren Buffett was an American icon after tributes highlighted his $75 billion in philanthrophy and Berkshire Hathaway legacy.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/warren-buffett-ilhan-omar-american-icon_001.png?ve=1&tl=1"
-  },
-  {
-   "title": "Why the NSA Wants You to Hurry",
-   "link": "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-03T01:07:42+00:00",
-   "summary": "Article URL: https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/ Comments URL: https://news.ycombinator.com/item?id=50739205 Points: 152 # Comments: 86",
-   "image": null
-  },
-  {
-   "title": "Here's what we know about China's recent test of a space weapon",
-   "link": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "published": "2026-12-03T00:54:35+00:00",
-   "summary": "The test unfolded several hundred miles above Earth in late October.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2268527287-500x500.jpg"
-  },
-  {
-   "title": "Americans' confidence in US military hits record low amid Iran war, survey finds",
-   "link": "https://www.foxnews.com/politics/americans-confidence-us-military-hits-record-low-amid-iran-war-survey-finds",
-   "source": "Fox News Politics",
-   "category": "politics",
-   "published": "2026-12-03T00:13:23+00:00",
-   "summary": "Just 41% of Americans trust the U.S. military, the lowest since the survey began in 2018, amid doubts over winning wars and staying above politics.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/09/931/523/trump-speaks-to-troops.jpg?ve=1&tl=1"
-  },
-  {
-   "title": "Troye Sivan and Role Model Switch Places in Spotify Wrapped Video Troll",
-   "link": "https://www.rollingstone.com/music/music-news/role-model-troye-sivan-switch-places-spotify-wrapped-1235668460/",
-   "source": "Rolling Stone",
-   "category": "pop",
-   "published": "2026-12-03T00:10:46+00:00",
-   "summary": "The artists' top fans got a surprise message from the streaming platform",
-   "image": null
-  },
-  {
-   "title": "Howard Lutnick calls for public Senate Nvidia hearing after GOP subpoena threats: 'I have nothing to hide'",
-   "link": "https://www.foxnews.com/politics/howard-lutnick-calls-public-senate-nvidia-hearing-gop-subpoena-threats-nothing-hide",
-   "source": "Fox News Politics",
-   "category": "politics",
-   "published": "2026-12-03T00:04:17+00:00",
-   "summary": "Commerce Secretary Howard Lutnick says he has nothing to hide, pushing for a public Senate hearing on Nvidia AI chip exports to China. \"See you Dec. 17,\" he wrote.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/commerce-secretary-howard-lutnick.png?ve=1&tl=1"
-  },
-  {
-   "title": "Shabana Mahmood’s asylum overhaul will embed ‘chaos and misery’, warns refugee charity",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/03/shabana-mahmood-uk-asylum-chaos-misery-refugee-charity",
-   "source": "The Guardian",
-   "category": "politics",
-   "published": "2026-12-03T00:01:35+00:00",
-   "summary": "Refugee Council says new system will leave applicants facing repeated status checks and cost taxpayer nearly £1bn over next decade Shabana Mahmood’s latest asylum plans will embed “chaos and misery” into the system and…",
-   "image": "https://i.guim.co.uk/img/media/2f731a6a3ceaa6b201803dbad3cc334b79488410/242_0_2312_1849/master/2312.jpg?width=140&quality=85&auto=format&fit=max&s=9fe9f70ee77d5b0cd4fd24052c745c58"
-  },
-  {
-   "title": "What Each Side Is Arguing in the Supreme Court’s High-Stakes AR-15 Case",
-   "link": "https://www.rollingstone.com/politics/politics-features/supreme-court-hearts-arguments-ar-15-case-1235668306/",
-   "source": "Rolling Stone",
-   "category": "pop",
-   "published": "2026-12-03T00:00:00+00:00",
-   "summary": "The argument over assault rifle bans could determine the future of American gun laws",
-   "image": null
   },
   {
    "title": "In Supreme Court gun case arguments, no slam dunk for either side",
@@ -1100,129 +1496,12 @@
    "image": null
   },
   {
-   "title": "Alicia Keys and Swizz Beatz Set Release Date for Joint Album ‘Lovers Rose’",
-   "link": "https://www.rollingstone.com/music/music-news/alicia-keys-swizz-beatz-joint-album-release-date-1235668371/",
-   "source": "Rolling Stone",
-   "category": "pop",
-   "published": "2026-12-02T23:24:04+00:00",
-   "summary": "The record will arrive on Feb. 5, just over a week before Keys performs at the Super Bowl LXI opening ceremony",
-   "image": null
-  },
-  {
-   "title": "EXCLUSIVE: ICE arrests nearly 139,000 illegal immigrants with DUI charges or convictions under President Trump",
-   "link": "https://www.foxnews.com/politics/exclusive-ice-arrests-nearly-139000-illegal-immigrants-dui-charges-convictions-president-trump",
-   "source": "Fox News Politics",
-   "category": "politics",
-   "published": "2026-12-02T22:49:27+00:00",
-   "summary": "U.S. Immigration and Customs Enforcement has arrested nearly 139,000 illegal immigrants with DUI charges or convictions, a White House official says.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/White-House-shares-nearly-140k-illegal-aliens-arrested-after-vehicle-accidents-against-Americans-1.jpg?ve=1&tl=1"
-  },
-  {
-   "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
-   "link": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "published": "2026-12-02T22:44:41+00:00",
-   "summary": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in…",
-   "image": null
-  },
-  {
-   "title": "Decision on Rosebank oil field likely to be pushed into next year",
-   "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "category": "politics",
-   "published": "2026-12-02T22:37:03+00:00",
-   "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60a5/live/584f1ed0-cfb0-11f1-9012-0172b9f73a72.jpg"
-  },
-  {
-   "title": "Pentagon confirms China tested a weapon in orbit, warns Beijing’s advances threaten US security",
-   "link": "https://www.foxnews.com/politics/pentagon-confirms-china-tested-weapon-orbit-warns-beijing-advances-threaten-us-security",
-   "source": "Fox News Politics",
-   "category": "politics",
-   "published": "2026-12-02T22:25:33+00:00",
-   "summary": "The Pentagon says China tested a weapon in low-Earth orbit, warning Beijing is developing weapons that threaten U.S. national security interests.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/05/931/523/donald-trump-xi-jinping-beijing-china-visit-fox-news-006.jpg?ve=1&tl=1"
-  },
-  {
    "title": "Sen. Elizabeth Warren speaks on Nvidia and Jensen Huang ahead of hearing",
    "link": "https://www.npr.org/2026/12/02/nx-s1-6058318/sen-elizabeth-warren-speaks-on-nvidia-and-jensen-huang-ahead-of-hearing",
    "source": "NPR Politics",
    "category": "politics",
    "published": "2026-12-02T22:19:02+00:00",
    "summary": "NPR's Sacha Pfeiffer talks with Sen. Elizabeth Warren, D-Mass., about the Senate Banking Committee's hearing with CEO Jensen Huang.",
-   "image": null
-  },
-  {
-   "title": "Government risks relationship with military unless it 'has the back' of NI veterans - ex-Army chief",
-   "link": "https://www.bbc.co.uk/news/articles/c9143vyyyye7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "category": "politics",
-   "published": "2026-12-02T22:16:41+00:00",
-   "summary": "Sir Nick Parker's comments came before legislation aimed at tackling the legacy of the Troubles in Northern Ireland passed its latest stage.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3363/live/e2418780-a888-11f1-96fc-dd627484b0e6.jpg"
-  },
-  {
-   "title": "Vance's role in Huang reinstatement detailed by Dems as Nvidia's $25M ballroom 'gift' draws scrutiny",
-   "link": "https://www.foxnews.com/politics/vance-role-huang-reinstatement-detailed-dems-nvidia-25m-ballroom-gift-draws-scrutiny",
-   "source": "Fox News Politics",
-   "category": "politics",
-   "published": "2026-12-02T22:05:15+00:00",
-   "summary": "House lawmakers accuse Nvidia CEO Jensen Huang of stonewalling a national security probe as Democrats claim JD Vance intervened to reinstate him.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/0b2078b7-vance-huang.png?ve=1&tl=1"
-  },
-  {
-   "title": "Our 24 favorite Michael Caine performances",
-   "link": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "published": "2026-12-02T21:59:12+00:00",
-   "summary": "The beloved actor and two-time Oscar winner died at the age of 93.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/caineTOP-500x500.jpg"
-  },
-  {
-   "title": "After a year of tinkering, my factory is finally running smoothly",
-   "link": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-02T21:52:43+00:00",
-   "summary": "Article URL: https://twitter.com/Steve_Yegge/status/2127977854944288923 Comments URL: https://news.ycombinator.com/item?id=50736864 Points: 278 # Comments: 346",
-   "image": null
-  },
-  {
-   "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
-   "link": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "published": "2026-12-02T21:42:03+00:00",
-   "summary": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
-   "image": null
-  },
-  {
-   "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
-   "link": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "published": "2026-12-02T21:41:40+00:00",
-   "summary": "The EPA said all of its data also shows no evidence of lead deposition.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/boom-500x500.jpg"
-  },
-  {
-   "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
-   "link": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "published": "2026-12-02T21:41:32+00:00",
-   "summary": "Teens can now hail Waymo robotaxis in eight cities total.",
-   "image": null
-  },
-  {
-   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-   "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-02T21:26:00+00:00",
-   "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 922 # Comments: 204",
    "image": null
   },
   {
@@ -1235,240 +1514,6 @@
    "image": "https://i.guim.co.uk/img/media/7877af524a7bfddaf562b86aef1ae35d3d10411b/440_0_6000_4802/master/6000.jpg?width=140&quality=85&auto=format&fit=max&s=86203357bab035c974411bf5dcb0f837"
   },
   {
-   "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
-   "link": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "published": "2026-12-02T20:53:33+00:00",
-   "summary": "Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates.",
-   "image": null
-  },
-  {
-   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-   "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "published": "2026-12-02T20:46:53+00:00",
-   "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-   "image": null
-  },
-  {
-   "title": "Bernie Sanders calls AI a 'national emergency,' warns of grim outcomes",
-   "link": "https://www.foxnews.com/politics/bernie-sanders-calls-ai-national-emergency-warns-grim-outcomes",
-   "source": "Fox News Politics",
-   "category": "politics",
-   "published": "2026-12-02T20:37:06+00:00",
-   "summary": "Sen. Bernie Sanders called AI a \"national emergency\" on the Senate floor, warning it could escape human control and urging Congress and Trump to act.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/14c4f325-bernie-sanders-november-10-2026.jpg?ve=1&tl=1"
-  },
-  {
-   "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
-   "link": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "published": "2026-12-02T20:35:19+00:00",
-   "summary": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2266901963-500x500-1782751424.jpg"
-  },
-  {
-   "title": "Supreme Court seemingly divided on striking down state and local bans on AR-15s",
-   "link": "https://www.foxnews.com/politics/supreme-court-seemingly-divided-striking-down-state-local-bans-ar-15s",
-   "source": "Fox News Politics",
-   "category": "politics",
-   "published": "2026-12-02T20:13:39+00:00",
-   "summary": "The United States Supreme Court appeared split as justices clashed Wednesday over whether the Second Amendment protects AR-15 rifles nationwide.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/william-tong-supreme-court-ar-15-rifles.jpg?ve=1&tl=1"
-  },
-  {
-   "title": "Flock to lay off 28% of its staff",
-   "link": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "published": "2026-12-02T19:39:10+00:00",
-   "summary": "The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.",
-   "image": null
-  },
-  {
-   "title": "Smart glasses to be banned in Parliament over security concerns",
-   "link": "https://www.bbc.co.uk/news/articles/cjy5xg1075nko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "category": "politics",
-   "published": "2026-12-02T19:29:27+00:00",
-   "summary": "A parliamentary spokesperson said the \"top priority\" was the safety or those working or visiting Parliament.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9466/live/7d77c870-ee81-11f1-99b6-a35a62fa4264.jpg"
-  },
-  {
-   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "published": "2026-12-02T19:29:16+00:00",
-   "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-   "image": null
-  },
-  {
-   "title": "What to Make of the NSA Advisory",
-   "link": "https://words.filippo.io/nsa-advisory/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-02T19:24:41+00:00",
-   "summary": "Article URL: https://words.filippo.io/nsa-advisory/ Comments URL: https://news.ycombinator.com/item?id=50734452 Points: 1050 # Comments: 298",
-   "image": null
-  },
-  {
-   "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-   "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "published": "2026-12-02T19:21:36+00:00",
-   "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-500x500.jpg"
-  },
-  {
-   "title": "Trump says Vance did ‘very good job’ in speech about Republican Party’s future after midterms",
-   "link": "https://www.foxnews.com/politics/trump-says-vance-very-good-job-speech-republican-party-future-after-midterms",
-   "source": "Fox News Politics",
-   "category": "politics",
-   "published": "2026-12-02T19:12:53+00:00",
-   "summary": "Donald Trump praised JD Vance's post-midterm GOP vision speech, saying the potential 2028 candidate did a \"very good job\" addressing voter concerns.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/trump-peoples-house-oval-office-tour.jpg?ve=1&tl=1"
-  },
-  {
-   "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
-   "link": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
-   "source": "NPR Politics",
-   "category": "politics",
-   "published": "2026-12-02T19:11:42+00:00",
-   "summary": "The second Epstein transparency bill, which will allow survivors to sue the DOJ, has now passed both chambers of Congress. Now, its future is uncertain as it heads to the president's desk.",
-   "image": null
-  },
-  {
-   "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
-   "link": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "published": "2026-12-02T19:10:51+00:00",
-   "summary": "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.",
-   "image": null
-  },
-  {
-   "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
-   "link": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "published": "2026-12-02T19:08:06+00:00",
-   "summary": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
-   "image": null
-  },
-  {
-   "title": "Potential delays to space radar project worry UK minister",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y12enr2v6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "category": "politics",
-   "published": "2026-12-02T19:04:04+00:00",
-   "summary": "The Ministry of Defence wants to put 27 radar dishes in Pembrokeshire to track objects in space.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a27/live/d2720510-ee78-11f1-b90e-97940d1d4fba.jpg"
-  },
-  {
-   "title": "Clarence Thomas grills lawyer over key constitutional test for gun bans: ‘That’s not a firearm’",
-   "link": "https://www.foxnews.com/politics/clarence-thomas-grills-lawyer-over-key-constitutional-test-gun-bans-thats-not-firearm",
-   "source": "Fox News Politics",
-   "category": "politics",
-   "published": "2026-12-02T19:01:40+00:00",
-   "summary": "Justice Clarence Thomas pressed a lawyer defending semi-automatic rifle bans for one 18th or 19th century example of a state banning firearms in the home.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/06/931/523/clarence-thomas.jpg?ve=1&tl=1"
-  },
-  {
-   "title": "‘Celebrate pennies’: Sherrill skewered for 1-cent gas tax cut while spending millions on illegal immigrants",
-   "link": "https://www.foxnews.com/politics/blue-states-gas-tax-cut-draws-gop-jeers-saving-literal-pennies-pump",
-   "source": "Fox News Politics",
-   "category": "politics",
-   "published": "2026-12-02T18:37:03+00:00",
-   "summary": "Gov. Mikie Sherrill is ridiculed over a one-cent New Jersey gas tax cut, as critics cite millions spent on legal defense for migrants facing deportation.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/new-jersey-gas-station.jpg?ve=1&tl=1"
-  },
-  {
-   "title": "Twitch CEO Dan Clancy is stepping down after nearly 4 years at the helm",
-   "link": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "published": "2026-12-02T18:35:45+00:00",
-   "summary": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.",
-   "image": null
-  },
-  {
-   "title": "The Man With the Bag review – Amazon’s Arnie Santa movie comes up empty",
-   "link": "https://www.theguardian.com/film/2026/dec/02/amazon-the-man-with-the-bag-arnold-schwarzenegger-review",
-   "source": "The Guardian Culture",
-   "category": "pop",
-   "published": "2026-12-02T18:32:10+00:00",
-   "summary": "Arnold Schwarzenegger returns to the festive genre for a mostly rather limp action comedy that can’t quite get us into the Christmas spirit As the saying goes, you either stop making holiday movies after playing a man…",
-   "image": "https://i.guim.co.uk/img/media/950422f6efd6e3ed344ff0fc1e5f7b3eb2607324/306_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=7e24552d22c22a143f84530c618ac445"
-  },
-  {
-   "title": "The Guardian view on Kemi Badenoch’s ‘covenant’: a death certificate for moderate Conservatism | Editorial",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/02/the-guardian-view-on-kemi-badenochs-covenant-a-death-certificate-for-moderate-conservatism",
-   "source": "The Guardian",
-   "category": "politics",
-   "published": "2026-12-02T18:30:28+00:00",
-   "summary": "The Tory leader is mistaken if she thinks voters don’t already know that her party is dogmatically pro-Brexit and uninterested in tackling the climate crisis Opposition leaders always claim to be agents of change in…",
-   "image": "https://i.guim.co.uk/img/media/496c14204e1384ed3811c7c516fe7af763407e7d/209_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=a29df79a8f0b6f19b9ab91d8296574f2"
-  },
-  {
-   "title": "The end of freelance web development",
-   "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-02T18:00:41+00:00",
-   "summary": "Article URL: https://marcarea.com/weblog/2026/11/04/ai-and-me Comments URL: https://news.ycombinator.com/item?id=50732864 Points: 582 # Comments: 485",
-   "image": null
-  },
-  {
-   "title": "Board split and victims’ voices: how Channel 4 faced pressure to shelve Huw Edwards documentary",
-   "link": "https://www.theguardian.com/media/2026/dec/02/how-decision-to-spike-huw-edwards-documentary-unfolded",
-   "source": "The Guardian",
-   "category": "politics",
-   "published": "2026-12-02T17:32:57+00:00",
-   "summary": "Insiders says weight of campaigners’ criticisms, rather than political scrutiny, made up boss Priya Dogra’s mind Late on Tuesday afternoon, about five hours ahead of the scheduled 9pm broadcast, a carefully worded…",
-   "image": "https://i.guim.co.uk/img/media/3d148d843bece7247bdc857043f18630c5412e74/571_0_1349_1080/master/1349.jpg?width=140&quality=85&auto=format&fit=max&s=3984557cc3713c27b2bd63795fcdbc11"
-  },
-  {
-   "title": "Badenoch brands school plans 'evil' in angry clash with PM",
-   "link": "https://www.bbc.co.uk/news/articles/ckq6e0qpd28qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "category": "politics",
-   "published": "2026-12-02T17:21:15+00:00",
-   "summary": "The prime minister hit back at PMQs, accusing the Tories of turning schools into \"exam factories\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23eb/live/747cbc90-ee67-11f1-99a1-253766e7ad8b.png"
-  },
-  {
-   "title": "'The Havana Syndrome' authors detail mysterious attacks on U.S. diplomats and spies",
-   "link": "https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies",
-   "source": "NPR Politics",
-   "category": "politics",
-   "published": "2026-12-02T17:16:12+00:00",
-   "summary": "60 Minutes producers Michael Rey and Oriana Zill de Granados explain how foreign operatives used specialized energy weapons to inflict permanent injuries on U.S. personnel around the world.",
-   "image": null
-  },
-  {
-   "title": "Which Tories will survive Kemi’s purity test? Luckily it’s not a spelling test | John Crace",
-   "link": "https://www.theguardian.com/politics/2026/dec/02/kemi-badenoch-pmqs-tory-purity-test-andy-burnham",
-   "source": "The Guardian",
-   "category": "politics",
-   "published": "2026-12-02T17:12:13+00:00",
-   "summary": "The leader’s move had all but emptied the opposition frontbench as she blew herself up on the runway A stopped clock and all that. Believe it or not, Nigel Farage has a point. After Kemi Badenoch drew up a purity test…",
-   "image": "https://i.guim.co.uk/img/media/70342b8f7cab33da53ab3c2bcb8725a79bf0413f/504_0_4318_3454/master/4318.jpg?width=140&quality=85&auto=format&fit=max&s=69d5928329d230e20cbd979dc5254f51"
-  },
-  {
-   "title": "How new materials can beat copper for internal chip wiring",
-   "link": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "published": "2026-12-02T17:05:18+00:00",
-   "summary": "Wiring connections between transistors is a major bottleneck on chip performance.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-164502072-500x500.jpg"
-  },
-  {
    "title": "‘Not a lot of people know that’: the best Michael Caine impressions, from Steve Coogan to Tom Hanks to Justin Timberlake",
    "link": "https://www.theguardian.com/film/2026/dec/02/best-michael-caine-impressions-steve-coogan-tom-hanks-justin-timberlake",
    "source": "The Guardian Culture",
@@ -1476,51 +1521,6 @@
    "published": "2026-12-02T15:54:49+00:00",
    "summary": "Peter Sellers started it and soon everyone was having a crack – with Coogan and Rob Brydon even duelling over it. But who was Caine’s favourite performer of the impersonation that conquered the world? In all of history…",
    "image": "https://i.guim.co.uk/img/media/312d603c951c4da17687ead085ffee3f5e0bc5e3/377_134_1466_1173/master/1466.jpg?width=140&quality=85&auto=format&fit=max&s=c671cfd27c11b3bceb14e56c6091fa49"
-  },
-  {
-   "title": "Conservative Party pauses selection process for MP candidates",
-   "link": "https://www.bbc.co.uk/news/articles/ck8dvyyvneplo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "category": "politics",
-   "published": "2026-12-02T15:15:36+00:00",
-   "summary": "New applicants could be at a disadvantage because they are less familiar with the process, some say.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91c3/live/c6963650-ee30-11f1-bd2a-4fa1f2cb365e.png"
-  },
-  {
-   "title": "Dumbing down – or the best schools plan in over a century? Our panel examines Labour’s education reforms",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/02/schools-plan-labour-education-opinion-panel-reforms-ministers-lucy-powell",
-   "source": "The Guardian",
-   "category": "politics",
-   "published": "2026-12-02T15:11:27+00:00",
-   "summary": "Lauded this week by ministers and heavily attacked by critics, Lucy Powell’s new blueprint has triggered political and philosophical debate Continue reading...",
-   "image": "https://i.guim.co.uk/img/media/d9612fad251de32ecb16f382f82747923d3a087d/69_0_4320_3456/master/4320.jpg?width=140&quality=85&auto=format&fit=max&s=e14f235bad44899d14627fda10d24595"
-  },
-  {
-   "title": "Open second bank account in case of cyber shutdown, Britons told",
-   "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "category": "politics",
-   "published": "2026-12-02T14:48:03+00:00",
-   "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16ea/live/5b796e10-eefc-11f1-a094-5fdc692f3e33.jpg"
-  },
-  {
-   "title": "Just Look Up review – Climate Defiance channels thrilling 60s-style idealism as it takes on corporate bullies",
-   "link": "https://www.theguardian.com/film/2026/dec/02/just-look-up-review-climate-defiance-documentary",
-   "source": "The Guardian Culture",
-   "category": "pop",
-   "published": "2026-12-02T13:00:31+00:00",
-   "summary": "Energetic documentary follows the efforts of the US direct-action group to raise awareness and disrupt corporate practices Of all the trials faced by the environmentally aware, a minor but significant irritation was…",
-   "image": "https://i.guim.co.uk/img/media/de06e5f115f2617461f11f7372077170a83dec6d/922_36_2261_1809/master/2261.jpg?width=140&quality=85&auto=format&fit=max&s=bf29b887b8c15a8828e9a599dd73826c"
-  },
-  {
-   "title": "‘A new bad boy was born!’ The top 10 Jane Austen screen hunks",
-   "link": "https://www.theguardian.com/tv-and-radio/2026/dec/02/a-new-bad-boy-was-born-the-top-10-jane-austen-screen-hunks",
-   "source": "The Guardian Culture",
-   "category": "pop",
-   "published": "2026-12-02T12:59:30+00:00",
-   "summary": "Ahead of the new Pride and Prejudice, we look at TV and film’s best takes on the writer’s heart-throbs – from heroes who look like they belong in boy bands to those who give whole body shivers while wearing daft hats…",
-   "image": "https://i.guim.co.uk/img/media/a5467e49c21cca8384b7b476ec1d7726fa1148f1/978_158_2756_2205/master/2756.jpg?width=140&quality=85&auto=format&fit=max&s=7d3e3889f5414bc62612842f0ab36a38"
   },
   {
    "title": "‘Fascinating place with a polar bear jail’: Inside a town’s struggle to coexist with apex predator",
