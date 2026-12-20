@@ -1,13 +1,67 @@
 {
- "updated": "2026-12-19T23:22:33.168330+00:00",
+ "updated": "2026-12-20T02:08:41.969934+00:00",
  "items": [
   {
-   "title": "Don't Pay Claude API Rates",
+   "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+   "link": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-20T01:22:26+00:00",
+   "summary": "Article URL: https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026 Comments URL…",
+   "image": null
+  },
+  {
+   "title": "Denis Villeneuve Says ‘Dune 3’ Has ‘No AI,’ But He Doesn’t Judge Directors Who Use It: If It’s ‘An Extension of Human Creativity, That’s OK’",
+   "link": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-uses-no-ai-1236980286/",
+   "source": "Variety",
+   "category": "pop",
+   "published": "2026-12-20T01:08:40+00:00",
+   "summary": "Denis Villeneuve is doubling down on his anti-AI stance. In a new interview with the Los Angeles Times, the “Dune: Part Three” director discussed not using the technology for the franchise’s third film, and why it would…",
+   "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2308463175.jpg"
+  },
+  {
+   "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+   "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-20T00:59:15+00:00",
+   "summary": "Article URL: https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 16 # Comments: 4",
+   "image": null
+  },
+  {
+   "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+   "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+   "source": "NPR Politics",
+   "category": "politics",
+   "published": "2026-12-20T00:38:41+00:00",
+   "summary": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
+   "image": null
+  },
+  {
+   "title": "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things!’",
+   "link": "https://variety.com/2026/film/news/zendaya-dune-denis-villeneuve-euphoria-auditioning-disney-1236980202/",
+   "source": "Variety",
+   "category": "pop",
+   "published": "2026-12-20T00:32:47+00:00",
+   "summary": "Today, Zendaya is one of Gen Z’s definitive leading ladies. But when it came time to audition for Denis Villeneuve’s first “Dune” film, the actress was still largely seen as a Disney star who hadn’t yet broken out into…",
+   "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2308727445.jpg"
+  },
+  {
+   "title": "Finding a zero-day RCE in Zoom's custom video codec",
+   "link": "https://mrbruh.com/zoom/#exploitation",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-19T23:40:53+00:00",
+   "summary": "Article URL: https://mrbruh.com/zoom/#exploitation Comments URL: https://news.ycombinator.com/item?id=50971585 Points: 10 # Comments: 2",
+   "image": null
+  },
+  {
+   "title": "Don't pay Claude API rates",
    "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-19T22:47:07+00:00",
-   "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 76 # Comments: 8",
+   "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 408 # Comments: 203",
    "image": null
   },
   {
@@ -34,7 +88,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-19T22:27:57+00:00",
-   "summary": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 5 # Comments: 0",
+   "summary": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 28 # Comments: 8",
    "image": null
   },
   {
@@ -106,7 +160,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-19T20:49:45+00:00",
-   "summary": "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/ Comments URL: https://news.ycombinator.com/item?id=50969998 Points: 14 # Comments: 1",
+   "summary": "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/ Comments URL: https://news.ycombinator.com/item?id=50969998 Points: 41 # Comments: 14",
    "image": null
   },
   {
@@ -151,7 +205,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-19T20:02:01+00:00",
-   "summary": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 44 #…",
+   "summary": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 68 #…",
    "image": null
   },
   {
@@ -171,15 +225,6 @@
    "published": "2026-12-19T19:31:13+00:00",
    "summary": "First lady Melania Trump calls for Rep. Thomas Massie to apologize for suggesting that there is something in the Epstein files that would be \"embarrassing\" to her.",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/melania-trump-thomas-massie-1.png?ve=1&tl=1"
-  },
-  {
-   "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-   "link": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-19T19:26:41+00:00",
-   "summary": "Article URL: https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50969015 Points: 101 # Comments: 23",
-   "image": null
   },
   {
    "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
@@ -207,15 +252,6 @@
    "published": "2026-12-19T18:30:00+00:00",
    "summary": "In “Dune: Part Three,” Robert Pattinson plays Scytale, a shape-shifting assassin who conspires to overthrow Emperor Paul Atreides (Timothée Chalamet). He’s able to physically alter his appearance to become other…",
    "image": "https://variety.com/wp-content/uploads/2026/12/rev-1-DUN3-T3-0058r_High_Res_JPEG.jpeg"
-  },
-  {
-   "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
-   "link": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-19T18:23:30+00:00",
-   "summary": "Article URL: https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege Comments URL: https://news.ycombinator.com/item?id=50968279 Points…",
-   "image": null
   },
   {
    "title": "Grand Ole Opry No Longer for Sale, Ryman Hospitality Says",
@@ -259,7 +295,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-19T17:58:06+00:00",
-   "summary": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 111 # Comments: 15",
+   "summary": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 135 # Comments: 19",
    "image": null
   },
   {
@@ -277,7 +313,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-19T17:41:33+00:00",
-   "summary": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 59 # Comments: 4",
+   "summary": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 67 # Comments: 8",
    "image": null
   },
   {
@@ -295,7 +331,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-19T17:15:26+00:00",
-   "summary": "Article URL: https://mitxela.com/projects/precision_clock_xl Comments URL: https://news.ycombinator.com/item?id=50967415 Points: 34 # Comments: 0",
+   "summary": "Article URL: https://mitxela.com/projects/precision_clock_xl Comments URL: https://news.ycombinator.com/item?id=50967415 Points: 58 # Comments: 4",
    "image": null
   },
   {
@@ -322,7 +358,7 @@
    "source": "Fox News Politics",
    "category": "politics",
    "published": "2026-12-19T16:42:21+00:00",
-   "summary": "Sen. Josh Hawley, R-Mo., will back the health care package after Sen. Bill Cassidy said Section 603 won't block FDA citizen petitions on abortion drugs.",
+   "summary": "Sen. Josh Hawley, R-Mo., will back the healthcare package after Sen. Bill Cassidy said Section 603 won't block FDA citizen petitions on abortion drugs.",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/josh-hawley_001.jpg?ve=1&tl=1"
   },
   {
@@ -340,7 +376,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-19T16:16:56+00:00",
-   "summary": "Article URL: https://emreed.net/LowTech_Directory Comments URL: https://news.ycombinator.com/item?id=50966622 Points: 84 # Comments: 25",
+   "summary": "Article URL: https://emreed.net/LowTech_Directory Comments URL: https://news.ycombinator.com/item?id=50966622 Points: 89 # Comments: 25",
    "image": null
   },
   {
@@ -349,11 +385,20 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-19T16:14:51+00:00",
-   "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1525 # Comments: 389",
+   "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1687 # Comments: 410",
    "image": null
   },
   {
-   "title": "Gaps at top cybersecurity agency could leave US gov systems exposed, watchdog warns amid wave of hacks",
+   "title": "Linux in the Land of LLMs [video]",
+   "link": "https://www.youtube.com/watch?v=YGoV73qx12c",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-19T16:08:32+00:00",
+   "summary": "Article URL: https://www.youtube.com/watch?v=YGoV73qx12c Comments URL: https://news.ycombinator.com/item?id=50966500 Points: 63 # Comments: 8",
+   "image": null
+  },
+  {
+   "title": "Gaps at top cybersecurity agency could leave US government systems exposed, watchdog warns amid wave of hacks",
    "link": "https://www.foxnews.com/politics/gaps-top-cybersecurity-agency-leave-us-gov-systems-exposed-watchdog-warns-amid-wave-hacks",
    "source": "Fox News Politics",
    "category": "politics",
@@ -362,21 +407,12 @@
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/cybersecurity-cyber-defense-center.jpg?ve=1&tl=1"
   },
   {
-   "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-   "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-19T15:58:33+00:00",
-   "summary": "Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/ Comments URL: https://news.ycombinator.com/item?id=50966333 Points: 272 # Comments: 83",
-   "image": null
-  },
-  {
    "title": "Politicians raise alarm as Minnesota omits the word 'Easter' but keeps 'Eid' in session break list: 'Wake up'",
    "link": "https://www.foxnews.com/politics/politicians-raise-alarm-minnesota-omits-word-easter-keeps-eid-session-break-list-wake-up",
    "source": "Fox News Politics",
    "category": "politics",
    "published": "2026-12-19T15:32:24+00:00",
-   "summary": "People sound the alarm about the Minnesota state legislature not including the word \"Easter\" in its list of legislative breaks for the 2027 session.",
+   "summary": "People sounded the alarm about the Minnesota state legislature not including the word \"Easter\" in its list of legislative breaks for the 2027 session.",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/pete-hegseth-2-1.png?ve=1&tl=1"
   },
   {
@@ -448,7 +484,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-19T14:10:05+00:00",
-   "summary": "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 131 # Comments: 17",
+   "summary": "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 210 # Comments: 34",
    "image": null
   },
   {
@@ -457,7 +493,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-19T14:06:24+00:00",
-   "summary": "https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 1804 # Comments: 661",
+   "summary": "https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2035 # Comments: 712",
    "image": null
   },
   {
@@ -521,15 +557,6 @@
    "category": "tech",
    "published": "2026-12-19T13:00:00+00:00",
    "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This…",
-   "image": null
-  },
-  {
-   "title": "Pwning the Wii: Contentbomb",
-   "link": "https://layle.me/posts/contentbomb/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-19T12:47:13+00:00",
-   "summary": "See also https://layle.me/posts/contentbomb-update/ Comments URL: https://news.ycombinator.com/item?id=50964485 Points: 35 # Comments: 2",
    "image": null
   },
   {
@@ -603,24 +630,6 @@
    "published": "2026-12-19T10:00:51+00:00",
    "summary": "Major League Baseball's lockout threatens Arizona's $807 million spring training economy, and Old Town Scottsdale bar owners say stoppages closed bars.",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Spring-Training-1.jpg?ve=1&tl=1"
-  },
-  {
-   "title": "‘Jujutsu Kaisen’ Season 4 Trailer Leads Toho’s Jump Festa Slate With Madhouse’s ‘Ultimate Exorcist Kiyoshi,’ ‘Phantom Busters’",
-   "link": "https://variety.com/2026/tv/news/jujutsu-kaisen-season-4-trailer-toho-jump-festa-anime-slate-1236979750/",
-   "source": "Variety",
-   "category": "pop",
-   "published": "2026-12-19T09:52:09+00:00",
-   "summary": "Season 4 of “Jujutsu Kaisen” got a new trailer at Jump Festa, where Toho also showed the first footage from Madhouse’s “Ultimate Exorcist Kiyoshi” and gave fans their first listen to the cast of supernatural comedy…",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Ultimate-Exorcist-Kiyoshi.jpg"
-  },
-  {
-   "title": "‘My Hero Academia’ Sets New Post-Finale Movie With Creator Horikoshi Kohei as Chief Executive Producer",
-   "link": "https://variety.com/2026/film/news/my-hero-academia-post-finale-film-creator-horikoshi-kohei-1236979746/",
-   "source": "Variety",
-   "category": "pop",
-   "published": "2026-12-19T09:32:30+00:00",
-   "summary": "Toho has unveiled a fifth “My Hero Academia” theatrical feature, an original story set after the end of the superhero franchise, with manga creator Horikoshi Kohei on board as chief executive producer. The project was…",
-   "image": "https://variety.com/wp-content/uploads/2026/09/My-Hero-Academia-You-Say-Run.jpg"
   },
   {
    "title": "WATCH: Inside ICE’s hunt for criminal illegal aliens as agents bust child predator freed by DC suburb",
@@ -718,7 +727,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-19T03:48:35+00:00",
-   "summary": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 112 # Comments: 51",
+   "summary": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 199 # Comments: 107",
    "image": null
   },
   {
@@ -926,6 +935,15 @@
    "category": "tech",
    "published": "2026-12-18T22:19:44+00:00",
    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+   "image": null
+  },
+  {
+   "title": "Digital Watercolors Postcards",
+   "link": "https://postcards.olup.me/windward-point",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-18T22:19:41+00:00",
+   "summary": "Article URL: https://postcards.olup.me/windward-point Comments URL: https://news.ycombinator.com/item?id=50958165 Points: 73 # Comments: 9",
    "image": null
   },
   {
@@ -1352,15 +1370,6 @@
    "image": "https://i.guim.co.uk/img/media/251679195a22460f4c678caf4a425963bdc562e9/742_0_2612_2092/master/2612.jpg?width=140&quality=85&auto=format&fit=max&s=12ed3c64a99b0f18819a1468b761dac9"
   },
   {
-   "title": "The organization Charlie Kirk founded looks to a post-Trump future",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
-   "source": "NPR Politics",
-   "category": "politics",
-   "published": "2026-12-18T13:03:38+00:00",
-   "summary": "An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington.",
-   "image": null
-  },
-  {
    "title": "Best movies of 2026 in the US: No 1 – Minotaur",
    "link": "https://www.theguardian.com/film/2026/dec/18/best-movies-of-2026-in-the-us-no-1-minotaur",
    "source": "The Guardian Culture",
@@ -1476,15 +1485,6 @@
    "published": "2026-12-18T02:00:54+00:00",
    "summary": "Pop singer and actor reveals alleged abuse in docu-series Timberlake, and also discusses much-scrutinised relationship with Britney Spears Justin Timberlake has alleged he was abused as a toddler by a pastor linked to a…",
    "image": "https://i.guim.co.uk/img/media/73fad9af9baa8ee0e51e97b05920461b85f13004/430_64_2299_1841/master/2299.jpg?width=140&quality=85&auto=format&fit=max&s=b16c2bc49ef32500152788d06ad430d1"
-  },
-  {
-   "title": "Thinking Machines launches its real-time AI model in limited preview",
-   "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "published": "2026-12-18T01:32:25+00:00",
-   "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-   "image": null
   },
   {
    "title": "Neutrality is a cop-out: why 2026 was the year for politically aware pop music",
