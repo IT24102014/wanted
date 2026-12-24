@@ -1,6 +1,132 @@
 {
- "updated": "2026-12-24T01:41:30.612122+00:00",
+ "updated": "2026-12-24T08:20:57.329567+00:00",
  "items": [
+  {
+   "title": "Federal judge tosses lawsuit seeking to block Trump's Miami presidential library",
+   "link": "https://www.foxnews.com/politics/trump-miami-presidential-library-lawsuit-dismissed",
+   "source": "Fox News Politics",
+   "category": "politics",
+   "published": "2026-12-24T08:04:08+00:00",
+   "summary": "US District Judge Rodolfo Ruiz tossed a challenge to Trump's proposed downtown Miami presidential library, noting plans remain in preliminary stages.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/trump-library-plane.jpg?ve=1&tl=1"
+  },
+  {
+   "title": "Derek Lowe: A Clinical Trial Nightmare",
+   "link": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-24T07:18:00+00:00",
+   "summary": "Article URL: https://www.science.org/content/blog-post/clinical-trial-nightmare Comments URL: https://news.ycombinator.com/item?id=51034426 Points: 4 # Comments: 2",
+   "image": null
+  },
+  {
+   "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
+   "link": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-24T07:01:01+00:00",
+   "summary": "Article URL: https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c Comments URL: https://news.ycombinator.com/item?id=51034329 Points: 0 # Comments: 0",
+   "image": null
+  },
+  {
+   "title": "U.S. and China agree to extend their trade truce for 6 months until July",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+   "source": "NPR Politics",
+   "category": "politics",
+   "published": "2026-12-24T06:33:05+00:00",
+   "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles…",
+   "image": null
+  },
+  {
+   "title": "£50k reward offered in hunt for ex-minister's stolen medals",
+   "link": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "category": "politics",
+   "published": "2026-12-24T06:08:43+00:00",
+   "summary": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05e8/live/06c4d430-fee3-11f1-9964-5fae67907ab3.png"
+  },
+  {
+   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+   "link": "https://www.fermionresearch.com/research/neutrino-2/",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-24T06:01:58+00:00",
+   "summary": "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 151 # Comments: 33",
+   "image": null
+  },
+  {
+   "title": "Did OpenAI just ban Codex from composing music through code?",
+   "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-24T05:23:39+00:00",
+   "summary": "Article URL: https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/ Comments URL: https://news.ycombinator.com/item?id=51033607 Points: 84 # Comments: 37",
+   "image": null
+  },
+  {
+   "title": "‘Emily in Paris’ Star Ashley Park Says Season 6 ‘Doesn’t Feel Like the End’: ‘There’s Always Potential for More’",
+   "link": "https://variety.com/2026/tv/news/emily-in-paris-ashley-park-lily-collins-season-6-1236984156/",
+   "source": "Variety",
+   "category": "pop",
+   "published": "2026-12-24T05:18:54+00:00",
+   "summary": "Netflix’s “Emily in Paris” might be coming to a close with the looming premiere of its sixth and final season, but according to star Ashley Park, that might not mean audiences are saying goodbye to the characters…",
+   "image": "https://variety.com/wp-content/uploads/2026/08/EIP_Unit_01072RX-e1792756992715.jpg"
+  },
+  {
+   "title": "Taylor Sheridan Refunded Jennifer Lawrence for an Acting Class as a Teen Because She Was Already ‘Perfect’ and ‘Going to Have an Academy Award in 5 Years’",
+   "link": "https://variety.com/2026/film/news/taylor-sheridan-jennifer-lawrence-acting-lesson-perfect-1236984143/",
+   "source": "Variety",
+   "category": "pop",
+   "published": "2026-12-24T03:51:12+00:00",
+   "summary": "Before Taylor Sheridan created the megahit TV series “Yellowstone,” the writer-producer worked as an acting coach in Los Angeles. One of his clients was then-17-year-old Jennifer Lawrence, though he didn’t accept any…",
+   "image": "https://variety.com/wp-content/uploads/2026/12/jlaw-taylor-sheridan.jpg"
+  },
+  {
+   "title": "Hillary Clinton Had Her Own ‘Home Alone’ Moment When She and Bill ‘Forgot’ Chelsea in Moscow: ‘We Were Saying Goodbye’ and ‘Left Her’ at the Kremlin",
+   "link": "https://variety.com/2026/film/news/hillary-clinton-home-alone-forgot-chelsea-1236984127/",
+   "source": "Variety",
+   "category": "pop",
+   "published": "2026-12-24T02:15:00+00:00",
+   "summary": "Ever wonder what Hillary Clinton’s favorite Christmas movie is? “Home Alone” is the answer, thanks, in part, to her own experience of forgetting a child. During a recent episode of “On With Kara Swisher,” Clinton…",
+   "image": "https://variety.com/wp-content/uploads/2026/12/clintons-home-alone.jpg"
+  },
+  {
+   "title": "From Music Lessons to Readings From an ‘Etsy Witch,’ 16 Last-Minute Gifts That Don’t Require Any Shipping",
+   "link": "https://www.billboard.com/culture/product-recommendations/last-minute-gifts-for-the-holidays-1235188539/",
+   "source": "Billboard",
+   "category": "pop",
+   "published": "2026-12-24T02:13:59+00:00",
+   "summary": "It's not too late to make a great impression.",
+   "image": null
+  },
+  {
+   "title": "A sonnet for another machine",
+   "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-24T02:13:48+00:00",
+   "summary": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 350 # Comments: 358",
+   "image": null
+  },
+  {
+   "title": "Farage taxes not being investigated by HMRC, Reform UK says",
+   "link": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "category": "politics",
+   "published": "2026-12-24T01:50:32+00:00",
+   "summary": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6467/live/dd9a3520-ff30-11f1-98a3-c1a7b2fcc972.jpg"
+  },
+  {
+   "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+   "link": "https://news.ycombinator.com/item?id=51031812",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-24T01:38:28+00:00",
+   "summary": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We've opened numerous support tickets and received zero response or explanation. The instance is still…",
+   "image": null
+  },
   {
    "title": "‘Heated Rivalry’ Movie ‘A Kingfisher Christmas’ Wraps Production",
    "link": "https://variety.com/2026/film/news/heated-rivalry-movie-kingfisher-christmas-wraps-production-1236984119/",
@@ -11,12 +137,12 @@
    "image": "https://variety.com/wp-content/uploads/2025/12/Heated_Rivalry_-__Episode_103-23.jpg"
   },
   {
-   "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
-   "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+   "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+   "link": "https://nissestyrelsen.dk/en/index.html",
    "source": "Hacker News",
    "category": "tech",
-   "published": "2026-12-24T00:49:37+00:00",
-   "summary": "Article URL: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF Comments URL: https://news.ycombinator.com/item?id=51031390 Points: 34 # Comments: 9",
+   "published": "2026-12-24T00:50:46+00:00",
+   "summary": "Article URL: https://nissestyrelsen.dk/en/index.html Comments URL: https://news.ycombinator.com/item?id=51031398 Points: 30 # Comments: 7",
    "image": null
   },
   {
@@ -61,7 +187,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-23T23:53:32+00:00",
-   "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 153 # Comments: 88",
+   "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 421 # Comments: 220",
    "image": null
   },
   {
@@ -70,7 +196,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-23T23:51:07+00:00",
-   "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 73 # Comments: 28",
+   "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 294 # Comments: 103",
    "image": null
   },
   {
@@ -115,7 +241,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-23T23:10:10+00:00",
-   "summary": "Article URL: https://lithowar.com/stand-with-asml/ Comments URL: https://news.ycombinator.com/item?id=51030446 Points: 65 # Comments: 32",
+   "summary": "Article URL: https://lithowar.com/stand-with-asml/ Comments URL: https://news.ycombinator.com/item?id=51030446 Points: 203 # Comments: 188",
    "image": null
   },
   {
@@ -124,7 +250,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-23T23:06:06+00:00",
-   "summary": "Article URL: https://runbeyondreality.com/ Comments URL: https://news.ycombinator.com/item?id=51030392 Points: 25 # Comments: 12",
+   "summary": "Article URL: https://runbeyondreality.com/ Comments URL: https://news.ycombinator.com/item?id=51030392 Points: 63 # Comments: 28",
    "image": null
   },
   {
@@ -196,7 +322,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-23T22:12:22+00:00",
-   "summary": "Article URL: https://pion.ly/blog/the-tragedy-of-webrtc/ Comments URL: https://news.ycombinator.com/item?id=51029680 Points: 45 # Comments: 17",
+   "summary": "Article URL: https://pion.ly/blog/the-tragedy-of-webrtc/ Comments URL: https://news.ycombinator.com/item?id=51029680 Points: 119 # Comments: 44",
    "image": null
   },
   {
@@ -233,15 +359,6 @@
    "category": "pop",
    "published": "2026-12-23T21:55:29+00:00",
    "summary": "From cozy crewnecks and coffee cups to graphic tees, we spotted plenty of '67' merch to help you ring in the transition from 2026 to 2027",
-   "image": null
-  },
-  {
-   "title": "Ironies of Automation [pdf]",
-   "link": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-23T21:53:41+00:00",
-   "summary": "Article URL: https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf Comments URL: https://news.ycombinator.com/item?id=51029408 Points: 42 # Comments: 6",
    "image": null
   },
   {
@@ -322,16 +439,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-23T21:18:15+00:00",
-   "summary": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 102 # Comments: 51",
-   "image": null
-  },
-  {
-   "title": "Poinsettia Bowl Livestream 2026: Where to Watch Oregon State vs. Stanford Football Game Online Free",
-   "link": "https://www.billboard.com/culture/product-recommendations/poinsettia-bowl-livestream-stanford-oregon-state-online-free-1236412450/",
-   "source": "Billboard",
-   "category": "pop",
-   "published": "2026-12-23T21:14:33+00:00",
-   "summary": "The Poinsettia Bowl is back after a 10-year hiatus, with tonight's game taking place live from Snapdragon Stadium in San Diego.",
+   "summary": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 197 # Comments: 106",
    "image": null
   },
   {
@@ -344,12 +452,12 @@
    "image": null
   },
   {
-   "title": "Exercise does not cause Atrial Fibrillation in men",
+   "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
    "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-23T21:04:41+00:00",
-   "summary": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 71 # Comments: 23",
+   "summary": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 119 # Comments: 40",
    "image": null
   },
   {
@@ -376,16 +484,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-23T20:57:30+00:00",
-   "summary": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 138 # Comments: 11",
-   "image": null
-  },
-  {
-   "title": "Ask HN: Books where one page holds what took you years to learn?",
-   "link": "https://news.ycombinator.com/item?id=51028704",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-23T20:49:18+00:00",
-   "summary": "I'm looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page and can't believe the author fit into it what took you years to figure…",
+   "summary": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 214 # Comments: 15",
    "image": null
   },
   {
@@ -394,17 +493,8 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-23T20:45:35+00:00",
-   "summary": "Article URL: https://hexagonmath.org/2612.06298v1 Comments URL: https://news.ycombinator.com/item?id=51028661 Points: 64 # Comments: 8",
+   "summary": "Article URL: https://hexagonmath.org/2612.06298v1 Comments URL: https://news.ycombinator.com/item?id=51028661 Points: 105 # Comments: 17",
    "image": null
-  },
-  {
-   "title": "CMAT, One of 2026’s Music Breakthroughs, on Her Rise to Stardom: ‘I Love Fame — I Just Don’t Know That I Love It for Me’",
-   "link": "https://variety.com/2026/music/news/cmat-rising-star-irish-interview-1236984045/",
-   "source": "Variety",
-   "category": "pop",
-   "published": "2026-12-23T20:43:40+00:00",
-   "summary": "As the music world catalogs the breakout stars of 2026, one who must be counted among these — at least in the U.S.; she’d already broken out closer to home — is the Irish pop star CMAT. She particularly made a big…",
-   "image": "https://variety.com/wp-content/uploads/2026/12/image-e1798057182796.jpeg"
   },
   {
    "title": "Perplexity for Engineering",
@@ -412,7 +502,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-23T20:41:53+00:00",
-   "summary": "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering Comments URL: https://news.ycombinator.com/item?id=51028620 Points: 48 # Comments: 19",
+   "summary": "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering Comments URL: https://news.ycombinator.com/item?id=51028620 Points: 79 # Comments: 33",
    "image": null
   },
   {
@@ -434,15 +524,6 @@
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/08/1200/675/sean-duffy-listening-trucker-presser.jpg?ve=1&tl=1"
   },
   {
-   "title": "Cannes Chief Thierry Frémaux Pays Tribute to Clint Eastwood: ‘His Body of Work Is Inseparable From His Presence, His Face, His Physicality’",
-   "link": "https://variety.com/2026/film/global/cannes-thierry-fremaux-remembers-clint-eastwood-1236984039/",
-   "source": "Variety",
-   "category": "pop",
-   "published": "2026-12-23T20:19:45+00:00",
-   "summary": "Like everyone around the world, I felt a profound sadness. Clint had always been there, for all of us. And he will continue to be there through his films. A lot of people will be revisiting his films tonight. I’ve…",
-   "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-688125920.jpg"
-  },
-  {
    "title": "Clint Eastwood’s Cause of Death Revealed",
    "link": "https://www.rollingstone.com/tv-movies/tv-movie-news/clint-eastwood-cause-of-death-revealed-1235683100/",
    "source": "Rolling Stone",
@@ -452,21 +533,12 @@
    "image": null
   },
   {
-   "title": "Lord offers £50k for ex-minister's stolen medals",
-   "link": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "category": "politics",
-   "published": "2026-12-23T20:04:41+00:00",
-   "summary": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05e8/live/06c4d430-fee3-11f1-9964-5fae67907ab3.png"
-  },
-  {
    "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
    "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-23T20:02:11+00:00",
-   "summary": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 132 # Comments: 33",
+   "summary": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 168 # Comments: 42",
    "image": null
   },
   {
@@ -479,21 +551,12 @@
    "image": "https://i.guim.co.uk/img/media/6546d8fcca76f6d283a52b83329cffda70d4ba7f/903_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=75b9a2d9232831cd9c63063a8ba87893"
   },
   {
-   "title": "‘The Revenge of La Llorona’ Sets May 2027 Release Date, M. Night Shyamalan’s Next Movie Coming in 2028",
-   "link": "https://variety.com/2026/film/news/the-revenge-of-la-llorona-release-date-m-night-shyamalan-1236983961/",
-   "source": "Variety",
-   "category": "pop",
-   "published": "2026-12-23T20:00:08+00:00",
-   "summary": "Warner Bros. Pictures, Clockwork and New Line Cinema have added and rescheduled several films on their calendars heading into the new year, including “The Conjuring” spinoff “The Revenge of La Llorona,” Mary Bronstein’s…",
-   "image": "https://variety.com/wp-content/uploads/2026/12/MixCollage-23-Dec-2026-11-52-AM-2814.jpg"
-  },
-  {
    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
    "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-23T19:56:25+00:00",
-   "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 112 # Comments: 61",
+   "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 160 # Comments: 77",
    "image": null
   },
   {
@@ -521,15 +584,6 @@
    "category": "tech",
    "published": "2026-12-23T19:27:01+00:00",
    "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety…",
-   "image": null
-  },
-  {
-   "title": "The Technobenedictine Way",
-   "link": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-23T19:21:30+00:00",
-   "summary": "Article URL: https://longnow.org/ideas/digital-monasticism-benedict-john-last/ Comments URL: https://news.ycombinator.com/item?id=51027650 Points: 70 # Comments: 21",
    "image": null
   },
   {
@@ -601,7 +655,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-23T17:58:39+00:00",
-   "summary": "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 129 # Comments: 41",
+   "summary": "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 166 # Comments: 51",
    "image": null
   },
   {
@@ -612,15 +666,6 @@
    "published": "2026-12-23T17:50:51+00:00",
    "summary": "Only a subset of cases present the random data as genuine, though.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-500x500.jpg"
-  },
-  {
-   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-   "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-23T17:46:50+00:00",
-   "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 343 # Comments: 163",
-   "image": null
   },
   {
    "title": "More than 80 peers attended fewer than 10% of Lords sittings this year and eight none at all",
@@ -666,15 +711,6 @@
    "published": "2026-12-23T17:20:38+00:00",
    "summary": "Users can opt out of recommendations.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-500x500.jpg"
-  },
-  {
-   "title": "Inference engineering for decision models",
-   "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-23T17:15:15+00:00",
-   "summary": "Article URL: https://www.baseten.co/blog/inference-engineering-for-decision-models/ Comments URL: https://news.ycombinator.com/item?id=51025904 Points: 100 # Comments: 11",
-   "image": null
   },
   {
    "title": "Homeless population becomes unlikely hurdle for presidential library of America’s record vote-getter",
@@ -1244,15 +1280,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/96c6/live/bd5e0700-fe54-11f1-ba8e-a9e6b7c2da96.jpg"
   },
   {
-   "title": "Democrats plan to fight Red Cross building sale",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6088900/democrats-plan-to-fight-red-cross-building-sale",
-   "source": "NPR Politics",
-   "category": "politics",
-   "published": "2026-12-22T22:05:41+00:00",
-   "summary": "Democrats are up in arms over President Trump's plan to turn the Red Cross headquarters into a home for his library foundation and say they plan to use their majority in Congress to stop it.",
-   "image": null
-  },
-  {
    "title": "Trump admin cuts red tape for newlyweds with free tool to simplify last name changes",
    "link": "https://www.foxnews.com/politics/trump-admin-cuts-red-tape-newlyweds-free-tool-simplify-last-name-changes",
    "source": "Fox News Politics",
@@ -1388,15 +1415,6 @@
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Bill-Ferguson-IV-and-Wes-Moore-1.jpg?ve=1&tl=1"
   },
   {
-   "title": "New Israeli PM Gadi Eisenkot to present Trump with personal gift at Mar-a-Lago meeting",
-   "link": "https://www.foxnews.com/politics/new-israeli-pm-gadi-eisenkot-present-trump-personal-gift-mar-a-lago-meeting",
-   "source": "Fox News Politics",
-   "category": "politics",
-   "published": "2026-12-22T18:54:48+00:00",
-   "summary": "Gadi Eisenkot will present Donald Trump an olive tree sculpture crafted from Hamas rockets, honoring son Gal, killed in Gaza while rescuing hostages.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Israel-PM-gift-Trump-1.jpg?ve=1&tl=1"
-  },
-  {
    "title": "Reform councillor charged over election papers",
    "link": "https://www.bbc.co.uk/news/articles/cmzxxd73e77vo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Politics",
@@ -1431,24 +1449,6 @@
    "published": "2026-12-22T17:20:26+00:00",
    "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-500x500.jpg"
-  },
-  {
-   "title": "Protests over council's asylum housing vote",
-   "link": "https://www.bbc.co.uk/news/articles/cm5yy32d6xe9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "category": "politics",
-   "published": "2026-12-22T16:59:29+00:00",
-   "summary": "Councillors in West Northamptonshire vote to demand no more asylum seekers in rented houses.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb3c/live/8f83d7c0-fde0-11f1-857b-116d6e26972c.jpg"
-  },
-  {
-   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-   "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-   "source": "TechCrunch",
-   "category": "tech",
-   "published": "2026-12-22T16:41:50+00:00",
-   "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-   "image": null
   },
   {
    "title": "Mr Irrelevant review – David Corenswet sports drama has heft and heart",
@@ -1557,15 +1557,6 @@
    "published": "2026-12-18T08:00:03+00:00",
    "summary": "This week’s best wildlife photographs from around the world Continue reading...",
    "image": "https://i.guim.co.uk/img/media/9bbe8542993f29e7b5f16a54837563c93813bfe0/0_400_1377_1101/master/1377.jpg?width=140&quality=85&auto=format&fit=max&s=2e6d243a0bddd5e8e6c489197f3e185a"
-  },
-  {
-   "title": "The man who took a walk through every American state – in pictures",
-   "link": "https://www.theguardian.com/artanddesign/gallery/2026/dec/17/the-man-who-took-a-walk-through-every-american-state-in-pictures",
-   "source": "The Guardian Culture",
-   "category": "pop",
-   "published": "2026-12-17T07:00:06+00:00",
-   "summary": "Mark Power’s new book Good Morning, America (Volume V) completes an epic travelogue that takes in shapeshifting cities, rural poverty … and the odd angry truck Continue reading...",
-   "image": "https://i.guim.co.uk/img/media/b0e9074e930c6135476d54adf4f61f03b037bd9b/1184_1102_4525_3622/master/4525.jpg?width=140&quality=85&auto=format&fit=max&s=e4c320e061400d3b6bdc231b67419337"
   }
  ]
 }
