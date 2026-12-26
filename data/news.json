@@ -1,6 +1,159 @@
 {
- "updated": "2026-12-26T19:17:20.402358+00:00",
+ "updated": "2026-12-26T22:56:26.437057+00:00",
  "items": [
+  {
+   "title": "Jamie Dornan Had Dinner With Robert Pattinson Before ‘Fifty Shades of Grey’ Was Released and Asked Him: ‘Why Didn’t You Just Do It?’",
+   "link": "https://variety.com/2026/film/news/jamie-dornan-robert-pattinson-fifty-shades-of-grey-1236984634/",
+   "source": "Variety",
+   "category": "pop",
+   "published": "2026-12-26T22:28:28+00:00",
+   "summary": "A certain generation of fans might best know Jamie Dornan for his role as Christian Grey in the “50 Shades” trilogy, but the actor is opening up about feeling “bamboozled” by the role — and why he told Robert Pattinson…",
+   "image": "https://variety.com/wp-content/uploads/2026/12/The-Fashion-Awards-2024-Presented-by-Pandora-Arrivals-Primetime-Screening-The-70th-BFI-London-Film-Festival-Primetime-Photocall-The-83rd-Venice-International-Film-Festival-1000.jpg"
+  },
+  {
+   "title": "Ye Teases ‘Wedding Film’ With Bianca Censori After Star-Studded Celebration",
+   "link": "https://www.billboard.com/music/music-news/kanye-west-wedding-film-bianca-censori-1236413562/",
+   "source": "Billboard",
+   "category": "pop",
+   "published": "2026-12-26T21:49:28+00:00",
+   "summary": "The lavish event took place Dec. 20 in Los Angeles.",
+   "image": null
+  },
+  {
+   "title": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
+   "link": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
+   "source": "Variety",
+   "category": "pop",
+   "published": "2026-12-26T21:47:25+00:00",
+   "summary": "Two-thirds of the way through David Fincher’s “The Further Mis-Adventures of Cliff Booth,” Variety makes a cameo. Elizabeth Debicki’s ultrachic movie critic-turned-talent agent Karen Crosby attends a movie premiere at…",
+   "image": "https://variety.com/wp-content/uploads/2026/12/UFP25_R3_Rec709_2p4gamma_6188x3240_20260826.0274641_R2.jpg"
+  },
+  {
+   "title": "Reflections on Gandhi (1949)",
+   "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-26T21:38:21+00:00",
+   "summary": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 11 # Comments: 0",
+   "image": null
+  },
+  {
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-26T21:30:32+00:00",
+   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "image": null
+  },
+  {
+   "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+   "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-26T21:18:28+00:00",
+   "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 60 # Comments: 13",
+   "image": null
+  },
+  {
+   "title": "Embrace the suck",
+   "link": "https://arslan.io/2026/12/25/embrace-the-suck/",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-26T21:16:53+00:00",
+   "summary": "Article URL: https://arslan.io/2026/12/25/embrace-the-suck/ Comments URL: https://news.ycombinator.com/item?id=51066780 Points: 35 # Comments: 19",
+   "image": null
+  },
+  {
+   "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+   "link": "https://github.com/RavenscarAI/WholeChip",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-26T21:03:07+00:00",
+   "summary": "Article URL: https://github.com/RavenscarAI/WholeChip Comments URL: https://news.ycombinator.com/item?id=51066633 Points: 7 # Comments: 1",
+   "image": null
+  },
+  {
+   "title": "It’s a tough time for influencers",
+   "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-26T20:56:38+00:00",
+   "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+   "image": null
+  },
+  {
+   "title": "UK Pirate Radio – Archive of British pirate radio stations",
+   "link": "https://ukpirateradio.co.uk/",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-26T20:44:20+00:00",
+   "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 85 # Comments: 16",
+   "image": null
+  },
+  {
+   "title": "Doja Cat Surprise Releases ‘Girljunk Mixtape,’ Collection of 20 Unreleased Songs",
+   "link": "https://www.rollingstone.com/music/music-news/doja-cat-surprise-releases-girljunk-mixtape-1235683558/",
+   "source": "Rolling Stone",
+   "category": "pop",
+   "published": "2026-12-26T20:40:26+00:00",
+   "summary": "\"Enjoy my mixtape or don’t but i hope you do,\" singer wrote Saturday",
+   "image": null
+  },
+  {
+   "title": "Doja Cat Drops Surprise ‘GIRLJUNK MIXTAPE’ With Unreleased Songs: Stream it Here",
+   "link": "https://www.billboard.com/music/rb-hip-hop/doja-cat-girljunk-mixtape-stream-1236413557/",
+   "source": "Billboard",
+   "category": "pop",
+   "published": "2026-12-26T20:35:55+00:00",
+   "summary": "\"These are all leaks,\" she wrote on Instagram.",
+   "image": null
+  },
+  {
+   "title": "C/C++: Faster Than Light Compiler",
+   "link": "https://rysana.com/ftlc",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-26T20:23:20+00:00",
+   "summary": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 53 # Comments: 36",
+   "image": null
+  },
+  {
+   "title": "Doja Cat Drops Surprise ‘Girljunk Mixtape’ Featuring Leaks and Unreleased Tracks",
+   "link": "https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/",
+   "source": "Variety",
+   "category": "pop",
+   "published": "2026-12-26T19:55:51+00:00",
+   "summary": "Doja Cat is sliding into the end of the year with the surprise release of “Girljunk Mixtape,” which arrived on Saturday. The pop star dropped the project on streaming platforms and announced its release on social media…",
+   "image": "https://variety.com/wp-content/uploads/2026/03/Doja-Cat_Zero-Bond-at-Wynn-Las-Vegas-Preview-Weekend_Courtesy-of-Zach-Hilty_BFA.com_.jpeg-e1773078763850.jpeg"
+  },
+  {
+   "title": "Everything We Know About Lana Del Rey’s Tenth Album",
+   "link": "https://www.rollingstone.com/music/music-news/lana-del-rey-stove-release-date-double-album-1235679586/",
+   "source": "Rolling Stone",
+   "category": "pop",
+   "published": "2026-12-26T19:45:55+00:00",
+   "summary": "The project has changed names, release dates, and genres — but the singer-songwriter says her next release is finally finished",
+   "image": null
+  },
+  {
+   "title": "Ex-LA mayor Karen Bass under the microscope as California expands AT&T investigation",
+   "link": "https://www.foxnews.com/politics/ex-la-mayor-karen-bass-microscope-california-expands-att-investigation",
+   "source": "Fox News Politics",
+   "category": "politics",
+   "published": "2026-12-26T19:36:39+00:00",
+   "summary": "The California Fair Political Practices Commission expanded its Karen Bass probe over AT&T payments made 22 days before the council doubled the contract.",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/karen-bass-speech.png?ve=1&tl=1"
+  },
+  {
+   "title": "J.K. Rowling Praises Paapa Essiedu for ‘Perfectly’ Embodying Severus Snape and Defends His ‘Harry Potter’ Casting: I Only ‘Created the Character… but What Do I Know?’",
+   "link": "https://variety.com/2026/tv/news/j-k-rowling-praises-pappa-essiedu-snape-harry-potter-1236984567/",
+   "source": "Variety",
+   "category": "pop",
+   "published": "2026-12-26T19:19:34+00:00",
+   "summary": "HBO’s new “Harry Potter” series has officially debuted, and J.K. Rowling has taken to social media to share her thoughts on the reimagining of her book series — and specifically to praise actor Paapa Essiedu, who took…",
+   "image": "https://variety.com/wp-content/uploads/2026/12/Fantastic-Beasts-The-Secrets-of-Dumbledore-World-Premiere-Arrivals-Harry-Potter-And-The-Philosophers-Stone-World-Premiere-Arrivals-1000.jpg"
+  },
   {
    "title": "‘Werwulf’ Composer on Using Medieval Instruments to Create an ‘Otherworldly’ Sound and Re-Teaming With Robert Eggers on ‘Romeo & Juliet’: ‘It’s Night and Day’",
    "link": "https://variety.com/2026/artisans/features/werwulf-composer-on-robert-eggers-inspirations-next-project-1236982752/",
@@ -88,34 +241,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-26T17:35:31+00:00",
-   "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 47 # Comments: 5",
-   "image": null
-  },
-  {
-   "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
-   "link": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-26T17:32:50+00:00",
-   "summary": "Article URL: https://surgehq.ai/blog/amazon-ergo-coding-benchmarks Comments URL: https://news.ycombinator.com/item?id=51063915 Points: 33 # Comments: 5",
-   "image": null
-  },
-  {
-   "title": "Ask HN: How are you hoping build a business in the AI era?",
-   "link": "https://news.ycombinator.com/item?id=51063812",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-26T17:23:59+00:00",
-   "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL…",
-   "image": null
-  },
-  {
-   "title": "Why doesn't the compiler do that?",
-   "link": "https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-26T17:00:32+00:00",
-   "summary": "Article URL: https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/ Comments URL: https://news.ycombinator.com/item?id=51063507 Points: 13 # Comments: 8",
+   "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 119 # Comments: 40",
    "image": null
   },
   {
@@ -133,7 +259,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-26T16:48:44+00:00",
-   "summary": "Article URL: https://www.ralfj.de/blog/2026/12/22/dnssec.html Comments URL: https://news.ycombinator.com/item?id=51063338 Points: 27 # Comments: 9",
+   "summary": "Article URL: https://www.ralfj.de/blog/2026/12/22/dnssec.html Comments URL: https://news.ycombinator.com/item?id=51063338 Points: 63 # Comments: 30",
    "image": null
   },
   {
@@ -151,16 +277,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-26T16:19:19+00:00",
-   "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 356 # Comments: 136",
-   "image": null
-  },
-  {
-   "title": "Global Blackboard service outage due to security incident",
-   "link": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-26T16:09:16+00:00",
-   "summary": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 76 # Comments: 22",
+   "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 633 # Comments: 259",
    "image": null
   },
   {
@@ -200,12 +317,12 @@
    "image": null
   },
   {
-   "title": "Spencer Pratt calls out Mamdani over Christmas Day message: ‘cheap socialist points’",
+   "title": "Spencer Pratt calls out Mamdani over Christmas Day message: ‘Cheap socialist points’",
    "link": "https://www.foxnews.com/politics/spencer-pratt-calls-out-mamdanis-christmas-day-message-cheap-socialist-points",
    "source": "Fox News Politics",
    "category": "politics",
    "published": "2026-12-26T15:50:20+00:00",
-   "summary": "Spencer Pratt accused NYC Mayor Zohran Mamdani of hijacking Christmas to score cheap socialist points, as the mayor's office stayed silent on the clash.",
+   "summary": "Spencer Pratt accused NYC Mayor Zohran Mamdani of hijacking Christmas to score cheap socialist points, and the mayor's office stayed silent on the clash.",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/spencer-pratt-amfest-1.jpg?ve=1&tl=1"
   },
   {
@@ -232,16 +349,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-26T15:33:02+00:00",
-   "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 330 # Comments: 136",
-   "image": null
-  },
-  {
-   "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-   "link": "https://github.com/CyberTofue/Superintelligence-1",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-26T15:29:30+00:00",
-   "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 163 # Comments: 108",
+   "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 471 # Comments: 228",
    "image": null
   },
   {
@@ -250,7 +358,7 @@
    "source": "Fox News Politics",
    "category": "politics",
    "published": "2026-12-26T15:25:28+00:00",
-   "summary": "Mike Waltz claims the Cuban regime is \"shaky\" and more isolated than ever, as a U.S. Navy warship was spotted off Cuba on Christmas Eve amid tensions.",
+   "summary": "Mike Waltz claims the Cuban regime is \"shaky\" and more isolated than ever after a U.S. Navy warship was spotted off Cuba on Christmas Eve amid tensions.",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/miguel-diaz-canel-bay-of-pigs-anniversary.jpg?ve=1&tl=1"
   },
   {
@@ -261,6 +369,15 @@
    "published": "2026-12-26T15:15:50+00:00",
    "summary": "Home Builders Federation says 90% of members experienced problems with water connections over past three years Delays to water infrastructure upgrades are holding up 67,000 new homes in England and Wales, a survey of…",
    "image": "https://i.guim.co.uk/img/media/1048578551343dfe2f01d20476f2e4169c594b43/0_0_3344_2677/master/3344.jpg?width=140&quality=85&auto=format&fit=max&s=6a26c6f68f8b3ab4974ceab1d4dfed36"
+  },
+  {
+   "title": "Tell HN: Everyone is building something and no one is using anything",
+   "link": "https://news.ycombinator.com/item?id=51061881",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-26T15:10:46+00:00",
+   "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of…",
+   "image": null
   },
   {
    "title": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
@@ -286,7 +403,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-26T14:51:39+00:00",
-   "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 87 # Comments: 102",
+   "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 209 # Comments: 241",
    "image": null
   },
   {
@@ -304,16 +421,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-26T14:28:07+00:00",
-   "summary": "Article URL: https://status.gem.com Comments URL: https://news.ycombinator.com/item?id=51061402 Points: 84 # Comments: 46",
-   "image": null
-  },
-  {
-   "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
-   "link": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-26T14:19:02+00:00",
-   "summary": "Article URL…",
+   "summary": "Article URL: https://status.gem.com Comments URL: https://news.ycombinator.com/item?id=51061402 Points: 105 # Comments: 67",
    "image": null
   },
   {
@@ -340,7 +448,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-26T13:08:10+00:00",
-   "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 245 # Comments: 119",
+   "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 298 # Comments: 145",
    "image": null
   },
   {
@@ -416,6 +524,15 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10bc/live/0e7bb860-fede-11f1-9964-5fae67907ab3.jpg"
   },
   {
+   "title": "London's facial recognition cameras blur the lines between security and privacy",
+   "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-26T11:10:31+00:00",
+   "summary": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 108 # Comments: 129",
+   "image": null
+  },
+  {
    "title": "Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Amid Protests, Legal Notices and Indian Politicians’ Attacks",
    "link": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/",
    "source": "Variety",
@@ -448,7 +565,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-26T10:52:03+00:00",
-   "summary": "Article URL: https://en.wikipedia.org/wiki/Logic_Theorist Comments URL: https://news.ycombinator.com/item?id=51059688 Points: 14 # Comments: 1",
+   "summary": "Article URL: https://en.wikipedia.org/wiki/Logic_Theorist Comments URL: https://news.ycombinator.com/item?id=51059688 Points: 71 # Comments: 5",
    "image": null
   },
   {
@@ -457,7 +574,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-26T10:26:18+00:00",
-   "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 191 # Comments: 52",
+   "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 218 # Comments: 62",
    "image": null
   },
   {
@@ -475,7 +592,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-26T08:22:22+00:00",
-   "summary": "Article URL: https://moonotype.jross.dev/ Comments URL: https://news.ycombinator.com/item?id=51058779 Points: 19 # Comments: 3",
+   "summary": "Article URL: https://moonotype.jross.dev/ Comments URL: https://news.ycombinator.com/item?id=51058779 Points: 65 # Comments: 15",
    "image": null
   },
   {
@@ -488,12 +605,12 @@
    "image": "https://i.guim.co.uk/img/media/44dad67b435a85f09343ab528f0ad3d514ec8cb8/454_0_4535_3628/master/4535.jpg?width=140&quality=85&auto=format&fit=max&s=1b235bbab3d5722ceeb7ffb98eff328b"
   },
   {
-   "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-   "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+   "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
    "source": "Hacker News",
    "category": "tech",
-   "published": "2026-12-26T06:07:48+00:00",
-   "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 54 # Comments: 0",
+   "published": "2026-12-26T06:21:09+00:00",
+   "summary": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 166 # Comments: 180",
    "image": null
   },
   {
@@ -506,7 +623,7 @@
    "image": "https://i.guim.co.uk/img/media/b69733c17cf4fc9509f6cc6c7d9736b5b708f034/45_0_3808_3046/master/3808.jpg?width=140&quality=85&auto=format&fit=max&s=98a9c3250b14b8759ffff9e072417f95"
   },
   {
-   "title": "DOJ exposes Rep Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
+   "title": "DOJ rebukes Rep Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
    "link": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months",
    "source": "Fox News Politics",
    "category": "politics",
@@ -551,33 +668,6 @@
    "image": null
   },
   {
-   "title": "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’",
-   "link": "https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473/",
-   "source": "Variety",
-   "category": "pop",
-   "published": "2026-12-25T22:40:42+00:00",
-   "summary": "Savannah Guthrie sent a Christmas Eve wish in memory of her mom Nancy. “A hole in our hearts that will never be filled — this day and every day. Bring her home,” she wrote Dec. 24 on Instagram. Guthrie, the longtime…",
-   "image": "https://variety.com/wp-content/uploads/2026/02/MixCollage-07-Feb-2026-04-59-PM-7118.jpg"
-  },
-  {
-   "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
-   "link": "https://variety.com/2026/tv/news/j-k-rowling-harry-potter-series-this-time-we-did-it-right-1236984474/",
-   "source": "Variety",
-   "category": "pop",
-   "published": "2026-12-25T22:18:41+00:00",
-   "summary": "“Harry Potter” creator J.K. Rowling appeared to shade the beloved series of movies based on her books in her Christmas Day assessment of HBO’s new series about the boy wizard. “I said to my family before we pressed…",
-   "image": "https://variety.com/wp-content/uploads/2026/12/The-World-Premiere-of-Fantastic-Beasts-The-Secrets-of-Dumbledore-1000.jpg"
-  },
-  {
-   "title": "Rick Du Brow, Longtime TV Columnist for UPI, Los Angeles Herald-Examiner and L.A. Times, Dies at 94",
-   "link": "https://variety.com/2026/tv/news/rick-du-brow-dead-tv-columnist-upi-la-times-herald-examiner-1236984437/",
-   "source": "Variety",
-   "category": "pop",
-   "published": "2026-12-25T21:20:43+00:00",
-   "summary": "Rick Du Brow, a TV critic and columnist who served long stretches at UPI, the Los Angeles Herald-Examiner and Los Angeles Times, has died. He was 94. Du Brow died Dec. 22 at an assisted living facility in Rosarito…",
-   "image": "https://variety.com/wp-content/uploads/2026/12/RickDuBrow.jpg"
-  },
-  {
    "title": "Pope Leo XIV Again Warns of AI in Christmas Day Message",
    "link": "https://www.rollingstone.com/culture/culture-news/pope-leo-xiv-ai-warning-christmas-day-message-1235683489/",
    "source": "Rolling Stone",
@@ -587,15 +677,6 @@
    "image": null
   },
   {
-   "title": "‘Harry Potter’ Star Nick Frost on Reimagining Hagrid, His 7’5” Body Double and Finding the Right ‘You’re a Wizard, Harry’ Delivery",
-   "link": "https://variety.com/2026/tv/news/nick-frost-harry-potter-hagrid-body-double-youre-a-wizard-1236981679/",
-   "source": "Variety",
-   "category": "pop",
-   "published": "2026-12-25T21:00:00+00:00",
-   "summary": "SPOILER ALERT: This story contains plot details from the first two episodes of “Harry Potter and the Philosopher’s Stone,” now streaming on HBO Max. In the first episode of HBO’s “Harry Potter” series, Nick Frost’s…",
-   "image": "https://variety.com/wp-content/uploads/2026/12/nick-frost.jpg"
-  },
-  {
    "title": "Beyond Trump: How conservatives are defining the GOP’s roadmap back to power",
    "link": "https://www.foxnews.com/politics/beyond-trump-how-conservatives-defining-gops-roadmap-back-power",
    "source": "Fox News Politics",
@@ -603,15 +684,6 @@
    "published": "2026-12-25T19:00:57+00:00",
    "summary": "Tim Anderson says the GOP must break from Donald Trump after midterm losses, warning that tariffs and silence on Iran drove voters to reject the ticket.",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/trump-campaign-rally-midterms.png?ve=1&tl=1"
-  },
-  {
-   "title": "‘NSync Were Planning a Stadium Tour Reunion, But Justin Timberlake ‘Never Committed’",
-   "link": "https://www.rollingstone.com/music/music-features/nsync-reunion-tour-justin-timberlake-never-committed-1235677998/",
-   "source": "Rolling Stone",
-   "category": "pop",
-   "published": "2026-12-25T17:44:57+00:00",
-   "summary": "Sources tell Rolling Stone that the tour was being discussed while interviews for the new four-part doc on Timberlake were taking place",
-   "image": null
   },
   {
    "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
@@ -650,15 +722,6 @@
    "image": null
   },
   {
-   "title": "Norbert Putnam, Famed Bassist for Muscle Shoals and Elvis Presley, Dead at 84",
-   "link": "https://www.rollingstone.com/music/music-news/norbert-putnam-bassist-muscle-shoals-elvis-presley-dead-obit-1235683457/",
-   "source": "Rolling Stone",
-   "category": "pop",
-   "published": "2026-12-25T15:04:04+00:00",
-   "summary": "Alabama-born musician went from Muscle Shoals to Nashville's top-tier, working with Willie Nelson, Joan Baez, Tony Joe White, and a lengthy stint with the King",
-   "image": null
-  },
-  {
    "title": "Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino & More Uplifting Moments in Latin Music",
    "link": "https://www.billboard.com/music/latin/fuerza-regida-toy-giveaway-uplifting-moments-1236412632/",
    "source": "Billboard",
@@ -686,15 +749,6 @@
    "image": null
   },
   {
-   "title": "NBA on Christmas Day 2026: Here’s Where to Watch Games Live Online Free",
-   "link": "https://www.billboard.com/culture/product-recommendations/nba-on-christmas-day-watch-games-live-espn-online-free-1236411305/",
-   "source": "Billboard",
-   "category": "pop",
-   "published": "2026-12-25T14:00:00+00:00",
-   "summary": "The NBA holiday games tipoff with San Antonio Spurs vs. New York Knicks — watch live on Dec. 25 online free.",
-   "image": null
-  },
-  {
    "title": "‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave",
    "link": "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock",
    "source": "The Guardian",
@@ -710,15 +764,6 @@
    "category": "tech",
    "published": "2026-12-25T13:00:00+00:00",
    "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been…",
-   "image": null
-  },
-  {
-   "title": "Disney Parks Magical Christmas Day Parade 2026: Here’s Where to Watch Online for Free",
-   "link": "https://www.billboard.com/culture/product-recommendations/disney-parks-magical-christmas-day-parade-2026-watch-free-1236413003/",
-   "source": "Billboard",
-   "category": "pop",
-   "published": "2026-12-25T13:00:00+00:00",
-   "summary": "Celebrate the holidays with Disney on Friday, Dec. 25 — watch performances by Kelly Clarkson, aespa, Madison Beer, Alanis Morissette and others.",
    "image": null
   },
   {
@@ -1154,15 +1199,6 @@
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-500x500-1798053299.jpg"
   },
   {
-   "title": "DOJ sues Rhode Island injection site over allegations it allows pregnant women to use heroin",
-   "link": "https://www.foxnews.com/politics/doj-sues-rhode-island-injection-site-allegations-allows-pregnant-women-use-heroin",
-   "source": "Fox News Politics",
-   "category": "politics",
-   "published": "2026-12-23T22:54:33+00:00",
-   "summary": "The DOJ alleges a worker at Rhode Island's Providence Overdose Prevention Center told a caller posing as pregnant she could use heroin inside the site.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/RENEW-.jpg?ve=1&tl=1"
-  },
-  {
    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
    "source": "TechCrunch",
@@ -1289,15 +1325,6 @@
    "image": "https://i.guim.co.uk/img/media/70de0a4d097b54563e2ad65b680920380f9fa142/796_380_1793_1434/master/1793.jpg?width=140&quality=85&auto=format&fit=max&s=b58848a78244a28cea5e959e3565be49"
   },
   {
-   "title": "US AI regulations, from principles to (a lack of) actions",
-   "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "published": "2026-12-23T16:01:07+00:00",
-   "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-500x500.jpg"
-  },
-  {
    "title": "£125m fund to reopen empty shops and buildings",
    "link": "https://www.bbc.co.uk/news/articles/cqy889lv3pd8o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Politics",
@@ -1305,24 +1332,6 @@
    "published": "2026-12-23T15:51:18+00:00",
    "summary": "Sixty English councils will be given government cash to reuse empty high street buildings.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a3d/live/4cd068b0-fed2-11f1-83aa-1be806eb3ef7.jpg"
-  },
-  {
-   "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-   "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "published": "2026-12-23T15:34:47+00:00",
-   "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16-500x500.jpeg"
-  },
-  {
-   "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-   "link": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "published": "2026-12-23T15:30:14+00:00",
-   "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-500x500.jpg"
   },
   {
    "title": "Church denies backing Reform UK by allowing filming",
@@ -1350,15 +1359,6 @@
    "published": "2026-12-23T15:00:37+00:00",
    "summary": "Eggers’ choices of a washed-out colour palette and numbingly abstract violence create an arty, handsome, allegorical film that could have done with more bite Robert Eggers has created a tiring folk horror about the…",
    "image": "https://i.guim.co.uk/img/media/7fa05684486597046848ed6e06c33de25c5d2dac/299_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=79b064d90cf1d858367f84cc0b83cd0e"
-  },
-  {
-   "title": "Slate starts truck production, says deliveries will start in 2026",
-   "link": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
-   "source": "Ars Technica",
-   "category": "tech",
-   "published": "2026-12-23T14:41:35+00:00",
-   "summary": "Now it’s time to see how many of those preorders turn into real orders.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro-500x500-1798035747.jpg"
   },
   {
    "title": "The 10 best global albums of 2026",
