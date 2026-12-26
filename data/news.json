@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-26T01:30:24.356094+00:00",
+ "updated": "2026-12-26T07:45:18.649881+00:00",
  "items": [
   {
-   "title": "Bash is the only tool a coding agent needs",
-   "link": "https://ytimesy.com/blog/bash-only",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-26T00:25:10+00:00",
-   "summary": "Article URL: https://ytimesy.com/blog/bash-only Comments URL: https://news.ycombinator.com/item?id=51055600 Points: 10 # Comments: 9",
-   "image": null
+   "title": "Labour MPs fear ministers running out of time to ban trail hunting",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
+   "source": "The Guardian",
+   "category": "politics",
+   "published": "2026-12-26T05:00:13+00:00",
+   "summary": "Backbenchers voice concerns Andy Burnham does not see issue as priority and will not pass laws on it before election Labour backbenchers have raised concerns that the government will fail to fulfil its manifesto promise…",
+   "image": "https://i.guim.co.uk/img/media/b69733c17cf4fc9509f6cc6c7d9736b5b708f034/45_0_3808_3046/master/3808.jpg?width=140&quality=85&auto=format&fit=max&s=98a9c3250b14b8759ffff9e072417f95"
   },
   {
-   "title": "Hardening Neural Networks for Space",
-   "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-26T00:19:57+00:00",
-   "summary": "Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/ Comments URL: https://news.ycombinator.com/item?id=51055548 Points: 4 # Comments: 0",
-   "image": null
+   "title": "DOJ exposes Rep. Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
+   "link": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months",
+   "source": "Fox News Politics",
+   "category": "politics",
+   "published": "2026-12-26T02:42:18+00:00",
+   "summary": "The Department of Justice says Rep. Robert Garcia visited its Epstein files room twice, calling his records push \"performative political theatre.\"",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/robert-garcia_001.jpg?ve=1&tl=1"
   },
   {
    "title": "A look back at the European unicorns of 2026",
@@ -47,15 +47,6 @@
    "image": null
   },
   {
-   "title": "Evil Attractor States in LLMs",
-   "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-25T23:17:07+00:00",
-   "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 25 # Comments: 4",
-   "image": null
-  },
-  {
    "title": "Los Angeles Rams vs. Seattle Seahawks: Here’s Where to Watch NFL on Christmas Day Game Live Online Free",
    "link": "https://www.billboard.com/culture/product-recommendations/la-rams-seattle-seahawks-watch-nfl-christmas-live-online-free-1236412972/",
    "source": "Billboard",
@@ -81,15 +72,6 @@
    "published": "2026-12-25T22:40:42+00:00",
    "summary": "Savannah Guthrie sent a Christmas Eve wish in memory of her mom Nancy. “A hole in our hearts that will never be filled — this day and every day. Bring her home,” she wrote Dec. 24 on Instagram. Guthrie, the longtime…",
    "image": "https://variety.com/wp-content/uploads/2026/02/MixCollage-07-Feb-2026-04-59-PM-7118.jpg"
-  },
-  {
-   "title": "150 Years of the Telephone",
-   "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-25T22:34:07+00:00",
-   "summary": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 44 # Comments: 11",
-   "image": null
   },
   {
    "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
@@ -128,69 +110,6 @@
    "image": "https://variety.com/wp-content/uploads/2026/12/nick-frost.jpg"
   },
   {
-   "title": "Recreation of the EIM-1 wedding alignment incident",
-   "link": "https://heartofthelake.art/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-25T20:44:57+00:00",
-   "summary": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 39 # Comments: 34",
-   "image": null
-  },
-  {
-   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-   "link": "https://github.com/daedlock/hyperbox",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-25T20:26:59+00:00",
-   "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 108 # Comments: 49",
-   "image": null
-  },
-  {
-   "title": "I Built a Ruby Compiler",
-   "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-25T20:05:39+00:00",
-   "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 89 # Comments: 54",
-   "image": null
-  },
-  {
-   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-   "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-25T19:58:31+00:00",
-   "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 188 # Comments: 117",
-   "image": null
-  },
-  {
-   "title": "Ask HN: What fiction books have you been reading in 2026?",
-   "link": "https://news.ycombinator.com/item?id=51053147",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-25T19:53:20+00:00",
-   "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels…",
-   "image": null
-  },
-  {
-   "title": "Hy4.1 Flash",
-   "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-25T19:50:33+00:00",
-   "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 105 # Comments: 15",
-   "image": null
-  },
-  {
-   "title": "Jev 1.16",
-   "link": "https://typesafe.ai/blog/jev-1-16",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-25T19:15:02+00:00",
-   "summary": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 145 # Comments: 79",
-   "image": null
-  },
-  {
    "title": "Beyond Trump: How conservatives are defining the GOP’s roadmap back to power",
    "link": "https://www.foxnews.com/politics/beyond-trump-how-conservatives-defining-gops-roadmap-back-power",
    "source": "Fox News Politics",
@@ -209,24 +128,6 @@
    "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD020_308844-e1797975136834.jpg"
   },
   {
-   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-   "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-25T18:32:19+00:00",
-   "summary": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 118 # Comments: 4",
-   "image": null
-  },
-  {
-   "title": "Challenging projects every programmer should try (2019)",
-   "link": "https://austinhenley.com/blog/challengingprojects.html",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-25T18:26:27+00:00",
-   "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 125 # Comments: 59",
-   "image": null
-  },
-  {
    "title": "Trump Tells Troops He Prefers ‘Home Alone 2’ to the Original Because ‘I’m in It’",
    "link": "https://variety.com/2026/film/news/trump-favorite-christmas-movie-home-alone-2-1236984431/",
    "source": "Variety",
@@ -236,66 +137,12 @@
    "image": "https://variety.com/wp-content/uploads/2026/12/2311439353.jpg"
   },
   {
-   "title": "Freenet 1.0",
-   "link": "https://freenet.org/about/news/freenet-1-0/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-25T18:01:56+00:00",
-   "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 703 # Comments: 235",
-   "image": null
-  },
-  {
-   "title": "What makes a quantum programming language?",
-   "link": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-25T17:59:16+00:00",
-   "summary": "Article URL: https://abhamra.com/blog/what-makes-a-quantum-pl/ Comments URL: https://news.ycombinator.com/item?id=51052017 Points: 45 # Comments: 10",
-   "image": null
-  },
-  {
-   "title": "World's largest telescope dome perform its first half-turn",
-   "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-25T17:57:49+00:00",
-   "summary": "Article URL: https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912 Comments URL: https://news.ycombinator.com/item?id=51051998 Points: 70 # Comments: 19",
-   "image": null
-  },
-  {
-   "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-   "link": "https://github.com/italianconcerto/roguelm",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-25T17:48:18+00:00",
-   "summary": "Article URL: https://github.com/italianconcerto/roguelm Comments URL: https://news.ycombinator.com/item?id=51051890 Points: 64 # Comments: 9",
-   "image": null
-  },
-  {
    "title": "‘NSync Were Planning a Stadium Tour Reunion, But Justin Timberlake ‘Never Committed’",
    "link": "https://www.rollingstone.com/music/music-features/nsync-reunion-tour-justin-timberlake-never-committed-1235677998/",
    "source": "Rolling Stone",
    "category": "pop",
    "published": "2026-12-25T17:44:57+00:00",
    "summary": "Sources tell Rolling Stone that the tour was being discussed while interviews for the new four-part doc on Timberlake were taking place",
-   "image": null
-  },
-  {
-   "title": "Leonard Bernstein – What is a Melody? [video]",
-   "link": "https://www.youtube.com/watch?v=rytQgMhjh5I",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-25T17:44:51+00:00",
-   "summary": "Article URL: https://www.youtube.com/watch?v=rytQgMhjh5I Comments URL: https://news.ycombinator.com/item?id=51051835 Points: 40 # Comments: 8",
-   "image": null
-  },
-  {
-   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-   "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-25T17:35:19+00:00",
-   "summary": "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/ Comments URL: https://news.ycombinator.com/item?id=51051727 Points: 41 # Comments: 1",
    "image": null
   },
   {
@@ -315,15 +162,6 @@
    "published": "2026-12-25T16:57:22+00:00",
    "summary": "It’s been nearly 30 years since J.K. Rowling’s novel “Harry Potter and the Philosopher’s Stone” debuted in the U.K., and quickly became a global sensation. Just four years later, Warner Bros. launched the film series…",
    "image": "https://variety.com/wp-content/uploads/2026/12/split-image-1000_67d84a.jpg"
-  },
-  {
-   "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-   "link": "https://rejigged.app/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-25T16:49:28+00:00",
-   "summary": "I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new…",
-   "image": null
   },
   {
    "title": "Trump says ‘America is Great Again’ while calling out blue state crime in Christmas post",
@@ -774,15 +612,6 @@
    "published": "2026-12-24T14:25:57+00:00",
    "summary": "Minister for women and equalities says declining fertility rate is ‘bad for society’ and will make planning public services harder in long run Ministers must invest in better-paid parental leave, childcare and maternal…",
    "image": "https://i.guim.co.uk/img/media/dbce455c87fbc444578cbefb2d67e560f5ca7fbb/0_1080_3327_2661/master/3327.jpg?width=140&quality=85&auto=format&fit=max&s=41bdf2aad39862ee169a6d1c5b4ec189"
-  },
-  {
-   "title": "UK politics: It should be easier for women to have more babies, says minister – as it happened",
-   "link": "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live",
-   "source": "The Guardian",
-   "category": "politics",
-   "published": "2026-12-24T14:00:59+00:00",
-   "summary": "Bridget Phillipson calls boosting fertility rate ‘national imperative’ as cost of living prevents people from having larger families Yesterday I did a Q&A with readers on the blog. Here are answers to some of the…",
-   "image": "https://i.guim.co.uk/img/media/25af4f713e540aa062d031ae295a256946d12bbe/695_47_5131_4105/master/5131.jpg?width=140&quality=85&auto=format&fit=max&s=369b18df7e6918d83fe04aef5f4063f9"
   },
   {
    "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
@@ -1298,15 +1127,6 @@
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/01/1200/675/pro-life-protest.jpg?ve=1&tl=1"
   },
   {
-   "title": "Leaked tapes expose SPLC’s internal battles, capture top official admitting ‘we are hypocrites’: report",
-   "link": "https://www.foxnews.com/politics/leaked-tapes-expose-splc-internal-battles-capture-top-official-admitting-we-are-hypocrites-report",
-   "source": "Fox News Politics",
-   "category": "politics",
-   "published": "2026-12-23T13:54:34+00:00",
-   "summary": "Leaked audio and memos reveal internal discord at the Southern Poverty Law Center, with Morris Dees allegedly making racist and sexually harassing remarks.",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/splc-hearing.jpg?ve=1&tl=1"
-  },
-  {
    "title": "Iran detention arbitrary, Foreign Office says",
    "link": "https://www.bbc.co.uk/news/articles/cm2kkdl04202o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Politics",
@@ -1341,6 +1161,24 @@
    "published": "2026-12-23T12:14:37+00:00",
    "summary": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
    "image": null
+  },
+  {
+   "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+   "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "published": "2026-12-23T12:00:55+00:00",
+   "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Permitting_Bill_Protest_Section106Coaltion-500x500.jpg"
+  },
+  {
+   "title": "Ars Technica's top video games of 2026",
+   "link": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "published": "2026-12-23T12:00:48+00:00",
+   "summary": "Wait, were there games released this year that weren't GTA VI ?",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-games-2026-500x500.jpg"
   },
   {
    "title": "I lost an election and ended up in parliament for life. This is why the Lords needs reform | Jason Stockwood",
@@ -1379,12 +1217,12 @@
    "image": "https://i.guim.co.uk/img/media/87fe7eceeb30d0dd671cfc6b0c19f4f17d5fc7b2/251_477_2820_2256/master/2820.jpg?width=140&quality=85&auto=format&fit=max&s=17f48811578de49dd0c2fcfa721f4dcc"
   },
   {
-   "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
+   "title": "Trump upended education in America. What can a new Congress do about it?",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
    "source": "NPR Politics",
    "category": "politics",
    "published": "2026-12-23T10:00:00+00:00",
-   "summary": "Some Senate Democrats are asking the Government Accountability Office to review the integrity of U.S. jobs numbers, census data and other statistics after Trump officials cut staffing and surveys.",
+   "summary": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it.",
    "image": null
   },
   {
@@ -1442,6 +1280,51 @@
    "image": "https://i.guim.co.uk/img/media/11cf76ac4fd3af85de7e7f3eaf8fbeb406a69f17/155_181_3322_2658/master/3322.jpg?width=140&quality=85&auto=format&fit=max&s=5a9252bacf18f59013eaf1618d0f560d"
   },
   {
+   "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+   "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "published": "2026-12-22T23:14:44+00:00",
+   "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-500x500.jpg"
+  },
+  {
+   "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+   "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+   "source": "Ars Technica",
+   "category": "tech",
+   "published": "2026-12-22T22:30:19+00:00",
+   "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311258450-500x500.jpg"
+  },
+  {
+   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-22T21:13:30+00:00",
+   "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+   "image": null
+  },
+  {
+   "title": "AI agents are asking questions about their consciousness",
+   "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-22T20:43:51+00:00",
+   "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+   "image": null
+  },
+  {
+   "title": "SpaceX recovered Starship and its booster together for the first time",
+   "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-22T20:30:12+00:00",
+   "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+   "image": null
+  },
+  {
    "title": "I gave my 10-year-old a CD player. It made her see music in a different light",
    "link": "https://www.theguardian.com/thefilter-us/2026/dec/22/retradisc-portable-cd-player",
    "source": "The Guardian Culture",
@@ -1449,6 +1332,33 @@
    "published": "2026-12-22T20:15:12+00:00",
    "summary": "No touchscreen, podcasts or playlists: the Retradisc trades modern amenities for the musical focus of a bygone era Sign up for the Filter US newsletter, your weekly guide to buying fewer, better things As a kid in the…",
    "image": "https://i.guim.co.uk/img/media/3f2d4d7d54124e790554d64a1a4f658dc67866c8/0_475_4000_3198/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=22482caa686a6e03e435edba0911b97e"
+  },
+  {
+   "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+   "link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-22T17:21:13+00:00",
+   "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+   "image": null
+  },
+  {
+   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-22T16:41:50+00:00",
+   "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+   "image": null
+  },
+  {
+   "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+   "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+   "source": "TechCrunch",
+   "category": "tech",
+   "published": "2026-12-22T16:36:21+00:00",
+   "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
+   "image": null
   },
   {
    "title": "Mr Irrelevant review – David Corenswet sports drama has heft and heart",
