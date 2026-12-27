@@ -1,6 +1,132 @@
 {
- "updated": "2026-12-27T02:20:29.990265+00:00",
+ "updated": "2026-12-27T09:14:18.005353+00:00",
  "items": [
+  {
+   "title": "‘Mobile Suit Gundam RG Xarx-Zero’ Unveils New Cast in Second Trailer as Franchise Convention Plans English-Interpreted Livestreams",
+   "link": "https://variety.com/2026/tv/news/gundam-rg-xarx-zero-trailer-adds-cast-con-stages-stream-live-1236984719/",
+   "source": "Variety",
+   "category": "pop",
+   "published": "2026-12-27T08:49:28+00:00",
+   "summary": "Voice actors Nakamura Yuichi, Sakura Ayane and Ishikawa Yui have joined the cast of “Mobile Suit Gundam RG Xarx-Zero,” an upcoming anime series in Japan’s long-running giant robot franchise, which has released its…",
+   "image": "https://variety.com/wp-content/uploads/2026/12/Mobile-Suit-Gundam-RG-Xarx-Zero1.jpg"
+  },
+  {
+   "title": "Meek Mill Releases DJ Akademiks Diss Track ‘AK47’",
+   "link": "https://www.billboard.com/music/rb-hip-hop/meek-mill-dj-akademiks-ak47-diss-track-1236413583/",
+   "source": "Billboard",
+   "category": "pop",
+   "published": "2026-12-27T08:11:25+00:00",
+   "summary": "The Philadelphia rapper released the song alongside a Kid Art-directed video, three months after tensions between the pair resurfaced.",
+   "image": null
+  },
+  {
+   "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+   "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+   "source": "NPR Politics",
+   "category": "politics",
+   "published": "2026-12-27T07:31:29+00:00",
+   "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his…",
+   "image": null
+  },
+  {
+   "title": "UK police chiefs call for powers to seize licences of drug-drivers at the roadside",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/27/police-chiefs-england-wales-call-for-powers-seize-licences-drug-drivers-roadside",
+   "source": "The Guardian",
+   "category": "politics",
+   "published": "2026-12-27T07:00:46+00:00",
+   "summary": "NPCC wants evidential drug testing at the scene, allowing officers to charge motorists immediately Drug-driving has a high price – but rollout of roadside tests offers hope Police chiefs are calling for extra powers to…",
+   "image": "https://i.guim.co.uk/img/media/2cb9c50e9113f88d80e71d2265e85336dcd459f3/0_0_2915_2332/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=5b5c8eca861f049ef30894de1306bc68"
+  },
+  {
+   "title": "Dav1d 1.6.0 Concorde",
+   "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-27T06:48:48+00:00",
+   "summary": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 74 # Comments: 8",
+   "image": null
+  },
+  {
+   "title": "Stryker – What is mutation testing?",
+   "link": "https://stryker-mutator.io/docs/",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-27T06:47:44+00:00",
+   "summary": "Article URL: https://stryker-mutator.io/docs/ Comments URL: https://news.ycombinator.com/item?id=51071138 Points: 36 # Comments: 13",
+   "image": null
+  },
+  {
+   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+   "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-27T04:46:00+00:00",
+   "summary": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 35 # Comments: 13",
+   "image": null
+  },
+  {
+   "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+   "link": "https://tianxingwu.github.io/pages/WorldFlow/",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-27T04:36:46+00:00",
+   "summary": "Article URL: https://tianxingwu.github.io/pages/WorldFlow/ Comments URL: https://news.ycombinator.com/item?id=51070392 Points: 55 # Comments: 4",
+   "image": null
+  },
+  {
+   "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+   "source": "NPR Politics",
+   "category": "politics",
+   "published": "2026-12-27T04:25:20+00:00",
+   "summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
+   "image": null
+  },
+  {
+   "title": "OSAI Defense",
+   "link": "https://osaidefense.org/",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-27T04:16:32+00:00",
+   "summary": "Article URL: https://osaidefense.org/ Comments URL: https://news.ycombinator.com/item?id=51070257 Points: 120 # Comments: 23",
+   "image": null
+  },
+  {
+   "title": "Parrot – Find tests that pass without testing anything",
+   "link": "https://github.com/ghassan-gaidi/parrot",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-27T04:11:48+00:00",
+   "summary": "Article URL: https://github.com/ghassan-gaidi/parrot Comments URL: https://news.ycombinator.com/item?id=51070233 Points: 37 # Comments: 12",
+   "image": null
+  },
+  {
+   "title": "Dither is a programming language for creative coding",
+   "link": "https://dither-lang.netlify.app/",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-27T03:57:34+00:00",
+   "summary": "Article URL: https://dither-lang.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51070142 Points: 75 # Comments: 11",
+   "image": null
+  },
+  {
+   "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+   "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-27T03:47:52+00:00",
+   "summary": "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?id=51070087 Points: 86 # Comments: 95",
+   "image": null
+  },
+  {
+   "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+   "link": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-27T02:28:47+00:00",
+   "summary": "Article URL: https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer Comments URL: https://news.ycombinator.com/item?id=51069516 Points: 60 # Comments: 10",
+   "image": null
+  },
   {
    "title": "DOJ intensifies criminal probe into Ilhan Omar’s citizenship as woman tied to lawmaker fights subpoena: report",
    "link": "https://www.foxnews.com/politics/doj-intensifies-criminal-probe-rep-ilhan-omar-citizenship-relative-fights-subpoena",
@@ -29,30 +155,12 @@
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/cordell-cleare-1851-seventh-ave-harlem-apartment.jpg?ve=1&tl=1"
   },
   {
-   "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
-   "link": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-27T00:26:40+00:00",
-   "summary": "Article URL: https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/ Comments URL: https://news.ycombinator.com/item?id=51068653 Points: 24 # Comments: 3",
-   "image": null
-  },
-  {
    "title": "Lana Del Rey Teases New Ballad, Says There’s More to Come on New Year’s Eve",
    "link": "https://www.billboard.com/music/music-news/lana-del-rey-new-song-teaser-christmas-new-years-eve-2026-1236413568/",
    "source": "Billboard",
    "category": "pop",
    "published": "2026-12-27T00:18:23+00:00",
    "summary": "An unreleased ballad plays in her Christmas message to fans.",
-   "image": null
-  },
-  {
-   "title": "US bill would require identity checks to download certain AI models",
-   "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-26T23:38:35+00:00",
-   "summary": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 87 # Comments: 30",
    "image": null
   },
   {
@@ -70,7 +178,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-26T23:19:56+00:00",
-   "summary": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html Comments URL: https://news.ycombinator.com/item?id=51068052 Points: 30 # Comments: 6",
+   "summary": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html Comments URL: https://news.ycombinator.com/item?id=51068052 Points: 54 # Comments: 13",
    "image": null
   },
   {
@@ -88,7 +196,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-26T21:54:54+00:00",
-   "summary": "Article URL: https://obsidian.md/2026/ Comments URL: https://news.ycombinator.com/item?id=51067212 Points: 85 # Comments: 55",
+   "summary": "Article URL: https://obsidian.md/2026/ Comments URL: https://news.ycombinator.com/item?id=51067212 Points: 119 # Comments: 79",
    "image": null
   },
   {
@@ -110,15 +218,6 @@
    "image": "https://variety.com/wp-content/uploads/2026/12/UFP25_R3_Rec709_2p4gamma_6188x3240_20260826.0274641_R2.jpg"
   },
   {
-   "title": "Reflections on Gandhi (1949)",
-   "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-26T21:38:21+00:00",
-   "summary": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 35 # Comments: 14",
-   "image": null
-  },
-  {
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
    "source": "TechCrunch",
@@ -133,7 +232,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-26T21:18:28+00:00",
-   "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 120 # Comments: 24",
+   "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 164 # Comments: 40",
    "image": null
   },
   {
@@ -151,7 +250,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-26T20:44:20+00:00",
-   "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 130 # Comments: 39",
+   "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 183 # Comments: 52",
    "image": null
   },
   {
@@ -178,7 +277,16 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-26T20:23:20+00:00",
-   "summary": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 121 # Comments: 87",
+   "summary": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 158 # Comments: 141",
+   "image": null
+  },
+  {
+   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+   "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-26T20:01:22+00:00",
+   "summary": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 267 # Comments: 13",
    "image": null
   },
   {
@@ -304,7 +412,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-26T17:35:31+00:00",
-   "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 146 # Comments: 74",
+   "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 194 # Comments: 84",
    "image": null
   },
   {
@@ -317,21 +425,12 @@
    "image": "https://variety.com/wp-content/uploads/2026/12/Harry-Potter-HBO-2.jpg"
   },
   {
-   "title": "Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day",
-   "link": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/",
-   "source": "Variety",
-   "category": "pop",
-   "published": "2026-12-26T16:35:33+00:00",
-   "summary": "Christmas Day releases “Jumanji: Open World,” “Werwulf” and “Mr. Irrelevant” were no match for the superhero strength of “Avengers: Doomsday,” which, unsurprisingly, defended its top spot at the box office for a second…",
-   "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD049_ffdf44.jpg"
-  },
-  {
    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
    "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-26T16:19:19+00:00",
-   "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 795 # Comments: 334",
+   "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1012 # Comments: 399",
    "image": null
   },
   {
@@ -351,6 +450,15 @@
    "published": "2026-12-26T16:00:26+00:00",
    "summary": "From health to homelessness, vicious trade permeates so many parts of society – and risks undermining Burnham’s 10-year plan Successive governments have run scared of tackling Britain’s drug epidemic, and it’s harming…",
    "image": "https://i.guim.co.uk/img/media/1c4d1d39f0a0a88b7d0c48be4665a02ed756c18e/334_0_4297_3437/master/4297.jpg?width=140&quality=85&auto=format&fit=max&s=60db0dfcb23afa6452e4a6a035377ad4"
+  },
+  {
+   "title": "How BART (Balanced Routing Tables) works",
+   "link": "https://gaissmai.github.io/bart/",
+   "source": "Hacker News",
+   "category": "tech",
+   "published": "2026-12-26T16:00:24+00:00",
+   "summary": "Article URL: https://gaissmai.github.io/bart/ Comments URL: https://news.ycombinator.com/item?id=51062572 Points: 51 # Comments: 25",
+   "image": null
   },
   {
    "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
@@ -398,15 +506,6 @@
    "image": null
   },
   {
-   "title": "If using Opus 5.6, check your projects and skills with a different provider",
-   "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-26T15:33:02+00:00",
-   "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 533 # Comments: 276",
-   "image": null
-  },
-  {
    "title": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
    "link": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
    "source": "Fox News Politics",
@@ -423,15 +522,6 @@
    "published": "2026-12-26T15:15:50+00:00",
    "summary": "Home Builders Federation says 90% of members experienced problems with water connections over past three years Delays to water infrastructure upgrades are holding up 67,000 new homes in England and Wales, a survey of…",
    "image": "https://i.guim.co.uk/img/media/1048578551343dfe2f01d20476f2e4169c594b43/0_0_3344_2677/master/3344.jpg?width=140&quality=85&auto=format&fit=max&s=6a26c6f68f8b3ab4974ceab1d4dfed36"
-  },
-  {
-   "title": "Tell HN: Everyone is building something and no one is using anything",
-   "link": "https://news.ycombinator.com/item?id=51061881",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-26T15:10:46+00:00",
-   "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of…",
-   "image": null
   },
   {
    "title": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
@@ -457,7 +547,7 @@
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-26T14:51:39+00:00",
-   "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 273 # Comments: 321",
+   "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 381 # Comments: 391",
    "image": null
   },
   {
@@ -485,15 +575,6 @@
    "category": "pop",
    "published": "2026-12-26T13:24:56+00:00",
    "summary": "The five movies based on the character aren't the late Clint Eastwood's best, but they’re the best movies ever made about a right-wing kook",
-   "image": null
-  },
-  {
-   "title": "Simpler, Faster, Alternative to Nix",
-   "link": "https://namios.dev/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-26T13:08:10+00:00",
-   "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 323 # Comments: 170",
    "image": null
   },
   {
@@ -560,15 +641,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10bc/live/0e7bb860-fede-11f1-9964-5fae67907ab3.jpg"
   },
   {
-   "title": "London's facial recognition cameras blur the lines between security and privacy",
-   "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-26T11:10:31+00:00",
-   "summary": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 131 # Comments: 152",
-   "image": null
-  },
-  {
    "title": "Snake bites, DJ gigs and toddler trouble: The Trump administration's wildest viral moments of 2026",
    "link": "https://www.foxnews.com/politics/snake-bites-dj-gigs-toddler-trouble-trump-administrations-wildest-viral-moments-2026",
    "source": "Fox News Politics",
@@ -587,39 +659,12 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4eba/live/5d4edd90-0114-11f2-a6a4-ffccd7c10ff2.jpg"
   },
   {
-   "title": "Logic Theorist",
-   "link": "https://en.wikipedia.org/wiki/Logic_Theorist",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-26T10:52:03+00:00",
-   "summary": "Article URL: https://en.wikipedia.org/wiki/Logic_Theorist Comments URL: https://news.ycombinator.com/item?id=51059688 Points: 92 # Comments: 5",
-   "image": null
-  },
-  {
-   "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-   "link": "https://github.com/MaxGramser/homeassistant_espscreen",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-26T10:26:18+00:00",
-   "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 229 # Comments: 64",
-   "image": null
-  },
-  {
    "title": "Ahead of 2028, Vance navigates the VP trap",
    "link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
    "source": "NPR Politics",
    "category": "politics",
    "published": "2026-12-26T10:00:00+00:00",
    "summary": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
-   "image": null
-  },
-  {
-   "title": "Moonotype: A font that runs Lua",
-   "link": "https://moonotype.jross.dev/",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-26T08:22:22+00:00",
-   "summary": "Article URL: https://moonotype.jross.dev/ Comments URL: https://news.ycombinator.com/item?id=51058779 Points: 81 # Comments: 16",
    "image": null
   },
   {
@@ -632,21 +677,12 @@
    "image": "https://i.guim.co.uk/img/media/44dad67b435a85f09343ab528f0ad3d514ec8cb8/454_0_4535_3628/master/4535.jpg?width=140&quality=85&auto=format&fit=max&s=1b235bbab3d5722ceeb7ffb98eff328b"
   },
   {
-   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-   "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-   "source": "Hacker News",
-   "category": "tech",
-   "published": "2026-12-26T06:21:09+00:00",
-   "summary": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 185 # Comments: 197",
-   "image": null
-  },
-  {
    "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
    "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
    "source": "Hacker News",
    "category": "tech",
    "published": "2026-12-26T06:07:48+00:00",
-   "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 171 # Comments: 44",
+   "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 225 # Comments: 61",
    "image": null
   },
   {
@@ -764,15 +800,6 @@
    "category": "pop",
    "published": "2026-12-25T15:00:00+00:00",
    "summary": "From holiday toy drives to musical gifts, Elena Rose, Jowell, Grupo Niche and more are spreading Christmas cheer across the Americas.",
-   "image": null
-  },
-  {
-   "title": "‘Dunk the Halls’ 2026: Here’s Where to Watch Spurs vs. Knicks Disney Animated Broadcast Online Free",
-   "link": "https://www.billboard.com/culture/product-recommendations/nba-dunk-the-halls-christmas-spurs-knicks-watch-online-free-1236412423/",
-   "source": "Billboard",
-   "category": "pop",
-   "published": "2026-12-25T15:00:00+00:00",
-   "summary": "Livestream Mickey Mouse, Minnie Mouse, Goofy, Donald Duck and other play basketball with San Antonio Spurs and New York Knicks on Friday, Dec. 25.",
    "image": null
   },
   {
@@ -918,15 +945,6 @@
    "published": "2026-12-24T18:30:18+00:00",
    "summary": "The Minneapolis City Council overrode Jacob Frey's veto to slash $10 million from police, putting roughly a third of MPD civilian staff at risk.",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/02/1200/675/minneapolis-city-council.jpg?ve=1&tl=1"
-  },
-  {
-   "title": "Index on Censorship blocked by countries named on its ‘tyrant of the year’ list",
-   "link": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list",
-   "source": "The Guardian",
-   "category": "politics",
-   "published": "2026-12-24T18:00:30+00:00",
-   "summary": "Non-profit’s chief executive says political youth movements in Serbia and Nepal may explain ‘unprecedented’ response Index on Censorship said it had been blocked in Vietnam and Turkey after publishing its “tyrant of the…",
-   "image": "https://i.guim.co.uk/img/media/b39b7bc66cda9ffe426421139cea7de2c31e3f6a/240_0_3200_2560/master/3200.jpg?width=140&quality=85&auto=format&fit=max&s=92ee539bb6d3082a3bbc238e190554f1"
   },
   {
    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
@@ -1332,24 +1350,6 @@
    "published": "2026-12-23T15:51:18+00:00",
    "summary": "Sixty English councils will be given government cash to reuse empty high street buildings.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a3d/live/4cd068b0-fed2-11f1-83aa-1be806eb3ef7.jpg"
-  },
-  {
-   "title": "Church denies backing Reform UK by allowing filming",
-   "link": "https://www.bbc.co.uk/news/articles/cvrll8yn4pl6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "category": "politics",
-   "published": "2026-12-23T15:29:45+00:00",
-   "summary": "The political party's first Christmas advert is filmed at Holy Trinity Church, Deanshanger.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5769/live/36129ba0-fede-11f1-9964-5fae67907ab3.png"
-  },
-  {
-   "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
-   "source": "NPR Politics",
-   "category": "politics",
-   "published": "2026-12-23T15:15:40+00:00",
-   "summary": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.",
-   "image": null
   },
   {
    "title": "Werwulf review – Robert Eggers’ muddy, bloody folk-horror rampages through medieval England",
